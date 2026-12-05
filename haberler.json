@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T15:52:03Z",
- "count": 479,
+ "updated": "2026-12-05T15:52:58Z",
+ "count": 481,
  "summary": [
   {
    "name": "AA",
@@ -134,8 +134,8 @@
    "name": "Karar",
    "tier": 2,
    "method": "google",
-   "fetched": 32,
-   "matched": 32,
+   "fetched": 33,
+   "matched": 33,
    "error": ""
   },
   {
@@ -1205,15 +1205,6 @@
    "also": []
   },
   {
-   "title": "Afyonkarahisar’da saatler sürecek elektrik kesintisi yaşanacak! İşte kesintilerin olacağı mahalle ve köylerin listesi",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZXVlaUZZcVZjWGVfLU9RbXBPSHVpNHdmUUhSeW9sXzRMVEtucGNJZUZNeEFud0hrTDVZT29zRHl0RDkzd0pJWlh5blBZQ29ReU9WQzlBNElRcEtJMmhHZ0Y1a2sycmtjcl9ldzNmbmF1WTJpUHFIMFV2ZmxnOWtGN3luZXAyMXRLMEFmWm5TckxvWV9rR2tVbFlhNEJOOWxLd25iMlV6azZDUnNVSHZFX3hPY0x3WlRYM0szcDlvNUdhVVBSMVhUOWJxT21FbFAwWmlJSmJObkduY1ktLWwyajNnYjRnS25ZTnA1cmMtd2ZWcmM?oc=5",
-   "date": "2026-12-05T06:53:00Z",
-   "source": "Anadolu Gazetesi",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
    "title": "Kahvaltıda yediği ekmekten çıkan şey şoke etti: Genç kız ölümden döndü",
    "link": "https://www.sozcu.com.tr/kahvaltida-yedigi-ekmekten-cikan-sey-soke-etti-genc-kiz-olumden-dondu-p386907",
    "date": "2026-12-05T06:50:58Z",
@@ -1396,15 +1387,6 @@
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IOGsxYkttN0RpY3g2QndLNHRXYXdpLURmTjZVQXpSRG1RTkxmQUNra2YtSzBBM2tOaENWZk9kdlFaY0RHMzZsLVlJNE1HUG9rcWVEeA?oc=5",
    "date": "2026-12-04T14:44:06Z",
    "source": "ANKA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Ordu'da kazada ölen sürücü Samsun'da toprağa verildi",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMl96YVZhMTJsX3R5WXZOZ1E5NWR6MGt5ejhTUDFENVpZcDdtb1Y2OW5aOExXVDFwd1N0SW9zaDhEM183N1dfM3gyZWhJVGpBZ2ZkYy1wV2FveE1DU1oxc1c4RkhFSWpmdFNhZ01wX3U2VWFxcWVtb0poc0Nlcl9qeEhrcWhvMjkxd1hoSnRoa2tCVTVtTWF4TnNJN2RlSmNXTGR3?oc=5",
-   "date": "2026-12-04T14:40:41Z",
-   "source": "DHA",
    "tier": 1,
    "confirmations": 1,
    "also": []
@@ -1898,6 +1880,15 @@
    "also": []
   },
   {
+   "title": "Odunpazarı Ziraat Odası seçimleri öncesi Hayati Yıldız'dan liste tepkisi",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUDhCWlZwMGYyRHE4YXhVaXF0NDBhN056NlRNSjVGRVh4Y3ZmOFo5S2ZaaFAwUFd4cDhKRmd1b05ZOWpJNjI5Rm51R3hoR3g0Z09LM3VuZHppeEpHQWZ1WlJMVVpfc2NsMExUZy1zd0R5Mzc2TVBQTWJ2czBEeEdaQW9QMWxUM19NMndvWEw2Z2Uwanh2MUxsVGZuam5zVHp5TnBrM2g4Y0V3VDhrT0RVTHFWSG1LWDA?oc=5",
+   "date": "2026-12-04T09:27:00Z",
+   "source": "Anadolu Gazetesi",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Yusuf Ziya Kavakçı hastalığı ve ölüm nedeni? Cenazesi ne zaman, nereye defnedilecek?",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTWE0YmUwRzBfbkNTTDNsbmhacXRNM0QwVWlwYXJ6OXNRbDhZNTRvYnlNVjc1LW5URTNoUzJWZEVlRFVPNWdvS3dfTHFRdXRTLXQ4dlNVa24ydlRRME91U2w3RFI3NmZSTm9EQzRyYS11VGN6eTdXRkpyZ0NlQVM4V3FWUFNIVnVvUjV6cmNIU2xXLWIteVNZTWlvdloxY21BYVBPX1hnLUlzcDM0bzNVVQ?oc=5",
    "date": "2026-12-04T09:18:00Z",
@@ -1939,6 +1930,15 @@
    "date": "2026-12-04T08:48:00Z",
    "source": "Anadolu Gazetesi",
    "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Muş’ta korucuların aracı takla attı: 3 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPU2YxeUlQSk03cnRrLTR0TWVFNHRRS2dzaHBIeFREVXdrVzliMlBXeXlVMnZDTlI0REFkRXEyZHB2VVBuVDA4eE5peEk4MXlMR1llQkNRTUdGYlQ5Y3lDVkViRVo1LUJHd2IxX2h4TWxvTXRiSkk0bWVoQ2ZXTmF6T09nN1NLYzVSWUtmb2NTY05JS1gz?oc=5",
+   "date": "2026-12-04T08:40:41Z",
+   "source": "İHA",
+   "tier": 1,
    "confirmations": 1,
    "also": []
   },
@@ -2680,6 +2680,15 @@
    "also": []
   },
   {
+   "title": "Vazektomi nedir? 1990'lı yıllarda erkekler SGK eliyle kısırlaştırıldı mı? Dönemin gazete arşivleri gerçeği ortaya çıkardı",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOdVNUaHVnLUNyWVluNXd4aVJQU0wwdEZ1UWR5ZUdkZDYxaHg5OWhBQVVrRzRZMWRuNlU0WVh5Rko3V2xldVpPLXFjSThpUVJNTDRKUC13bzZmM2t6bXpZU290Q3RaNHFOM2NPMGJJQ0xqdFNkdXBGaVRGN0hrRXRVSzVZMXZGV3NZRWMyZ2VqWGtpdHF1OUlvNEdwa21YMGZDYTRCYldMOVFrNUpfRU5XQ3E5SVBfMDQ?oc=5",
+   "date": "2026-12-03T00:56:00Z",
+   "source": "Karar",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Grand Theft Auto ilk oyunu ne zaman çıktı? İlk GTA oyunu nasıl tasarlandı? 29 yıllık efsanenin doğuş hikayesi",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZGliS2hmRVg1Zzg5d0RDVHhRbWRUUWk0ZzBzd0N1TTVrVlNGWV9BYXluNXpjNzhRWk01TTRBRVBVOXVvaVlmdlR0eGtRTHc1TGNWTng5aTVWLTRtQ2xLNk4zRkZwT053TTk1d1h4a0ptaGg4d3lBazNFOWdVYXNzMEItMmw0Rm1fVTBudGRYcGwzX05NN2FfVlllN3Vlclk4dkgtdUJUQlVrUXVmdXVMbQ?oc=5",
    "date": "2026-12-03T00:00:00Z",
@@ -2703,6 +2712,15 @@
    "date": "2026-12-02T21:01:00Z",
    "source": "Karar",
    "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Kırklareli ve Tekirdağ'da eğitime kar engeli",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUGVGdTUtMFlrdHJHY2RtNEFKQ2NzeHJHUzl4M0lvZnNJQUxnRDRFZEh4ZU9ULUVNQ21tdkY3ZFIzSHVGanEtM0EtLTkxZnM0dDVhSFVhOWFBaFFDSTNUQjhQMlE5OHg1ZXlPZjFGODdrd0tPcS03Y3NCNkZYVmV4MEJQUF9jQQ?oc=5",
+   "date": "2026-12-02T20:36:03Z",
+   "source": "DHA",
+   "tier": 1,
    "confirmations": 1,
    "also": []
   },
@@ -4065,15 +4083,6 @@
    "also": []
   },
   {
-   "title": "Eskişehir’de kontrolden çıkan hafif ticari araç takla attı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQOG5jdDdSNnJTeVRSeWZ0Y0pIQmJsM2d6bXhHM3ktRWY3RGtrSGNsSGk4bnRhM1Mxdi05UkV4cm1FS0dDZjM0dHlhaTltbHpQZS0xYXVZT2VpbmM4X2dXY19qOER0ZEdydlQ2QjlQZ3JlNzhJLWx3dGwzSHFRdElRYUl3NlpqSDN5eXlHdll6bkVVcHFaSF95endXRGprMTZCaDh2dkxQV1ZSS0dKVkNV?oc=5",
-   "date": "2026-11-29T16:16:53Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
    "title": "TFF 3. Lig: Eskişehirspor: 6 - Denizli İdman Yurdu 1959 SK: 0 İhlas Haber Ajansı",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0ZmMm5JOHlJY3ROcU5oUmJfdlVxQV9xMFBzMEpMdk16RkR5Y1RrRmtBRjFfMmE3VEJYY2FSTVZ3R2h3VDJnaklIUzJPVHYwSEJNZWpDN0l4Wm1pRmR3eExjV0hoYS1xLTljWlZidkJkTE0ycHd2U01lOWREdi1qc1FRaFd4VDZmeDFFLUQ1OXdSaW5UTDViUmFuRk1XQkVHd2xXb0NRT2ZseDln?oc=5",
    "date": "2026-11-29T14:45:34Z",
@@ -4312,6 +4321,15 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdU81MVFSUzJkdDdhblNxMy0xTHREMlZLS3d1NzhYREQ5c3ZpQmVONXpaYXpYX1BfSHNOOFh2Y2UwRzNRamV2V0JuMHBzX1lLeTZRYXV4bEVKYjVZWVBkUW5vdXVYY1dHdm5EUVVzZmROU3BoZTc4Mk1TbV8wZ2JrVUx3ZXZ6OE12UXNxUHhGaHJOQkNoMC0xMGZxb9IBnwFBVV95cUxNWVppSjlXUzVYbk9KREc5WS1vM3lsUUVSbDdjVkJQa0libFAtZUJqU2Foa1UxNmsyWWJRSDBCc2ZaRlB0OVJPTFVhd1dzYVk0RWwtYnQ0emw0bjdJazF1eFdXX1VieVA2SXVpSHFSa0JaaHZJM1czWkVmTE9ZQWZ2U3lmQmlmblVRM3AzX042VGljZ3JNRGhrOFdtelEzTWs?oc=5",
    "date": "2026-11-28T20:54:57Z",
    "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Ata çarpan olay yeri inceleme aracı zincirleme kazaya karıştı: 2 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOREFqaXR2QlNvREZpcTJmQ1JhZDlPQnZxZXdDLXdxTi1NZzZkTFBRUmdXNzlDLThvdWlJVnRBYlY3TU1mVlJDNXNkaFdMZnZXcnVNdlYtUzlWSmE1Tm1UVS1tSE9HZ1N4ODltU09PdG02aU9qVTFYNk5WcVgtTW5vSjFrNTVwZ01lSmt3VnNKMG1td1VjOTd0cGFGcy0xRjJZSHhxT0d5Vllza1Q0bHpnVlVjTzRvWE1fQXR0YUdn?oc=5",
+   "date": "2026-11-28T20:24:05Z",
+   "source": "İHA",
    "tier": 1,
    "confirmations": 1,
    "also": []
