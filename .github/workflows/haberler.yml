@@ -65,7 +65,8 @@ jobs:
           from email.utils import parsedate_to_datetime
 
           ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-          DAYS = int(os.environ.get("HABER_GUN", "10"))
+          BASE = datetime(2026, 12, 1, tzinfo=timezone.utc)   # yalnızca bu tarihten sonraki haberler
+          DAYS = min(30, max(1, (datetime.now(timezone.utc) - BASE).days + 1))
           UA = "Mozilla/5.0 (compatible; trafik-haber-bot/2.0; +https://github.com)"
           KEY = re.compile(r"(kaza|kazas|çarp|carp|devril|takla|çarpış|carpis|zincirleme|savrul|şarampol|sarampol|ölü|olu\b|yaralı|yarali|hayatını kaybetti|can verdi|otomobil|tır\b|kamyon|minibüs|otobüs|motosiklet)", re.I)
           Q = '(kaza OR "trafik kazası" OR zincirleme) (ölü OR yaralı OR "hayatını kaybetti")'
@@ -114,7 +115,7 @@ jobs:
 
           def fetch_source(s):
               res = {"name": s["name"], "tier": s["tier"], "method": "-", "fetched": 0, "matched": 0, "error": "", "items": []}
-              cut = datetime.now(timezone.utc) - timedelta(days=DAYS)
+              cut = max(BASE, datetime.now(timezone.utc) - timedelta(days=DAYS))
               errs = []
               for f in s.get("feeds", []):                      # 1) doğrudan RSS
                   try:
