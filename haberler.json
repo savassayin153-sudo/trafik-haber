@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T15:52:58Z",
- "count": 481,
+ "updated": "2026-12-05T16:00:52Z",
+ "count": 424,
  "summary": [
   {
    "name": "AA",
@@ -15,7 +15,7 @@
    "tier": 1,
    "method": "google",
    "fetched": 100,
-   "matched": 100,
+   "matched": 99,
    "error": ""
   },
   {
@@ -23,15 +23,15 @@
    "tier": 1,
    "method": "google",
    "fetched": 100,
-   "matched": 100,
+   "matched": 97,
    "error": ""
   },
   {
    "name": "ANKA",
    "tier": 1,
    "method": "google",
-   "fetched": 12,
-   "matched": 9,
+   "fetched": 8,
+   "matched": 7,
    "error": ""
   },
   {
@@ -63,7 +63,7 @@
    "tier": 2,
    "method": "rss",
    "fetched": 100,
-   "matched": 9,
+   "matched": 6,
    "error": ""
   },
   {
@@ -118,8 +118,8 @@
    "name": "T24",
    "tier": 2,
    "method": "google",
-   "fetched": 34,
-   "matched": 34,
+   "fetched": 19,
+   "matched": 19,
    "error": ""
   },
   {
@@ -127,23 +127,23 @@
    "tier": 2,
    "method": "rss",
    "fetched": 50,
-   "matched": 6,
+   "matched": 7,
    "error": ""
   },
   {
    "name": "Karar",
    "tier": 2,
    "method": "google",
-   "fetched": 33,
-   "matched": 33,
+   "fetched": 21,
+   "matched": 21,
    "error": ""
   },
   {
    "name": "Milli Gazete",
    "tier": 2,
    "method": "google",
-   "fetched": 100,
-   "matched": 99,
+   "fetched": 77,
+   "matched": 74,
    "error": ""
   },
   {
@@ -166,6 +166,15 @@
    "also": []
   },
   {
+   "title": "Manş Denizi'ni geçmeye çalışan göçmen teknesinde 11 yaşında bir Türk kız hayatını kaybetti",
+   "link": "https://tr.euronews.com/2026/12/05/mans-denizini-gecmeye-calisan-gocmen-teknesinde-11-yasinda-bir-turk-kiz-hayatini-kaybetti",
+   "date": "2026-12-05T15:57:22Z",
+   "source": "Euronews TR",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Eskişehir’de gerçeğini aratmayan tren kazası tatbikatı kamerada: Yaralı rolündeki öğrencilerin performansı hayrete düşürdü",
    "link": "https://www.yenisafak.com/video/gundem/eskisehirde-gercegini-aratmayan-tren-kazasi-tatbikati-kamerada-yarali-rolundeki-ogrencilerin-performansi-hayrete-dusurdu-4880207",
    "date": "2026-12-05T15:46:57Z",
@@ -182,17 +191,6 @@
    "tier": 2,
    "confirmations": 1,
    "also": []
-  },
-  {
-   "title": "Ava giden güvenlik korucusu ölü bulundu",
-   "link": "https://www.haberturk.com/gundem/ava-giden-guvenlik-korucusu-olu-bulundu-3932622",
-   "date": "2026-12-05T15:33:15Z",
-   "source": "Habertürk",
-   "tier": 2,
-   "confirmations": 2,
-   "also": [
-    "Sözcü"
-   ]
   },
   {
    "title": "Rize'de bıçakla dolaştı, cinayet işledi, her yerde aranıyor... Valilikten vatandaşlara uyarı: Kimseyi aracınıza almayın'",
@@ -217,15 +215,6 @@
    "link": "https://www.sozcu.com.tr/bagcilar-da-yanan-yolcu-otobusunu-beton-mikseri-surucusu-sondurdu-p387020",
    "date": "2026-12-05T15:22:05Z",
    "source": "Sözcü",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Bolu Dağı kışa hazır",
-   "link": "https://www.haberturk.com/gundem/anadolu-otoyolu-nun-bolu-dagi-gecisinde-karla-mucadele-hazirliklari-tamamlandi-3932621",
-   "date": "2026-12-05T15:21:59Z",
-   "source": "Habertürk",
    "tier": 2,
    "confirmations": 1,
    "also": []
@@ -262,6 +251,24 @@
    "link": "https://www.aa.com.tr/tr/dunya/iran-disisleri-bakani-erakci-abd-ile-diplomasi-ve-anlasma-yolu-hala-acik/4149014",
    "date": "2026-12-05T15:18:03Z",
    "source": "AA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "İmren Alaçatıspor, sahasında kazandı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNdkUzNmVHY1RLZk12TmhpbHJUVE9KU1FBQjVjcFc3TGY3VnlWSzB3a3plN0ZiSTFFcUF2RG9jWVpvZk9QaG1tMW8xM0hPT2ZJOXN1c0tITGdYQWFhd0RHTXpRMG81cWJVeUM0ZlMtcUpFNlFDX01DY0lXNEFXc3JyT1Vqb09qVWlwa0p4Uw?oc=5",
+   "date": "2026-12-05T15:16:35Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Bingöl’de uyuşturucu operasyonu: 2 kişi tutuklandı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEVhajI1N09XcU5ra01OOFczYmhRMXNqUmRMOU9PWWMzcDFJTHZHLS1HbXI5d21uNzZpLW5UdXVDUFBub0RTZUxwVEptdkhkWDY1ZG5uQUoyTFBhWEhhQXpna2o5TWJUS1NpMjdqcHp4eW8wSzBYU2lJRUEtYUlmZktNd0d0YmFUWUpyc0ltUFRzRTZUdERvSWpia1MyV00?oc=5",
+   "date": "2026-12-05T15:15:55Z",
+   "source": "İHA",
    "tier": 1,
    "confirmations": 1,
    "also": []
@@ -378,15 +385,6 @@
    "also": []
   },
   {
-   "title": "Pistte feci ölüm!",
-   "link": "https://www.haberturk.com/son-dakika-adanada-ucak-pervanesine-carpti-hayatini-kaybetti-3932599",
-   "date": "2026-12-05T13:57:11Z",
-   "source": "Habertürk",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
    "title": "43 ilin bağlantı noktasında zincirleme kaza: Uzun araç kuyrukları oluştu",
    "link": "https://www.yenisafak.com/gundem/43-ilin-baglanti-noktasinda-zincirleme-kaza-uzun-arac-kuyruklari-olustu-4880191",
    "date": "2026-12-05T13:57:00Z",
@@ -497,20 +495,11 @@
    "also": []
   },
   {
-   "title": "4 yaşında son bakış! Ölüme giden Nefes'i uyarmadılar iddiası!",
-   "link": "https://www.haberturk.com/gundem/son-dakika-haberi-hayata-son-bakis-olume-giden-nefes-tek-i-uyarmadilar-iddiasi-hatay-haberleri-3932518",
-   "date": "2026-12-05T12:56:50Z",
-   "source": "Habertürk",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Eski milli basketbolcunun eşi kazada can verdi",
-   "link": "https://www.haberturk.com/son-dakika-eski-milli-basketbolcu-volkan-aydin-in-esi-yasemin-aydin-kazada-can-verdi-3932582",
-   "date": "2026-12-05T12:55:52Z",
-   "source": "Habertürk",
-   "tier": 2,
+   "title": "Serik’te otomobil ile motosiklet çarpıştı: 1 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQaVFJdmI2dDRJcDhxZUJsTXdndGVja0p0UkJUWFBqWi12TER6ajRfWkY0emEtLWszMjNMVXdsR2RsbmxkMzk0Y2RhcmxoQVFLclNUem90V3p3XzVEZE9ONkxnRXBVWWFIcl9La3BOUnhqaUQxbDRVdXRFS2FidlFGYVZYNFJuQ3QxbFZxeWVidHhLU1RPV1ZSLXI2MlFpOFdZdHc?oc=5",
+   "date": "2026-12-05T12:49:49Z",
+   "source": "İHA",
+   "tier": 1,
    "confirmations": 1,
    "also": []
   },
@@ -520,6 +509,15 @@
    "date": "2026-12-05T12:38:39Z",
    "source": "İHA",
    "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Avlanmaya giden güvenlik korucusu kayalıklarda ölü bulundu",
+   "link": "https://www.sozcu.com.tr/avlanmaya-giden-guvenlik-korucusu-kayaliklarda-olu-bulundu-p386984",
+   "date": "2026-12-05T12:30:40Z",
+   "source": "Sözcü",
+   "tier": 2,
    "confirmations": 1,
    "also": []
   },
@@ -556,6 +554,15 @@
    "date": "2026-12-05T12:22:00Z",
    "source": "Milli Gazete",
    "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Otomobil önce minibüse sonra duvara çarptı: 2 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQM2FrVkJoMkxDMlQxN1pGcnFPODNScVVIamJLNGpZWWxpOGRIbDFQMUtnUUpBYUc2OWZRcEtlVVJMbF9Oak9EUXlXTXZyTlFWaUFsaEJmeVNsdHcwYWZKWjgzRTJpMGlZRWNqd2hGUFIwSU4zbXZxc0p2MlM4N0pTcVJhNVNsLVh2em5FRS04X0pTb3JXeHVISkpmaWR2dE9taUE?oc=5",
+   "date": "2026-12-05T12:20:22Z",
+   "source": "İHA",
+   "tier": 1,
    "confirmations": 1,
    "also": []
   },
@@ -627,15 +634,6 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdC1rTkR2SDBFM0o2VzlCVTVsNXo1NmxBQlJlaTlmS2R2TnBLM0Z2eU5aYkxSYWIwTEZoRWlOdzM3MUVZSnBHdHY0X1FQQjlZNXVvNm96QVduY001a2NPYXBxYWJCek56M1FRRzU1dFVacFRoUFZtY3FfUGlMcVd6LWZ0dkgxUVk2cms3R18taWVfR3FITnQtOE9iMzBhVFN2VUtiN1hnS0ZlVTAxcGc?oc=5",
    "date": "2026-12-05T12:01:00Z",
    "source": "Anadolu Gazetesi",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Bir işçinin yürek yakan feci ölümü",
-   "link": "https://www.haberturk.com/gundem/son-dakika-haberi-bir-iscinin-yurek-yakan-feci-olumu-eskisehir-haberleri-3932580",
-   "date": "2026-12-05T11:58:37Z",
-   "source": "Habertürk",
    "tier": 2,
    "confirmations": 1,
    "also": []
@@ -716,6 +714,15 @@
    "title": "3. kattan koltuğuyla bahçeye uçtu! Doğalgaz patlaması: 3 yaralı",
    "link": "https://www.haberturk.com/gundem/son-dakika-3-kattan-koltuguyla-bahceye-uctu-dogalgaz-patlamasi-3-yarali-bursa-haberleri-3932545",
    "date": "2026-12-05T11:24:17Z",
+   "source": "Habertürk",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "4 yaşında son bakış! Ölüme giden Nefes'i uyarmadılar iddiası!",
+   "link": "https://www.haberturk.com/gundem/son-dakika-haberi-hayata-son-bakis-olume-giden-nefes-tek-i-uyarmadilar-iddiasi-hatay-haberleri-3932518",
+   "date": "2026-12-05T11:23:25Z",
    "source": "Habertürk",
    "tier": 2,
    "confirmations": 1,
@@ -1205,6 +1212,24 @@
    "also": []
   },
   {
+   "title": "Bilecik’te kavşakta motosiklet kazası: 1 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNano0ZGIxU3pFZ2w4dXFfTHAwMWt5THNmQ2puUVVkaU1odV90UzdYRi0wWm5rbXNpR1VfNzJsU091Z1pKS0ViYzNQWENLSmwtTGNYcjU4UHRQWnlSbmZHc3JhbldzYTJ5UzdNUjYwVklMSmhrR2VfNGlxZmxRWEI4eDZvWEVtNENNMlozYkdzczh6QVQ1ZjkxbzhZRjg?oc=5",
+   "date": "2026-12-05T07:01:48Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Afyonkarahisar’da saatler sürecek elektrik kesintisi yaşanacak! İşte kesintilerin olacağı mahalle ve köylerin listesi",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNZXVlaUZZcVZjWGVfLU9RbXBPSHVpNHdmUUhSeW9sXzRMVEtucGNJZUZNeEFud0hrTDVZT29zRHl0RDkzd0pJWlh5blBZQ29ReU9WQzlBNElRcEtJMmhHZ0Y1a2sycmtjcl9ldzNmbmF1WTJpUHFIMFV2ZmxnOWtGN3luZXAyMXRLMEFmWm5TckxvWV9rR2tVbFlhNEJOOWxLd25iMlV6azZDUnNVSHZFX3hPY0x3WlRYM0szcDlvNUdhVVBSMVhUOWJxT21FbFAwWmlJSmJObkduY1ktLWwyajNnYjRnS25ZTnA1cmMtd2ZWcmM?oc=5",
+   "date": "2026-12-05T06:53:00Z",
+   "source": "Anadolu Gazetesi",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Kahvaltıda yediği ekmekten çıkan şey şoke etti: Genç kız ölümden döndü",
    "link": "https://www.sozcu.com.tr/kahvaltida-yedigi-ekmekten-cikan-sey-soke-etti-genc-kiz-olumden-dondu-p386907",
    "date": "2026-12-05T06:50:58Z",
@@ -1250,9 +1275,27 @@
    "also": []
   },
   {
+   "title": "Bingöl’de hafif ticari araç refüje çarptı: 1 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOVjh0QzlqWWpnc0hoWU8tandLV0JmRFhlUnNtbTRISnNWa0ItTFNCeDFhdGtMMXBCc2tYbUx4X0t4VUxlV3ZHbktkUXpjQzI3QWNzTDdSTzI0angwUWpzeFVWQ2U1aXBlcFFtX3JuVWY3RVJhRGVIZWdCLWJFU0k5Um5MSUw3VUNOa2NTZjM2bUFhMXM3ZldLeFRSdkpPeUd4?oc=5",
+   "date": "2026-12-05T06:25:45Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "2 otomobil çarpıştı: 4 yaralı",
    "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOU1VITHBYXzROdUNNYTh4QUNEU0stMUp2dkxQZldqRjJZaGpBbnRGNmR5NGhqWG1Lc0x6RG5SQkRoeFpKSmtsT3JwdWVONW8xRnFGY1BRN3RrTFhEa0FoTkJETkxUWGNpcXlCaVk1Qk40em5maVh5d1VHMXkwRWF0NEwyMG40dDNyNFE?oc=5",
    "date": "2026-12-05T06:20:20Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Otomobille çarpışan motosikletli ağır yaralandı",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNalhudzlyRGFFQzdoTUlYMEJYQk5SeVp3eExjaTdoSXdNU2RkTmNmODhPNm9MUXZ6S2NSYnViak52Nm42WkNOc256bVhtMF80VjVYNFBTX2RoaE1vdjhxXzFuRmx1R1Nob3p1STlBY1hzcjJqZS0tbVE1dFQtUTNfMWhmWHM2YUtjeHd5a1dfd3dncDBOb2V4dWVjQjBtZFRfWWpV?oc=5",
+   "date": "2026-12-05T06:09:14Z",
    "source": "DHA",
    "tier": 1,
    "confirmations": 1,
@@ -1288,6 +1331,15 @@
    ]
   },
   {
+   "title": "Maç sonrası kavga: 4 yaralı",
+   "link": "https://www.haberturk.com/gundem/mac-sonrasi-kavga-4-yarali-3932499",
+   "date": "2026-12-04T23:47:29Z",
+   "source": "Habertürk",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Bursa’da 5 katlı binada doğalgaz patlaması: 1 yaralı",
    "link": "https://www.hurriyet.com.tr/gundem/bursada-5-katli-binada-dogalgaz-patlamasi-1-yarali-43402155",
    "date": "2026-12-04T22:48:01Z",
@@ -1317,6 +1369,15 @@
    "also": []
   },
   {
+   "title": "Bodrum katında yangın faciası! 3 ölü",
+   "link": "https://www.haberturk.com/gundem/akhisar-da-bodrum-katinda-yangin-faciasi-3-olu-3932485",
+   "date": "2026-12-04T21:03:15Z",
+   "source": "Habertürk",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Umur Talu | İşçiyi yak, milliyetçi Mercedes’i gazla!",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWWsyQXBUSThZNFMzN3VhVWdKQm9pNHUzSDdOOHlqTWp4VkJ6VWNMVUktUV93V1pRWVNRWlE4VmwwSUxjNzF6dUdlbHZWdjNPSXoxdVlaU09KX0dhYnB1VFl1OW9VLUpMQWh1ME9GLVZ5emZPQTRybmRoZUZvYnJMU01TYl9yT0Jr?oc=5",
    "date": "2026-12-04T21:00:00Z",
@@ -1339,6 +1400,15 @@
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQaEQ3MDFYcFk3T0Zwb0xzQnlkUEVPdjk5QWNWb2Q2V1AtMC04RDlKNm12NFdUa1U3YnVuejJ0aGVQaENqQjJPLUVLMkF3My1CVGtFcnJDdEpQWnNUNDE4MUo1djhSZGlRZGtvWDlBYzd1S3lURm1wR3pyNTVva2NhQ01NN1NCMTFWSXpHUy1OTUlaRmRkeUdBa0RBNXJSZHNxVEoxNldXODA?oc=5",
    "date": "2026-12-04T18:50:37Z",
    "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Kayseri'de silahlı kavga: 1 yaralı",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQXFYNFU5azFjRkM1cHpNbzZDaWVfRS1iRjh5bUJ6cmFucDhHRjNjRWNWajRwVUZJYVJ6MVNTTUg1bEg3bFB0eVYxY2I4MkxCZnhqbHV5QWtkX3VpMVItbDdoWVo1c1RSR0RGekNnWkloY0o2dzBRc29Kcmp3TnBqNTU5N2hJNE83cXh0T0YyRQ?oc=5",
+   "date": "2026-12-04T18:04:35Z",
+   "source": "DHA",
    "tier": 1,
    "confirmations": 1,
    "also": []
@@ -1383,10 +1453,28 @@
    "also": []
   },
   {
+   "title": "17 yaşındaki İsmail’in acı haberi sevenlerini yasa boğdu İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOREpxTDVlbzFXdkpHX2RpaWU2Z24wbmlxRzdhZXVjbGg3UUhIYl9tTU44QjZhM2hvWW00a3RTUV9QQUxRbU9tQlpWUVFsVi1TSk9ycEdDbmI0N1BZLUNHaDJDZ2EwT19yV0dscUpaYmpWNGkzRlExT1F5QUEwSldYUW53NVhuWDluUmJ3NndGQnA3MHI0ZU1FYlRTQUlNLXRSXzN4UHEtYw?oc=5",
+   "date": "2026-12-04T15:33:50Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "KAZAN",
    "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IOGsxYkttN0RpY3g2QndLNHRXYXdpLURmTjZVQXpSRG1RTkxmQUNra2YtSzBBM2tOaENWZk9kdlFaY0RHMzZsLVlJNE1HUG9rcWVEeA?oc=5",
    "date": "2026-12-04T14:44:06Z",
    "source": "ANKA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Ordu'da kazada ölen sürücü Samsun'da toprağa verildi",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMl96YVZhMTJsX3R5WXZOZ1E5NWR6MGt5ejhTUDFENVpZcDdtb1Y2OW5aOExXVDFwd1N0SW9zaDhEM183N1dfM3gyZWhJVGpBZ2ZkYy1wV2FveE1DU1oxc1c4RkhFSWpmdFNhZ01wX3U2VWFxcWVtb0poc0Nlcl9qeEhrcWhvMjkxd1hoSnRoa2tCVTVtTWF4TnNJN2RlSmNXTGR3?oc=5",
+   "date": "2026-12-04T14:40:41Z",
+   "source": "DHA",
    "tier": 1,
    "confirmations": 1,
    "also": []
@@ -1484,6 +1572,15 @@
    ]
   },
   {
+   "title": "Sağlık çalışanı, evinde ölü bulundu",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdDR0bUFDNnNBWktCbDBXanFMd3AyOW56RUlyTTY0VTI4S05hTk1mbVBxRnk0ZVRYVTBGTVY4T1dBcURXcWhDMUNERkdsYk5KeG9FQkVYbFFtSEZXMUdmc3dONENJNFVGVG4xb18yM0J6WnBBY0Y1aWJqdEJTd2tfeGVfUDZaTFoyRmpidFJNcXBBcEUzaVE?oc=5",
+   "date": "2026-12-04T13:50:49Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Ferhan Şensoy kimdir, aslen nereli, kaç yaşında ve neden öldü? Eşi, kızları, kitapları ve tiyatro oyunları",
    "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOenRlcGxWYTM0R2dQSlk3MW5MbER2ME9sUmJ3eXg1Tl9ya21EV3VHdmJxNHFjREZZUlpWNWoxcXFUeEFrcmRDNld3ZUQzNGxPQ0Fwd3BnVW5Mazd2QnFtYWRaMHYtVk9xSjF0UmJyRW1ZOXVBRXN3Z25taml2dDdScnlIX01NdTVMSFZKSTg1eElJMFplSVphNE1RTWFUV3BMRGVQV3NBa0xVOUVZMTM3RDM3ck1ibFRBVm02NkRaWFNrTFd3c2E2MVZtQ3I?oc=5",
    "date": "2026-12-04T13:46:00Z",
@@ -1523,6 +1620,15 @@
    "title": "Merve Kavakçı Gürcü mü? Babası, annesi, kardeşleri, eski eşleri ve kızları kimler?",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWhLYmV4VEMtTzRacWFVS0pUN1V2YmZxRkh4dzZwVHBMcnVDT2dfX0c5V3E4VWkxblNGcGF6MzdxZ2xMNEtFeGJaR3J0ZWV4QzF2XzMxeTBWeUZ1V0RpWE9ZTmUtTEluVG9FVThEd0V0amlwYUF0MmVPS0I5VTloNDhaenotVHJWSXlzTlNMb0Q2V3h0QjJ5Wl83MGpTTDYtUnFxSlljU1VsaVhu?oc=5",
    "date": "2026-12-04T13:29:00Z",
+   "source": "Milli Gazete",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Mesud Barzani aslen nereli? Kürt mü, babası kim, eşi ve çocukları kimler?",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOOGdsOFg0V3djZGhhUUNoZjdqVTR1Y25kajctbXZIS2h3WG9GY0MySTkzZi05bGZNbUJwMzVOYU16WlhoelJhakNaekIyUmJNRHJzWTBmazdWVWxoZ0p2bHVMVEUzdjBMaFkxVURtR3dFRU5rSk1BS3M4OFpocnBYcTNPN3Y3UkFjemtfcEJ5c3oySG11VG5Bd3FyVEZuSjIxZEE?oc=5",
+   "date": "2026-12-04T13:19:00Z",
    "source": "Milli Gazete",
    "tier": 2,
    "confirmations": 1,
@@ -1592,6 +1698,15 @@
    "also": []
   },
   {
+   "title": "Kaza ihbarında sürücünün bıçaklı saldırı sonucu yaralandığı ortaya çıktı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNR2pWUF9mdWlRTUQ3dF93NnR1VUMxbDRyQXdvM2tTeXdDMzhLUndVdTR5elpSMS03a3hzRHhLRks5NzN4UGpDUnQzbk1sLU9xWmM0cjNGSE9jTWd6dWZ1aF9UX0gyejg1WnRBVUtOejg0UHYzM3dENnltVHVwcjJkcVB6dUlHa3cyQnFvcWYzOTFad1BCTFZtMkg1UmFCMndLMlhYaVdwT2pWeE1NUHRVams3T2V4T191VXU1Ng?oc=5",
+   "date": "2026-12-04T12:14:57Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Bolu’da SUV ile çarpışan motosikletin tekerleği koptu: 1 yaralı İhlas Haber Ajansı",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOby1MTTcxejhDeWxwTjdJcWx1NGQ1dGtFWVZDMUVlb3ppa2JfYUJzSm0yaERjcWQ2UkZIZG90Z1NSOGhUbHNWeTRJcFo3c1BhTENpNUh5bm1mWGRXalU1STZTbmlJamZTbVNGWXRYSE9DNkZuRGVsRDh6cDFDY3F2N1VCdTJ5MmZkOXJFSmRzMVFRRTlGVUI2ZHN1TjVac2ZPOEtUcGZZamgxTks4YlE?oc=5",
    "date": "2026-12-04T12:09:36Z",
@@ -1613,6 +1728,15 @@
    "title": "Osmaniye’de 3 aracın karıştığı zincirleme kazada 1 kişi yaralandı İhlas Haber Ajansı",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxObUxsbWY5dXpYQ0FYYlRsbWJTYkdLT2lJQjNvWWFOV0c2RkNBd2NkVnlTdEFqQWxpbzg1aGU0RE4yWGNJYkJTUmxaT0N6LTFoeTl0d09ubHAzeDZnNDJETmYtakNXV0hjZTl5b1ZBekp3d2VYcFotNHphd01tVU93ZE1Dc01ReWk1aGFDSkxFVG5iTmpZeEI2a1pLNzZZWWY4RmNsUHNOWjdSc2FhR1V1dW5ZUksyZUU?oc=5",
    "date": "2026-12-04T12:02:46Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Araklı’da hafriyat kamyonu takla attı: 1 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxObTA4UWdtQXNmRkN5LUVadjRjUWJISXJGVjVXdGZGc0Q0R0t5TXBVWi1HdTRWSzRhbTZ0TXF0ZG1vaWM3U00yTXpWVlJhdENpdXlPVTBVRWxPMlpYc1N3TC1VSVJySGtyNDZtWUdCTm1NTUIydDFfQVMxbmJnZmxWUTFZYW5XWWc5emlRY0xLRF92dHpNLUkyeXdYTEQ?oc=5",
+   "date": "2026-12-04T12:01:22Z",
    "source": "İHA",
    "tier": 1,
    "confirmations": 1,
@@ -1853,9 +1977,27 @@
    "also": []
   },
   {
+   "title": "Omurilik felci olduktan sonra amatör telsizcilikle hayata tutundu",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNYk4zazRVb0d4ZlJVY0RoMlYyMGNwTlAyaXJZMmtxTkxLTUR6Vngwbm5qczBKVWtFanlpRTk3cTJFbXZfOXVsRThGTEtlaUd2cnZlRmxDazlXNWNfMnVVWE9pQjFmVlJGZno0M3c2VXFkTnRHQkU2QnBCSWpONENvWjhpZ2l6bnZ4THA5cy1yTXJIb3VGQWM1MXVpZVYxMlVoUWZ0N3M2YmZfMmlM?oc=5",
+   "date": "2026-12-04T10:08:00Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Konya’da otomobilin çarptığı yaya ağır yaralandı İhlas Haber Ajansı",
    "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdHJsNkdGRXBmeVVGNnJoc3dIbUNhNTdDYU5qNWkzOVRYenVYMVhXWU9vYncxMl9aM245eW5MZGdDUnhMY2hHUTFzU2syRG10cTB4TW5OeGV1MVI5NXR3OVV0TUFkZEU3bHdXWUluWU9TT2J6RnlqMXZDM3RXZDA0ZmczanZGUVg4cURFN2dHeDZSSHZCYUpnVENFX2g?oc=5",
    "date": "2026-12-04T10:03:08Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Kontrolden çıkan tır yağmur suyu kanalına düştü: 1 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONmZEV0pfOUl2YzdYXzRwVkY0aDVGWklab2x3QTZCX0R2UDhlSEVoTkhlbG81OVdPcW1nckxwMl9CVXF1ZGhFMUQtdm43azJsX0RlczhJRlpxdl9BaWxaT1h0Rnk2My1yOUpGelJvb3RLNHdVQVZWRThBVmFHWThiNm90bVRybndFWERIMjJTd3ZpZEp6RUhITUtZUTBhQUwwcjhHUU94Nk8?oc=5",
+   "date": "2026-12-04T09:45:50Z",
    "source": "İHA",
    "tier": 1,
    "confirmations": 1,
@@ -1880,18 +2022,18 @@
    "also": []
   },
   {
-   "title": "Odunpazarı Ziraat Odası seçimleri öncesi Hayati Yıldız'dan liste tepkisi",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOUDhCWlZwMGYyRHE4YXhVaXF0NDBhN056NlRNSjVGRVh4Y3ZmOFo5S2ZaaFAwUFd4cDhKRmd1b05ZOWpJNjI5Rm51R3hoR3g0Z09LM3VuZHppeEpHQWZ1WlJMVVpfc2NsMExUZy1zd0R5Mzc2TVBQTWJ2czBEeEdaQW9QMWxUM19NMndvWEw2Z2Uwanh2MUxsVGZuam5zVHp5TnBrM2g4Y0V3VDhrT0RVTHFWSG1LWDA?oc=5",
-   "date": "2026-12-04T09:27:00Z",
-   "source": "Anadolu Gazetesi",
+   "title": "Yusuf Ziya Kavakçı hastalığı ve ölüm nedeni? Cenazesi ne zaman, nereye defnedilecek?",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTWE0YmUwRzBfbkNTTDNsbmhacXRNM0QwVWlwYXJ6OXNRbDhZNTRvYnlNVjc1LW5URTNoUzJWZEVlRFVPNWdvS3dfTHFRdXRTLXQ4dlNVa24ydlRRME91U2w3RFI3NmZSTm9EQzRyYS11VGN6eTdXRkpyZ0NlQVM4V3FWUFNIVnVvUjV6cmNIU2xXLWIteVNZTWlvdloxY21BYVBPX1hnLUlzcDM0bzNVVQ?oc=5",
+   "date": "2026-12-04T09:18:00Z",
+   "source": "Milli Gazete",
    "tier": 2,
    "confirmations": 1,
    "also": []
   },
   {
-   "title": "Yusuf Ziya Kavakçı hastalığı ve ölüm nedeni? Cenazesi ne zaman, nereye defnedilecek?",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQTWE0YmUwRzBfbkNTTDNsbmhacXRNM0QwVWlwYXJ6OXNRbDhZNTRvYnlNVjc1LW5URTNoUzJWZEVlRFVPNWdvS3dfTHFRdXRTLXQ4dlNVa24ydlRRME91U2w3RFI3NmZSTm9EQzRyYS11VGN6eTdXRkpyZ0NlQVM4V3FWUFNIVnVvUjV6cmNIU2xXLWIteVNZTWlvdloxY21BYVBPX1hnLUlzcDM0bzNVVQ?oc=5",
-   "date": "2026-12-04T09:18:00Z",
+   "title": "Mine Alpay Gün: Terör, bağış, çıkar?",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE00Sk5DS3BKM0lsR0VYXzNpWkRxT3pfUGRaNjRCUGl3Vll3cDF5bjliWEY4Q0RPbkUzb3dFc2IydjRob0Y2cW9CRlE3YlJGN19jU2xueWlLcHVOa2Fn?oc=5",
+   "date": "2026-12-04T09:09:22Z",
    "source": "Milli Gazete",
    "tier": 2,
    "confirmations": 1,
@@ -1903,6 +2045,15 @@
    "date": "2026-12-04T08:57:00Z",
    "source": "Anadolu Gazetesi",
    "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Sarıyer'de karaya oturan gemideki hasar dalgalar dinince ortaya çıktı",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNTGx0Q2dzc01qTmNST3hubWhtVndiM3RWbksxX1FCRXBjZE0tNkplWFE0SWdjajhobzdUcVh0OWpmOTdTbERES1M0STBCZlJsNm91QTVwdXBieGtwVHpuWkZYOWNpcFdkUVo3TjBIQlZBakpZQnlsYVZPNlNtdFZnV29jNXh2bkxQSnBvdURXTHpBejNLRVhWaWpaUWM0eXN5UXlpT3pPcXp2SVF1QUhBWg?oc=5",
+   "date": "2026-12-04T08:53:00Z",
+   "source": "DHA",
+   "tier": 1,
    "confirmations": 1,
    "also": []
   },
@@ -2143,6 +2294,15 @@
    "also": []
   },
   {
+   "title": "Siyonizm’in hizmetkârı o işadamı geberdi! Siyonist İsrail’in en büyük destekçilerindendi!",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQTWlQMmtGVlc5MTV6NUtkQlJ2WHc1SmIzYkJBbEhYSTViOHZ3aEdnRWZmS1lWSGlydGoxUXJ4XzAyZDd5aW5VQ0pER1lKM1RpeVlGaTQtRkhTMk5pMmg2cVBqcmVCcnZrbDJmYjRlVFd6djNDRS1IaDl5eTNDWkN4bVdfb3VtcmNDU25GX3ZpZFp1NktlMTh1UExoZ21nSUNJc1NObm1SWVRRMU5mYXVRVU9DazB2V2c?oc=5",
+   "date": "2026-12-04T07:00:00Z",
+   "source": "Milli Gazete",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Elazığ'da virajı alamayan otomobil takla attı: 2 kişi hayatını kaybetti",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOekxFT0hVNnNJdmw3TWJwWUxNejNMUkwyLW9qbmNraHV5cHYwX0xsUXNtSGlFQWdaM2w1WnJBMGNOVVdHUm5xandMdXh5QWp6MWN1Slk5TV9Edm5yNG9FeTh4UEw4MnllR0pOeHZKZzItR19OSnRJY0tfemJ5RWdYTTJsbEstQmVmdkNUSE50cS04aUk4Um91OWtfZllzR0VVbmdrZTNkaFVYMDVwdWlBREF0WE9CQQ?oc=5",
    "date": "2026-12-04T06:46:22Z",
@@ -2155,6 +2315,15 @@
    "title": "Bilecik’te otomobil yoldan çıkarak taşa çarptı: 1 yaralı İhlas Haber Ajansı",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWmxmMlEzWXJhSkFyWnBSb0FRQjBvZXd1eGhtMFlkTHJzMGgtNWFtTnZLOUJubVlnTDVBbHRvM2lFdF9mcExBZzVzcVBfRVdBemVkRV9FUmxpR3VobWw1dDFqTDg3WTNHaUd4UGVJSXgySTdBQWs2ZVVJLUZ5MWxkbWM2S050eVBlTHM0QmE1c1pGMV9tS3ZKc1NzbzVoWEZobEU5dVBWcnI?oc=5",
    "date": "2026-12-04T06:44:07Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Bilecik’te otomobil beton direğe çarptı: 1 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQdUtJelU2YWY4ZWdXVFpUUUFFNmxKSVY3MGlVbjh4S1hMM0pYY3RtdW12SU9iTHJuTHBDMFpLSFdsa2cwS2U1ZFdpWVluekJlSGhpdVlKQW50Umg1NFFud2g4dDRYLUlrT19tV2FVcW9DbjNuZnpJWkJlQjdWQTExdlRMWHRFSWoxUWdwbVZTN2RRMjduMVNhRFpMZm1SQUk?oc=5",
+   "date": "2026-12-04T06:41:13Z",
    "source": "İHA",
    "tier": 1,
    "confirmations": 1,
@@ -2287,6 +2456,15 @@
    "also": []
   },
   {
+   "title": "Sevdiğim Sensin Esat'ı kim öldürdü? Esat nasıl öldü, kaçıncı bölümde öldü? Derya ile yaşadığı olayın ayrıntıları",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObVllOFNFQklBSXBidnlUMVMyUE92ZmtlME52bUE1d1pRWmYybHlDcldoRmktVk5HRTVLRi11eGF0R3VNS2ZiZFBBNjlfcjgzTDk2ZWpUUlpUMzZfLW1INEROVDRGcjd3UktfY0kzbTk1ZmtBZkhpVU9uQUJZLVlQVkQwR1JDM25WYXB1SGVYVElkT3JsUFowVGtYRUhZTHpEa2kzYjlnQkVSVHZnQ0NoUV9kblN4MFpTOVoyRm5kY3Jpa1VlOGpwZHdyeDBZNWRSdWpTaWp3?oc=5",
+   "date": "2026-12-03T18:10:00Z",
+   "source": "Milli Gazete",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Tekirdağ’da otomobil kamyonete çarptı: 1 ölü, 2 yaralı İhlas Haber Ajansı",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRUtIc1JJdFg1SG45cnBnbkFzeVQ5YXpIVzVKS1BQWUFNUGppRkpvRTJiQzNReUw0OVE4RzFPTFpqRkswWlFXajh6Z3I0eE15T2VCcGJpeTdMOUVhR0V4OElKM3gyVVNYRTdwSjI1VDhTY0tkNm1xczVxa2VXWTkzbnBGTnN0UEZiVEI1MkM5NkFVV2g5MzdSVTQ3TzVvODVDMGVvTDhR?oc=5",
    "date": "2026-12-03T15:57:45Z",
@@ -2323,6 +2501,15 @@
    "also": []
   },
   {
+   "title": "Göztepe filesinde başantrenör değişti",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUFhfeDRURlNsVXFhZGxmUWZrcERXUW1KTU5Lb09MNU1SOE43Z0V2T0JvR3pSRTVuOXBqZHNKbkRGWEQwU3ctVmpJSG9jdGFkNlREajRwODJoaURibnlGcHZMNjdCQ0VfbWQ5UlpRQl9CdVMzamtJQVFsT2tmNk43emtKWGt4STBSSjVFX1kxYmlJcWc?oc=5",
+   "date": "2026-12-03T15:48:40Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Suriye Deniz Kuvvetleri Komutanı, Suudi Arabistan’daki tatbikatta hayatını kaybetti",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUGpFVXR5NmhnQVFQQ2t5MFF0Y1lyT2dUSy02cHFtaVo4UUlPMjExVFRUb0w4TllzNUhfd2hkNGRjRVdsbjBIR3RMMHNWRVA5Z0QwR1RLY1pNR012d3d3NWZOTDZLRWtKMG1vYU9LVm9JcTdXT1J4NUwtSXpFbEpmZ3JSaXhDRnAwWTJCeUFkLW1Vc0h2RWhwcTMtZWZ1eHZlRnZBemlGaTBDbE0xLVJyMzVLTWc?oc=5",
    "date": "2026-12-03T15:42:00Z",
@@ -2347,6 +2534,15 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSWxYTG5HU2dtdUpqb2ZaaVlOc3owUW5fVVU1dUYyV2RSYmttTzdydWp5TndOR0Frc0V1ZUNJc0VCay1leVNMcDBGbWFjQnZfb2JuaFRwM3V0LW5hQ1VtdGpXQURmT0VxeXhoYkpXcUx6QmJ0ai1lRTAxM21Jc3dFb1BDUG1tTGlhczRHRlVsemg3bmlDbjUtV0diZURia0xnb0RFQk80S20zdmxEZ1dfRTRtcWFXNVJT?oc=5",
    "date": "2026-12-03T15:09:45Z",
    "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "AB Komisyonu, Suriye'ye 175 milyon avro insani yardım yapacağını duyurdu",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY2FaNFN2QVczWU1jZEJhcUNpMHIzSjFzTTRfdE1lMnVSY3NXb2FXaGxweE5tNkpzT3Vvb3JsVGU3UTBWeVNQU2lISDhCc0VqRGZ3VTQxMmtQaGlhZU0zZUN4NzMzRVhKQ1FRdS1NbXVwYjBjMUFDY1Y0ODlpWElJU241UWpWdV9wRHNYTFBkYkZNSmxGcEdKZU9qVmVXel9pbnNfbVVrRjJlWEk?oc=5",
+   "date": "2026-12-03T14:50:44Z",
+   "source": "DHA",
    "tier": 1,
    "confirmations": 1,
    "also": []
@@ -2498,9 +2694,27 @@
    "also": []
   },
   {
+   "title": "Rusya: Moskova bölgesi 520 İHA ile hedef alındı",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZTRvdC1FbTM4T1VFemxLSDJ3S2VWT1hMRjI0NndoclNzX0h3MDBJVmdjMlFhSlAweFYyOHV0MmtOOUpNd0E4REt1Qm4xRmlSWDNCNkpQYVlRSGZ1Vm5SMko3V3FWWW1Vd2g4T19GZXd0RmppVHZRNlJfbU4tYjNRaWhyT0l5N2xRSV9J?oc=5",
+   "date": "2026-12-03T12:14:34Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Otomobil yan yattı: 3 yaralı",
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPemtpeTFZSmFQb1EwR3ZwWmZKbGlYby1zS1d4TEVodW5mcWNHWGxYbFVKRW5fOWJpcEZxeG9kMHRKU3lBSTNKaW5MWWt5YTkwZWI3R3JKLXNuTlVpZFlJd09LcjFYUzBiRVBwWnBzM1pUZEptTXBsVG9wWlFhRTkzbkN6YlI3ZzhvdzJBQ2Fzbw?oc=5",
    "date": "2026-12-03T12:10:36Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Ankara'daki YHT kazası davasında 9 sanığa ceza, 1 sanığa beraat talebi",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOX3hGUlF6dFdIX2x4aEJEdWJud0NsZzUtbFNsX0tnekp4UXl4TTFtcmNMRWp0N3VBbEE4d3RraU9RaFJRcTlyNnV5U0xyZ3FGYWpfRjJKV1FZWFp6aWtBUVQxZmVXQ3E4azBVWDJjVnJoelVVZkNKSmZtQ3hJaHVkMDFYbW5CRlRULVBxek4yUXZFaFduaWpCcmUzMHlzOHkzQVp1ZlhNNnEtZw?oc=5",
+   "date": "2026-12-03T12:03:51Z",
    "source": "DHA",
    "tier": 1,
    "confirmations": 1,
@@ -2579,11 +2793,29 @@
    "also": []
   },
   {
+   "title": "Mecidiyeköy’de 9 kişinin yaralandığı kazanın ardından çekilen görüntüler ortaya çıktı",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOcFdQQVEycVcyOVg0Q0QyTS11WXo5dF92R3dPaWRQWk00QnFEbXlkYWlTZE9hck12alAyOUtaU0pJeGlvU1RrUkRMNllvMUNmZHBadHRNeFRydy1aUEtwRGtrNHUybEZvMjlrVTNnQmhGR2ZFaGhVZk12WkdpLTZmZVlGa0tFZVRLeG1jbUhpZDFvOEZiRjlPZ1ZLQkpIS1FNSno0bFkxcy01a0dXVEQzZXU3a1FFMHdmY1dPWl9MZm1MQlFCamc?oc=5",
+   "date": "2026-12-03T08:40:00Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Serkan Özcan fon vurgununun faturasını açıkladı: Vatandaşın 5,9 trilyon lirası yok oldu",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQV0QxWHNHa3RFRlJZeEd3cngzMFdCNW9rREdwRWRyOHB0X3pQZ0djdnRLbUd5bzZNenhscEdxbEs3RHhycjBObEdXS1QzM1A4T1VjRWhvdWR1ai1Sb0J2dVl6OEl2bjhHRGZRVWpWYV9yNElCY0RqMXlyX0pRQWR6ZGVmMDhWWlFlVEdxeWx6UVpxbEt1VUZySW9tTW5sQUFXMXA1TUdtQjJ5V1MtWmhEQzZZbk9LQQ?oc=5",
    "date": "2026-12-03T08:28:00Z",
    "source": "Karar",
    "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Trump'tan Kongre'ye 1,5 trilyon dolarlık savunma bütçesini onaylama çağrısı",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQWWpLaU05WHFONEw0c01FVmVWbDhmWk9WZGp2QjhqU19qZEJxS1ROejhaX1JsSWhpNmNIM1RJZnc0TDg4S3dkUGR3LXh3RTdFcWxnVUkxOVRIRjFfT1NfSHFWTmNvQ1pFMXBjdF9NWjI0TXpHdXdnWWxlLW1heFJzcW85d01McjdqSU1aYURTZFdZS1J4UE10d1B3Ym1MajA0MmJob0tQMy1Ua1c2c2pr?oc=5",
+   "date": "2026-12-03T07:54:13Z",
+   "source": "DHA",
+   "tier": 1,
    "confirmations": 1,
    "also": []
   },
@@ -2633,6 +2865,17 @@
    "also": []
   },
   {
+   "title": "Gaziosmanpaşa’da İETT otobüsü ile servis aracı çarpıştı: 7 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQjRDb2pDb09ZN0lNMVdVTTFBU1BzQlllMEY0em5lLTZRNVFic2JSTWFDSFhmSXRtZ3FiREwyR25KT0s1TlRoTldXMXR6SG9GQUcyekNnc0ZiTm9wSWxtci1WMW04VFZ5T0pVd3p0MUx1WVBRNmIwR2VHTlVHRGczLS1WVlNTRFVQWG54WFVQc1FlNFlma2Y4N2NobHlPQk5wQXNhZ1Z3Yjg2Y3g3VEtNdm9rOXczQQ?oc=5",
+   "date": "2026-12-03T06:07:51Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 2,
+   "also": [
+    "DHA"
+   ]
+  },
+  {
    "title": "Kontrolden çıkan otomobil yol kenarındaki tarlaya uçtu: 2 yaralı İhlas Haber Ajansı",
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbkdFYTk0a19aN25YVm8wbHdWdGJ3U0FWeEMxTS1RRS1ETmNZdmx5MVliaE9Ha2ExRlN0Y0RGX2UwNXVpOFJYZ2loeGhPc2VNZ1plVTdEVFAzUHprUHNnZWtKejBlQk84V2tmcG54V0tUalBFQXU1MHNNbU5FYWxDLXl1SDdVbHByOUhCMW96b1NsWDdSaS14Rkw3c2t0V2tDWHp4VXdERXd0Vm5SX2doaUJqZ0hEVUk?oc=5",
    "date": "2026-12-03T06:07:25Z",
@@ -2651,15 +2894,22 @@
    "also": []
   },
   {
-   "title": "Gaziosmanpaşa’da İETT otobüsü ile servis aracı çarpıştı: 7 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPTkl3MTBrOTQ0Tkk5QzlMUFNXSlN1Mi0tSTBjbnU2cUdsakVDSkFycjJua19kZkt5S0tzNGdsUFJjZkFweGZVcUJTZ0R4cEdaZmt4U2pYUE93SXU1Y1BkRzBzQWtkWVl2YzQ0bGZlcy1rYVllMUpNbThKaFpkRTBOMlhrZXZOcjc2Wmkwc0ZBTC11dDRsN25adDBvc0ZiaTJpUnJz?oc=5",
-   "date": "2026-12-03T05:41:00Z",
+   "title": "İstanbul'da İETT otobüsü ile servis aracı çarpıştı: 7 yaralı!",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNODVnNF9QNk1EMGVST29maUpXaVFGRl9oTHA4a0pxak5WNlU4aUJDak84M0NfLWlGTjNEX0VDNGhxV1M3bVc2U0Vsc1FERVlGZXVOQVc0bmtzaU1GSHROX2xCTjE3MXZyaEZIakRxYXpvSkw0Tjdrci1XTkdrLXR4ek9YeWRLcUVTTGVOQjVaeFRDZUU5aXpJ?oc=5",
+   "date": "2026-12-03T05:39:00Z",
+   "source": "T24",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Trump: Rusya G-20'ye katılacak, Putin’in gelip gelmeyeceğini bilmiyorum",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOeDB1LTRwUzNMcWtRT0wxbEdtUmJZLVBDVnpwWENucnNiREpEeVFwTXVNX3pMTURILU55WFdFUFpGSFA5X3NFbV9nSmlLeTk2OE5fVG5CTi1SckVTZnB2SXRkU2I4T0RFZkRtQkFrMUxLNHlzTUxxOXhDSG90Q2xGTGxYTHU5WGVQRV9ldVU1QjRsNGU0end4OXBHd2V3ZDRvaUhrcXVBWQ?oc=5",
+   "date": "2026-12-03T05:18:32Z",
    "source": "DHA",
    "tier": 1,
-   "confirmations": 2,
-   "also": [
-    "T24"
-   ]
+   "confirmations": 1,
+   "also": []
   },
   {
    "title": "Tanker devrildi sürücü hayatını kaybetti İhlas Haber Ajansı",
@@ -2716,15 +2966,6 @@
    "also": []
   },
   {
-   "title": "Kırklareli ve Tekirdağ'da eğitime kar engeli",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUGVGdTUtMFlrdHJHY2RtNEFKQ2NzeHJHUzl4M0lvZnNJQUxnRDRFZEh4ZU9ULUVNQ21tdkY3ZFIzSHVGanEtM0EtLTkxZnM0dDVhSFVhOWFBaFFDSTNUQjhQMlE5OHg1ZXlPZjFGODdrd0tPcS03Y3NCNkZYVmV4MEJQUF9jQQ?oc=5",
-   "date": "2026-12-02T20:36:03Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
    "title": "Arnavutköy'de 6 aracın karıştığı zincirleme kaza: 11 yaralı",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQYVNhby1mQmVrV094QkdCRi03Sl8wbnJuWG5na2NaSTBKV2JwRTlZdHFURHNqV2pjZFFCVm5TSkdpQ3hqMkw5bF9FaEJZSWt1Y0VGV3R3QkdMUzFjdDJXR29GbzJnLXE4bDVEdG1NOXlZSmM1dmpNSURDM3pBUE1uZkFxWWdWcGIwbnJyd3JFVC05S1BNeEw0cUo4Smh3SnRNZFVnMmtMalRGOVBScE1fSUZB?oc=5",
    "date": "2026-12-02T20:07:52Z",
@@ -2773,6 +3014,15 @@
    "title": "Gazipaşa-Anamur yolunda kaza: 8 yaralı İhlas Haber Ajansı",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOSlBUazd2Yk5fSDlyOUdfU3JQaXc3RFM0bXJxVTRnTXJXemVSNXdaV0ZRRXhnWmhjYnc4anlfQ2xRRTVpTzU3WG81cU8weHNjUXdCV1lfNTZyNUM2VFZ4ZzJ1YzhFTTI1eTdxMS1McFd0dUpMX2xueXBzYW5LbElncEtkQWxKdWY3M19FR3VyRkI1QQ?oc=5",
    "date": "2026-12-02T17:33:57Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Mobile-Video Haber Detay",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAwZ0RfSEI2a1RmTlJLYnVpZ3RtY0JZQmFMeUhpeVhGUjV4b0JZY1NTQUJJcEt4VXo5eDMtZWdKWmIxM2RaaFBfLUJfVkE0dDhRaloxTUNYWmtzbkxjMUxOZEtydVdlSUNDbmpnZC1pSjZCQnVka2pUeHRFWHBhdVE?oc=5",
+   "date": "2026-12-02T17:14:00Z",
    "source": "İHA",
    "tier": 1,
    "confirmations": 1,
@@ -2961,10 +3211,28 @@
    "also": []
   },
   {
+   "title": "Üniversiteli Berfin'in öldüğü kazada sürücüye 2 yıl 1 ay hapis ve tahliye",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYzd4QnlxMG5EX2hOTE5SMm5UTG5aTndiX0FwdW9SelRVVDliQ2JKLVh6UlZZSWVFbUFPUEdPVllUVWpYSXpyUDNUVzN1eDJ2dHlpMnBFSjBiVGJMSE5oWk9kMHE5WkhCOWVBUENUNjB2ZGlsX0k1bjhSZ2h3UE1UNXFweTB3MDNIMms1SDdHeWNMUk9jMVdOUUM2T2hILWJlUE05SkRZTVpLNGxTeXhF?oc=5",
+   "date": "2026-12-02T11:30:03Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Balkondan düşen şahıs hayatını kaybetti İhlas Haber Ajansı",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNX3lNdmwxdkIxVnZFTGxadWpnU3k5R0c4Mm93eDc1MWhSVzR4bDI5QlpZNHJJRWFQbjlVNUxXazhWQnhhMEJBcUpHbXZsLVFBczdXN2lnLVgwZmRHWFl4M25qYUtkNFNlLVh6NFhINzJxTEttYnNCQXhuM3RtdHlVVzM2SmdONnVNME44T01iRHptYnBf?oc=5",
    "date": "2026-12-02T11:28:03Z",
    "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Buzlanan yolda şarampole düşen otomobilin sürücüsü yaralandı",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbWUxLUdEMTlYNlhYQUhKNEJJelhiQ0pSdG02cFdqUnZXMDhSQ1E3OVA2a05GczgydkxoYlFNT0pDZW8tNktkT1VpVm1xaWpSbFZiZi14UjRpSkZiX2xPY0tkVWpORkdUTDBYUFF1V3dtVGtCRjdqYlBKaVVUT2tLVVBwMVlhLWstZ0NWTVBfNk1kRkUxOWlXbW4yRVA4bmN4eE5KYjdNN3pneEl5?oc=5",
+   "date": "2026-12-02T11:27:17Z",
+   "source": "DHA",
    "tier": 1,
    "confirmations": 1,
    "also": []
@@ -3001,6 +3269,15 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOU0Nra19KUExURDgxQ1dzVEtKNHV2dGVTaXhGVFdick1KRVBHVzVndlRzdGJ2Z2FnN2c2UnROckZabUhxTFZoZkFuTjFUZ3F2Rk4xM3RoSTlfd1RUTDlzaDhyUHBfRWoyWEpNWnZMM25EUzVPX1NRanA2QXZJWGFUb0Uta1JQakVySTRnblpJQlRxYlBUSWdJWTZiMFo1MVJDLXU5alEzZ3c5LTZhYUFoS0ZFUXRPUDg?oc=5",
    "date": "2026-12-02T10:41:19Z",
    "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Sel sularına kapılan otomobil, 9 gün sonra bulundu",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNMmdfSjB2SW1hWEVIaXpnOGEyMXgyNy1WM3JZTEhmLXVBMVczenNfR2JCYzhneTM0LTBfV3Ixdmw2YzY2TlhXeUhoYXo0N1lDSVJEZTlKOXFqNk1kdzY2ejhYeURfUTlkb0Vsc3RXT2dCbGxCeGlaVW14aDBxY1M0WTlRWDNMVEFBeC1oUktvb1M?oc=5",
+   "date": "2026-12-02T10:25:19Z",
+   "source": "DHA",
    "tier": 1,
    "confirmations": 1,
    "also": []
@@ -3114,6 +3391,15 @@
    "also": []
   },
   {
+   "title": "Yangın faciasında hayatını kaybeden nine ve torun toprağa verildi İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOMzBzOUxvdmlndmhzcjJmZFhPUE5IQTFBc2Yyc3FyVVZscnAyTGxxckpUWEVsWGNyZExiWkNkTlFnd2V4NTg0WDZieXJvY29kWTlnUURMV2RnYk03UGttLXlIb0ExZXA5eGF4ZWdLbTNsOTRhUkJYTlRZNE54SVY4QU5uVU5PTWw0ZUQ2MHF6aUhDQ2ZhMXdqQnBETDVoWkRMMEk5OUdIWjYzU0RpbXh4LXFKbUw?oc=5",
+   "date": "2026-12-02T08:46:37Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Mardin’de beton pompası devrildi: 2 yaralı",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPa0FSWl95OTFMUVlIQkZSQV94WG1xWTRFWkFsZmxsY2d4bmpPclZha2J5TTJ0YXhWdUI3VXFhM01Lcmc0ZWxTampkb0xXRHBCc1V5b0t5Q1l4ZW9sN0VBUEppdkE0dy1DU0JoWXVtQjQ0Ny1rWkM0Z1p1MEVOUDlqLXZCdFAzTEMwOXNoTlVYaXVuLWdUNWZtNQ?oc=5",
    "date": "2026-12-02T08:24:51Z",
@@ -3134,9 +3420,27 @@
    ]
   },
   {
+   "title": "Bolu’da otomobil şarampole uçtu: 3 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNb2xUVFZqTlZGRzlCUlJ1RU5USGZtQTF2cEQ3V2YtMzdhT2lyOUpyTWVWek5meE5aQ0w3NGxYWi1lVzlTNXI3RXJ2bGNfQVJGQXNBVTNxV2lXamVhb0hTSkppNEJLajlKQWl5T25vdWxXSVJVQkx4QkJmNC1FNngya3dkaGRzRFJvZmQ1QjBnVUw?oc=5",
+   "date": "2026-12-02T08:17:50Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Edremit’te kaza yapan araç alev aldı: Yaralı sürücü itfaiye ekiplerince kurtarıldı İhlas Haber Ajansı",
    "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd0hUcTF1SjNzRXZjU0ljREhwVklZQ1pvalp5N0ZCX2lmLWx2bDFCTHU4Zm8yYndvQ0t2TUhrRDRlNkV4ME1pX0gySjNGX2ZDbm0zVFl2cEo3ejRya2tXX0dSQy1iOWtySFdjMS1UMFpEcWtlYlFuNVBraEs0OTNUdlR3XzdjdlN0OGRaNlg2eTNGXzF1Smx5R0c3SEVFTFJPRlFUZVJIaDY0T09JVFkwWEpaM2xSYV9QRkxvNG1hRE9HNUxTYWMzZUhzSjQ0UQ?oc=5",
    "date": "2026-12-02T08:17:12Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Aşırı sis ve buzlanma kazaya neden oldu: 3 çocuk yaralandı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNzdJbElpZmhtdzZTaTcybjRFODdDNjRtdVpQNTgyMGhGZDFJNk1MVldSeUw5Sk9adXFSZGhrc3RnWE56bjBrUFNrN2Q3WmYtendteWtVakZLV0Z3MDM1OUNXa2REMUh0czJId1U1WHBhLUV0aFRTbHRpOHo5cDZRS2dCMDFrc2t4bXhIbUl1ZlduWWhWMXRpbk81LUIwcHNPdFBUdFlWMHRsbmFRdHc?oc=5",
+   "date": "2026-12-02T08:12:33Z",
    "source": "İHA",
    "tier": 1,
    "confirmations": 1,
@@ -3161,9 +3465,36 @@
    "also": []
   },
   {
+   "title": "Asgari Ücret Tespit Komisyonu, 9 Aralık'ta toplanacak",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNYVhDc2ZZdGlkMDI2U0dsM0tkMTJrajZ0aWFoYWFNT3RHSEU1dUpBMlYtVXBfSFFRMmtEN2JqcjdWd21pRkMwcnoxd2F4Tll6d0p6cGsxamJ2ZVFqQ2ZseFBGWnc0cHZMdUtaOUNiejhKMUNsOUdVX3FDQWtkekhuS1F4R0VfMm03c1dSLXQxbWR5OGs?oc=5",
+   "date": "2026-12-02T07:24:00Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Mahmut Arıkan, Grup Toplantısı'nda konuştu: \"Bu yolsuzluğun siyasi ayağındaki isimlerin listesinin açıklanmasını istiyoruz!\"",
    "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOVHgzMzJWNV9XbVFoWFQzcHlzUTh0SGg1cmNmZUx0OEZHbUtmd2dpOUVxaEZ1YXFpcWlqSjJ0RmswUkNXdXR0SjlfdEZ4ZEdBS18yUTZzWlVTTjgtT25ZRXdFWW5SLTcwTHp0QVdlVERGVVJvd3lDUFBfeDQyNl9KSEJB?oc=5",
    "date": "2026-12-02T06:56:00Z",
+   "source": "Milli Gazete",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Diyarbakır’da yoğun sis nedeniyle uçak seferleri aksadı",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQbEMzRjN3Vy01WnMwZjdCZ3luVFIwbmVxUzhoM0M4bXMxeWFoSjNVNFE5b1pDZ2loUVozbDcxZHlEY1FSUWliVl93WEdLNnhzbVFxUWotTXFZWUJJci1ld0lIaGUyZllQdU1qcFN0aC1DaTc5ckFVY09qV01hdno1VVBEa2JMb2Ixa3VUNGVNZUhKRlpJNkhv?oc=5",
+   "date": "2026-12-02T06:52:53Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Soykırımcı siyonist İsrail saldırıları… Gazze'yi 'zehirli bir çorak araziye' dönüştürdü! Bir İslam coğrafyası zehirlendi",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOWlNZLW5EclhLdzkzTEoxNDh3TlAtUXpVdzkzS1NfZVA4NE5ZX3Btc0xtX2hDUm9wZVdCWXplWXRtNUtWd3VBZ29hZjVLWWJzVE1zczY1TnhxTnJySU0zQlhvcERtLW0zRHlRa0JSWDZXSVdPYzBEcnRoRnpSeHRjTGhCRGNDcEJmRGNUVTROVFd0LWY5VW14MHRPNGExWE03eHNhR3BtSF9lVXF1M2g4c3R5US1sUnpRQnh3T3NVM1o0MHJEYVpyZXBMZ2tQczV6R0FYOXFRYmZtNWFpYk04?oc=5",
+   "date": "2026-12-02T06:45:00Z",
    "source": "Milli Gazete",
    "tier": 2,
    "confirmations": 1,
@@ -3188,11 +3519,56 @@
    "also": []
   },
   {
+   "title": "Bursa’da iki araç kafa kafaya çarpıştı: 1’i ağır 2 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPTGV5OGN6SllxbWNiaVNOYXNrOFNiZWtmcElTNHliYkV4T01kam42UUdTM2pTczl4WWsyZ2FncmJlYWg4ODBIcmZfQUlHcHA3bjFpV3IzNTFRTjhtaDdfUVNUVzdnc282dHRSdm5IbEtySTNTcWFUMnNPNWs4alVZYmpvU3g4UlRWa3dEV29UWFNXSWVMY2xoekFCYmxCNkNlWTlZN0tn?oc=5",
+   "date": "2026-12-02T06:26:52Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Dışişleri Bakanlığı’ndan İsrailli yasa dışı yerleşimcilerin kiliselere yönelik saldırılarına kınama",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVDRHdFZUWXJQRFhwdEF1UlVYRzJ0N0JpdEg5RXlJRmVoOEIwaDJ0amh3TEdncHcxcUNKNlFlYUh1bE9RMi1EYTF2ZkFjVjZFbU9BTTJBeE9FemdMZjJLUlFRMWtJMllxS1JoOTR0QS1OLUpSMFVMa3d4QWVRUUZwUnJZcFJKTkxfcmNjbEhlWE5ISzMzS3kxcFNUaHBnZjlNM21LU1dyT2hoNnQ1aFI5amJrR3hkcmxnTFhsMUpONXU0REQ2bExtSmFQazl5V3FaS3c?oc=5",
+   "date": "2026-12-02T05:46:00Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "ABD Başkanı Trump: Türkiye'ye F-35'leri vereceğiz",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxObV9UellsQmY5cUxqQnF3ajJDLUQ5VjlTX0JsVUp3VnQwZmIzaVBSVkJfSzBmRmVHWmRFSGxnbzhvV0ZybFJ0VDhTZXFkXzZfQ085bjRxWjl6Qkx3a3NTMDloWWh1V2hvMXo4X1JSa2w2alFPcWlZeUQ4VHlUWDRpOFpjVklaNXVlZTVR?oc=5",
+   "date": "2026-12-02T05:32:56Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Warren Buffett 96 yaşında hayatını kaybetti! 158 milyar dolarlık serveti ne olacak?",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOc0RTdFA4MUI0Wk9zbW15NnV0VmZDUng3X2pCTy0wdHJ6V3Jrb1BmcU5aOGxmN2QtN3NWT3BHQUJjbGxjeWxnd1lZMUZEMTFXX29zMjJ3R3c4RW9TZmhLaDFQX2ZUbWlCdWJyYXVJRG90d3RxWHFqc0ZrbFVqZWEtaUJ6WnhlUVFwbXpuZ2drWWkxZHJCek4xeGNkMWVseWowbk1xRHB2d1R6ZmJvaXhTVW5n?oc=5",
    "date": "2026-12-02T05:19:00Z",
    "source": "Milli Gazete",
    "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "44 yıl sonra ilk devlet ziyareti ne anlama geliyor? O lider uzun süredir fotoğraf bile vermiyordu… İşte gizemli o ziyaretin ayrıntıları…",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPN2xUY09zU01sYmxrZ3hBMnhpaXFTZTl2aTRRLVYyUWhJMjltblEwWlp6QVlCU3NwR1VlOWlBN29FTUdnbUtDb2MzalMta3lsUHEyQ09Ga2Nkd011UkMzQjVoc2xKRTNZVk9jdVlpYnNrdjBGS08zWmNpQV8tcHBENTBlSVQ0cjhnZFJPbnY0MWRfYU5ycXBCeVNxZTdRX2xtRWZ2TmhydHk2TjFPRE03eEdkYVpQaUFzT3BmdU82eXhtdnM3TWcyWmxOaThyM1pTbnRTTS0zQXdaLWQ1SnBkcVkxakRTWW9BbWJXQ3VvZnZwd2cxLXFF?oc=5",
+   "date": "2026-12-02T04:30:00Z",
+   "source": "Milli Gazete",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Kayseri’de ekiplerin ‘dur’ ihtarına uymayan alkollü sürücü kaza yaptı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVkdGWTM2QTJCTjVyLVJiTEFIYkc0U0htWGdTS1E4bU1zbEd1Q1FVVUllZVpMelN4MHJ5QVZwYXNWSGZJOWw4S2kxRU1UZkdUY3dGUlUyZzdvcFRXc0JsU1pJNG9pbzBjdzVYdlRNZGNHZ0xrYlc4MGhfb3pfVDJqZmJvNnFSODJaSGV1TFp3ODdqU0dPcVdFSFpqSTFnUmhzUW92ZVJYYmFmWV9MSHp3UzdDUGo0VjN2?oc=5",
+   "date": "2026-12-02T01:01:09Z",
+   "source": "İHA",
+   "tier": 1,
    "confirmations": 1,
    "also": []
   },
@@ -3219,6 +3595,15 @@
    "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQdnYzaVFGUlpZaEZLcmFpRF9GYXd6dFdjcHhmREhRZlVKR2lvMXR1NVJ6eXVMSjR5eUE5U3dUanpiNGhkVy1ZQllDbWdZMVlhZ0dfYmNYYkg2a25QVk9ZNTl2OEVOc1hEYWtOQkNPZ2ZZUVdOUnRpc0ZfZnBXSFdIYktBeWk5ZEhGb2hCYTMtSQ?oc=5",
    "date": "2026-12-01T22:35:33Z",
    "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Bolu’da Mercedes marka minibüs ile otomobil çarpıştı: 4 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzY3dU0xX29Obk9zZnJrd2VpTU5ma3BvVzVPbUxEWlE0WE9UTkpXbmxBOWYzeDdabDY5X1VSbTBDS29PSWJoWWk1Z09jczNkTF9KWUJxQ2NZYVpWclVtc3ItWnRna2sxeEdoUUUtQmUwdFNFMDRIeHVoUUk3OENCb3ZhM0ZoSl9ON211cVZZcUFWeGpWM1lORGRCTjRHdzFobUtqSUo5Uk1yUnpU?oc=5",
+   "date": "2026-12-01T21:38:31Z",
+   "source": "İHA",
    "tier": 1,
    "confirmations": 1,
    "also": []
@@ -3332,6 +3717,15 @@
    "also": []
   },
   {
+   "title": "Trump: Eisenkot ile iyi bir görüşme yaptık",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWmt3NmJMdDgzVkZoNk41QlREenFGQkd1RGlvZ0ExSEdUdzRQT19KeWFRNnlNQWdOc3JFd3dWUnJXS3hHUDFacGNjdTVUVjF0Wm9SZUYxODRzRGhmaVZmbXZFRk0tLXFGckdrLU9pd09CMVZkZVlSek9rR1BZV185UVY4OGg?oc=5",
+   "date": "2026-12-01T17:15:28Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Milli güreşçi Mehmet Atak nedne öldü, nereli, kaç yaşında öldü, neden öldürüldü? Hamburg'da cinayet soruşturması",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS05vX3dlbmMxTWhFWEkzVHhPNWo4SV96bzAtRGM4UF9vb1JwajRCc0ZrT0hkN2hoMThLb1NnT2xCOGM3YUdZYzdNbWFKbmYtWDJHUThWT2RRbG9kbThwcS1yXzhmX2NYd3VWRVZNRFJDdEZ5a0RFYTVZSDBISE56Y3ltbFE3WkNXenBhek0yQmkwT1lkMHFQZHlWVWtzblc5MjZzNEVyQW45RlhrWWZqV256NmVlQkJuX3RMbkVSQzQ4dzBkU2lPQXdXQXA2NDg?oc=5",
    "date": "2026-12-01T16:29:00Z",
@@ -3431,6 +3825,24 @@
    "also": []
   },
   {
+   "title": "Emine Erdoğan, BAE’de ‘İyilikle Yeşeren Hayaller: Çocuk Kalbinden İzler’ sergisine katıldı",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNOEpCLWplMjU4eUxXS1NWbk5iUmFGVG9VRzMtYzhxQXBrSHlkSUl2ekE1V3QtVnBreDhKT2tkaDBmdHBCb3pNUzM4blpxcnBMdVplY05QTm1hQTBNUmh1b0hIUV9KTnFDUzlNYlhMc2g3bkFRNFp1NHFhXzhwbkhJeGpLZHB6M29DNjhUNmpabmhvVFY1dHd6QWV0a0JGM0JNdVBGWkpOb2VVOENYaVFFQzhhQnFyb2c2NF9OTHZIZklsYi1l?oc=5",
+   "date": "2026-12-01T13:46:35Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "Radyo 7 Kaan Özdemir neden öldü, ne kazası geçirdi? 49 yaşındaki radyocudan acı haber",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXg5MzJGY1NZdW40OFBoejAyS29TZE1uOVBPbElwNzdLUFFzZW9LWEhGNWgxYU1fRGJpQ0JzZ2xSQkFhOUc3dERLYkRnUHRHRW90NnVTNTNNYXRJSjlQdGNTYTZGaHFqdTB4WDg1V2VwUTB1Wm8zNHl5U2Q2QkgybDh6Wjc3cVBnRllva0Fob1ZmZklxWlNtRzR4NVFLd3ctNEYtRkxYTE9GS2FWZEl3ZE0tZXI?oc=5",
+   "date": "2026-12-01T12:42:00Z",
+   "source": "Milli Gazete",
+   "tier": 2,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Şair Cem Uzungüneş kimdir, kaç yaşındaydı, neden öldü? Vefat haberini Altay Öktem duyurdu",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObTg5TzFyU0V2WnhJZmRSRHkwQktCektEb3Zxbm1IRTIwNlJYMlYybGZEbU9XbFBJVUQxUUVRUnlCSFdZSF9wX290cGtpTHRlbFNVOGg4a3NrOVhrX3hvbUc5SXBuNU1NeDJDWWRZQXo0R01GbHFvTlA5eUxVeXRTOTNkYlZoc0RUamxlWnIzM3o1TTlHQ1F6NWxSVVo4QjlBdmFLV1lwXzlhQVVlMERNOHVfZlNFbnRQ?oc=5",
    "date": "2026-12-01T12:38:00Z",
@@ -3512,6 +3924,24 @@
    "also": []
   },
   {
+   "title": "Sivrihisar’da motosiklet ile hafif ticaret araç çarpıştı: 1 yaralı İhlas Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNeEwydzBOX281VlRhWnQ3bVhmcXc0azQ1ckpPNVptdmhyNkdtOXU3Q0FFZC04OG5HRGtaUzVaNGhpWnd0a0EwSzM3Q3J3V2dQS1BOcTBBeEljQlFHNG5OdWUwb3VuTW8tbmxYSENHN1hOOVFxOUQwTWNnWDV3VG5ScEltb2ZBVzlDUDNBYjc1aEM1Z251ZjJiaGc2VmU4TGVSZFczd21LWm1ITmNJZnlCX2FERFRRa2J1?oc=5",
+   "date": "2026-12-01T07:37:04Z",
+   "source": "İHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
+   "title": "SPK'dan 5 hissedeki işlemlere ilişkin 101 kişi hakkında suç duyurusu",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTEE1QXNBSUhyaThoOU50Z1doNXFoM2ZDX2U4My1wZm1JS2pSRFJvZmdjRFMzTXFOdTFFdENLTTBxc1RrOE93eXhWTWR4RGtkTWR0Tk93aHRIQzhXQUw1WWZOeEJCdnZOUjhrb01PZEhKaXhlRVB2Z2toeWdodGpFNlUtcm1GVExwTEVwYzZ1WGo4M2NBNXpFVkx2NTdCZlNNSFUxdTJqWks?oc=5",
+   "date": "2026-12-01T07:34:27Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Sürücüsü öksürük krizine giren otobüs, aydınlatma direğine çarptı",
    "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaXp3eWs0ZUVJOUtGdFlrQU1BNVlZMzRrOFJ6em1DZ0JrVDN1aGt4QkJZeEpqdzd6SDdiUHV6MmJVLVNCZWZVR1o0cXlVQzRaanhudm9HNjc4dEx2TGFKU2VfYzZHWWRkRHUxYmxDSktzaVI4U3VSRkNOa000dUNXTjlVejJadVZjb1c5Z2FZLURXdVo3eENOQnBWb3pza1JacHpfVTFMVmo?oc=5",
    "date": "2026-12-01T07:30:58Z",
@@ -3557,969 +3987,20 @@
    "also": []
   },
   {
+   "title": "İran: Ülkemize yapılacak her saldırı meşru hedefimiz olacaktır",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQazM5OGZEMzEyYXloM2VTbFJqN0Z3RkJHeGVZbzAwVWxfUjVQMEg4U3lyWlFYR19BYVYtTUJzZE5TNm5wOVFrbjV2ZXQwYTBZWmRwUW04bDZkc0RoU0Iwa3ZIQzlibTRheG9zLVJIZkRpeFZQd3NCcWVMcU5mMHFBMFRGZDk2QnFLcnMySFVCMUFUc1hrVDlvYnJoSjJKMjA?oc=5",
+   "date": "2026-12-01T05:34:54Z",
+   "source": "DHA",
+   "tier": 1,
+   "confirmations": 1,
+   "also": []
+  },
+  {
    "title": "Adana'da motosiklet devrildi; 1 ölü, 1 yaralı",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQcW9jZEtJYnh2R203YmhUSERqTTF6YTRIdmVMX3VVVDlkUlF2VDdwX3cxRVBZa1V1bGhmcy1QX1BRa1ZnY3pJaWNzMy05dG5wbTQ4V3gyeW13V3NpR3dRWGJ6VmtuNDNuTFRPTGJ6bUlzbHR1M2hiSUZmVTNObHBydUI2R3hGejA?oc=5",
    "date": "2026-12-01T05:16:09Z",
    "source": "DHA",
    "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Adana’da kontrolden çıkan motosiklet devrildi: 1 ölü, 1 ağır yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbTN5WjBIQjFiRjBMak9ER3F5R09rYVltalZiSlY5WlVzejF4TzFpUVA5Ym1hUnpaelo2akpsS2xXcmcwaTFvSXU3Q1R1OUVuN3g0d3VURENJV0dib0dpUGxNeXRsZHkwWm5NR0NEVWFHa1pPcmM1c0FJbEZXZDVtb0M1bUsyb0tSRFQtMmYtcEJya0ZyZlJVa0hqS0ZnNW5XRHRKSDQ1NmZQTFlDVTlDTXRJTQ?oc=5",
-   "date": "2026-11-30T21:09:00Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Büyük felaket yaşanacak: Birleşmiş Milletler ve Dünya Sağlık Örgütünden acil kodlu Gazze açıklaması",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNWR0LVhUUW1oRDNxRXdIRTQ4OS1OaVdHMTExa01sNkRLUVVmZjY0bkFXU2Y2VWhSLWpGQVJLYVgxMDBEakJ3aXY1dWt5ejExLTFBQVFLV1hGNXhsZURxcGRMcVM4WlhzZGt4VF9aUDNTMmk1X0lrekxKVFlUV0h6QWJYQkY0U1luQTlyYWtSS3JNVm5HVXVOWkc1cm8xQW9DWDNpdUxibi1SeklIWTI4YUg3eG5DZzF0eXo4bTZFTW1jcXlHZTgybA?oc=5",
-   "date": "2026-11-30T19:06:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Mardin’de takla atan motosikletin sürücüsü yaralandı; kaza anı kamerada",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORWJNbXZkSVBkQS0yVXJ4bmFLWUNKRVZjWW9VYXBRNkJVS2xjR3M4NkFOSmExaGNsSDBXOFRUTmxEMHI4RjlNOXY2U00tNzZHcDQzUVM1UHVPcmp3cGc1NE5SWkVLRWgySFBXb245aHRfWFphWGxXa0NZZTRYcjVNS2wyRjJxV05PZ0I1bWVBeldxbE9MYlVSNFRJbVJvWVpL?oc=5",
-   "date": "2026-11-30T16:38:56Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Naci Yılmaz kimdir, aslen nereli, neden aranıyor, kaç yıl ceza aldı? Siirtli Naci'nin Portekiz'deki kaza ve iade dosyası",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxONWxPQklGaTczMzJfam9UdW96YmRxRWQweHdLaW1iSnhpejA3cjVuci04ZHNKSF95NWhEMWNfVXJvN3FyZ2xNRXQ2amxmem9HSFJGY1ZoUkZ0MTVHdjNRTE14YUd1eE1zX19oTjVfVlZwNF9JUHhoR05OUXoyeXlYVFBkWEhnU1Q3Skpyb2xmazYtQmxMM2xfQ3JDLXl1eTFLSUwybW8xaWxWamtBVkhRc05FS25IMDduenNMdWF0dDZJTzQ2MXh3SUQ0TmR1YUZzMmtPdkFqZnd3d0hPa1E?oc=5",
-   "date": "2026-11-30T15:40:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Bakan Göktaş'tan 'diploma' tepkisi: \"5 yıllık emeğimi siyasi polemiğe malzeme yapmayın\"",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNajJNNnZpV0UzTUJCRzM3N1dKM0NseWV5R3owaUVxTUc0YS1XR1B0Ul9RbFh6Z0tYSFpuUDN2QXZwUzFpQmFyQkFwaTJtSlVZaWJmSnIxc283Skh5Q0JsOTZfTHF4TUl2dFUyZFRWV2FhMWsyZ0NXLXVJX0FGbFlmR1BOZHkzTWtocXAySUZaVm5RY08zT2I0YjRBTUZSSmw5X19oX2dvRnhlcTUwRFpJ?oc=5",
-   "date": "2026-11-30T14:48:00Z",
-   "source": "Karar",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Kontrolden çıkan otomobil istinat duvarına çarptı: 2 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOanZFa3dfNldoMjRaQmJ1Njh1MnFpNWgzcWVpY0xvOE1BVU1lZlNUZGo1c3p2cDhteFlabWttQV92Zi0wWHo0TGd4WHUxN0hMdG4zVXBsdzNxWkt6U0VWT0duODBKNXAzUGxhVWlaMmdDY1o1bnpGNWxmakRtclR1dnRlTjlibWxvMHRnbUx4djVCWm05cXRYa25WQ0dvODVtUHFMazNPRjhFdw?oc=5",
-   "date": "2026-11-30T14:40:22Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Ticari taksi hafif ticari araca çarptı: Kaza anı kamerada İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQSE05Q0pVUC1xT1RYUHN0c0VfalZtQzNacktGSlRLZW05UmhrNk9OY2gya0tENGFUSEdZb3F2NDBNanZnbmFQQ01ZR2RWcjNDLUhYQ2w0NWw4M3JHdlpfS0FYcURubnpSMm1MLV9NQmdrVS1ZN0NkNDNyNWtqVndEUDlWM2l6WGdrRmhoYUR0TDA5bE5nc3pNUGZKZkFHSV94Z21NNm1pQU9nQQ?oc=5",
-   "date": "2026-11-30T14:26:10Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Çatalca’da sel sularına kapılan araç traktörle çıkarıldı; bu kez de çamura saplandı",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeU5nSGQzcnVXeEN2MGZzakZEUWhrXzVXNnZIYXF3OXZhM1FGTjJsbFpaYjExZEFYaDBuTlVNNHAwRW93eTdmY2ZUZm1yVHlmd2tDSk9iYmVQdmJpVjVYTVphRms1YVZzQ0xwQTB5WThXWmlZa2JTbVcxYUg4WklpaGh6UGNKSUxEaUdzRHNDazgyeG12aTlrN0E5NFd4T2dZRzE4S1NwWE9ZWTBnaERxQjJR?oc=5",
-   "date": "2026-11-30T14:09:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Mustafa Can Keser kimdir, mesleği ne, Damla Ersubaşı ile neden boşandı? Eski eşine yönelik cenaze mesajı",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQ3g2RUs4UDYzSldCbk05R1hwM280ajVEeXNtN0ZSOXRvVHV5RmhJZHNqZFh0cW03TEhLTC1mTzBEYUI3ODZfdzJOaHJZeTJvYVo1QlR6MVo0LXlGYk1KUXAzSVFWVkNFSUhvb3BKOUFVZmdPY05UY2R1SmJKUnRVOXdHcnRrbTlIMUQtMDVWNDZ0aDRKV1hka3lVU0VlUk9FQ21WOXJLMEVQN0JiTmlvR0pNTzk0Um1MZ01BemNxcHZJeEo2UTdEM1E2dmc?oc=5",
-   "date": "2026-11-30T14:08:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Otomobiller kafa kafaya çarpıştı, sürücülerden biri ehliyetsiz çıktı: 3 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNc1lXNmhnYzhneldaT1ZNcmhnVWZkZk1WZTZxUlQ2WmJsOUtONEhLNWJBRW1XMW1QbmxRc05PVm9WUE9jQWpKN1J6NHhLVWI5enhOWVBqRHNxMWhNN2ZTdmxJWUtDd1NHdURUSjBTN1dWeGdqLTVLakJ5Tl8tQXN2akNHd3B4N1gyMkszRFV5TkNHRXZyY0tMM3BGN1lvS0d4dzdXLUNmbC1rMlE0bENrT3FuMzFmQ1Y3TmxMeFdZbll1NWE1S3ZCRg?oc=5",
-   "date": "2026-11-30T13:54:47Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Arnavutköy Belediyesi’nden öğrencilere 90 milyon TL’lik burs desteği",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUFdFUmk1TWJXQWRhRXc5R2NYemdRNWY0NzlHb1dUa0pKTzJKVHZJT3NaSnF2OFl4WU9FMEs0M0dLdldoWnV5UmF1enMwZ1RZZExjRGZiRmpTOHJRMmtpUjJHN2hMZktFeWdWVHpSTU1ManhEd3hKa3FRenJVbW1PdjlGb3EwdXB0RHExYmtYUWVCSGNXckxudEFCaU5ZMzc4M1c5TUR5VFFnMHNKREJnWDRB?oc=5",
-   "date": "2026-11-30T13:07:00Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Merve Özbey'in babası kim, Ahmet Özbey neden öldü, kaç yaşındaydı? Annesi, ailesi ve babasına yazdığı mektup",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQQ09zNlliZWlVdy1sV3pGTkM0Mjd5amQ4OXRva3F2cG9YTGp2ZkJ4ang2UWNJVmE3bk5HM2I5LVJqbVdEUXJDa2ZZT2puMDRsWjdQbExFdDJkV0NEeXBSVkhUdC1sd0RWLXluWnd6Z2x0UHVWWUVzTzhyTXlJMDlCai14Y05QSVhjTXlvWDU4Z3pBSVktcV9aR2hiU2hocTJCczBYS0RjUXVLc3JLZmFYdzJmUEQ2R1JCdnprVGdtdlFfa2RZMks0WHB4bW03aGs?oc=5",
-   "date": "2026-11-30T13:05:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "III. Makarios kimdir, gerçek adı ne, nereli, ne zaman öldü? Kıbrıs'ın ilk cumhurbaşkanı ve Enosis politikası",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQMHhRdGZ6UDNTTlMwN2hrUTJ3NjBjSXFLRUtKMUNlYm5XUEZoSUJtM09BVm4wZGxLN2lJMGRKZXduNTRPYTNNbnZiVGlHaE91a242SFhCYlhZNzhmU3FxWE9QMUJNNGU1R2hkclZDN0dtWlo1dEpMeHBaMU90OEhzMFFnVWJaTWk2VG9DSktONHgtQXJrSGhwRDJoel96S2JCSFpBNURvbmpfNncxZlZPT3FpV0VRRm5SS0xnVjNrUk51Mk9UdFpxdlpLaTFaQQ?oc=5",
-   "date": "2026-11-30T12:52:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "İhsan Kalkavan kimdir, kaç yaşında, nereli, ne iş yapıyor, hangi şirketleri kurdu? Beşiktaş yöneticiliği ve iş hayatı",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPeGxPUG83TTRKTjluT0xid1BiMDE4c0xNQ1BZY0lveFFSbnV6Z09nRF9YSklDV0RjeDViVnBrNXZ5X05TNk9rckF6TzlXeWNtVHJ3NlBHTzFKY0VJZHpod2g1STUzVUpPb2kxX043S1lyVG54R0RDNjNnTVdONDRxc2NnSjFmQUp4cmxGdF9ScE1JVDEtQXcwelh0UVlYZlF0RnVpVWxVbVdRZUlxb05rUklubU9SZ09Bb19mYWsyWkRIeklzc01JdmRNNXl3eW1SZnFTODc1dExPc3M?oc=5",
-   "date": "2026-11-30T12:26:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Eski Patnos Belediye Başkanı İhsan Çelik kimdir, kaç yaşında öldü, nereli, hangi partiden? Ölüm nedeni ve siyasi kariyer",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNR0Vudi04Yzc2Sl9heGJwazFPWThKWUlOSmw0MkJLYklsYk82LXRxeEdFUm1vcElzemNzaDJEZGhaTURnM2VKWGVuSHpDTHJwakRsLV9LOXdmOWRwRUkwY3I3SGcwXzIzcmliM3l4ZEU2M2NIUUIyS2ViSmQ2dllUNWNKdi1yMUhXbTBBc0U2Rm1xWnhiMmhQQ2poUl9Tam5Db3RYSTg1MmhfY2NOT0d2V1VSdWhEX3BYdFM0N0xpdnJqNEZRZ3pMb2V1MlN6Mk5MczVhLWF3VDJRV0JtSzdpTA?oc=5",
-   "date": "2026-11-30T12:23:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Prof. Dr. Aybala Demirci Aksoy kimdir, neden öldü, nereli, hastalığı neydi, eşi kim? Kastamonu Üniversitesindeki akademi",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQc3VqMEh1LV90dzc1Qy1HbE56LXBQUkQ1WFFCb0ZlUjNZQXc5RkVlcXV0elFvdExMVjdsZTlBeFNTMC00TzlUdkJXNWtZNzBROXJQRFJ1UVYzOFhXbmRoeElYMC16RDNHYWlfd1VxR2pyeFJVaDIxUkZBZlhuVHZRUEhQbFpEUmEzUFZCN2VaWWk4M1RBb1huNUhHRWxlNnlKaXRoU1MxR0pTNk4yWnZ6S3hhZ3BDRmdVODhiV0JpTXlNSGlXTHpQNVBTcTBJZkRQWUxRbmpJMUt0TkRu?oc=5",
-   "date": "2026-11-30T12:22:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Eski KKTC Meclis Başkanı Ertuğrul Hasipoğlu neden öldü, kimdir, oğlu kim, cenazesi saat kaçta? Başbakan Üstel'in taziye",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOdWYyY0h3bWpXRnVtaWE5dEc4LXVlaVgybVQxc21MZzdWVEtoWXN0U0xFVGt5Z202YUNCUlRTX3QzcjJJbkFKTEZxVVpqYWpWYWRHd1RORkszSXFkb0RBa096NWhoaXpvM1c4M1pfejRtVzRSR0FQTjVVY0JFeUVkY2wxVk9Dc09XVGdVU1h5SGZKNDg2OGNKZFY4dWJXWXZRaWZraVVMTy1keHFPT0I2WlZrOXdvT3FxbjZPc1pJMHliLXM1bElxWElybC1XYkhwWmVZVUhVVzRYWjdlOXc?oc=5",
-   "date": "2026-11-30T12:19:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Diyarbakır’da kontrolden çıkan otomobil dükkana girdi: 1 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQd0NyWjJ3Y2FxbGJVZUdXMXdtSmlQYUxxeGlNQ2E4WmRSYWJNcWk0V2RTeV83eXdmVUxTQmJ6NFR3ak91MTVCSGxCbkdyYzRoU000X1Z4SHhaWlJFLXdoQnJDeU1xaG9OM1VZUFlLVmQ3a2d2M0xJRFhMYVhqOUQ0NEN3NzJFTDAyRzJRQVk3dlhDNXllcTEwMDJnN2lTaFd2aEU2cnFB?oc=5",
-   "date": "2026-11-30T12:17:43Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Seren Fosforoğlu babası kim, kiminle evlendi? Oyuncunun hayatı, dizileri ve babasıyla ilgili açıklamaları",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOY2J1ekduZkRKYkR4WWVvaURFNHBCYVBRWUo4UXZtcy1pUDI3X3lxN1JneG9uT29DUXoteUxuUWlhSld0MWdXYkRmcm00Q2RJd3pMQU9GenBROW54X2lRaFRTMUpZYlFXVnQ2aF9FLWEzQ3dSRWFtdjBNWENleExjZVJqV2Yyb2NacUZ3TXk2NFd0elRwVnZnUFdnRjJiYkhaaXNJVngzTkFHaWdzR2NjSHdhOWVGRXlaZG9BMGlDM0Q0a2RBQUNIcEtsbVB2UQ?oc=5",
-   "date": "2026-11-30T12:17:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Prof. Dr. Sibel Karaca Sivrikaya neden öldü, kimdir, hastalığı neydi, nereye defnedilecek? Akademisyenin cenaze programı",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNWh1UERnSjZ0Ty1qNmVibUkwUFA2aERTV1BQMGFtSjlGajBESEdpcG9HWE5IOGhfWTFDRS1BNlh0Wlk4NnZGSm5qNkhQS3JuOHd1QVZRa1RSUmpRdWZBRDE2RjlsV0FHX3VKNU8yakY2YkhuT1A4ZUFGb0FmRUpOakVyWlJ4eHJQbGpFaThBT05JcHEtNTltS21JWGl3YWs5Wkl4ZkJTcmZ5QjJDMXNqRjVEdU15SHlGWEl1RzNZQTBUU1BqSmVLODJMTkhGbWo5dDY0blluNkdkcDlfSVE?oc=5",
-   "date": "2026-11-30T12:14:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Diyarbakır’da tır yoldan çıktı: 1 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjVsM1QyV2JYcGs3RmRqUHk2a1EwQ1pWUldFWW0tQUp4VVliUmRWVDFVd1JCdGNhTXUtMGx1ZVM5TU9pbkFTWnc1MDVYOUN5Zk5YZk1WdkIyNnFzUEtBeWJZbm1kdzlxX19tc0tRYkg1Z3BmYkFLak9vTHBWeXBRSVhmQ09ZZFBhXzNHUEt3bnZDMFhIX25Z?oc=5",
-   "date": "2026-11-30T11:46:22Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Mehmet Şefik Aker ve Mehmet Aker kimdir, meslekleri ne? İki ismin hayatı farklı dönemlerde şekillendi",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxORm92dTduYlNSWTFaRjYxbW5ySHZ5dTBQVHFjdm81TU9DOTF4cl9wQ3pyUGxuaDBOVkp5ZlpZWVFvTVJ0MmhsUi1iR2JPU0QxRHF5Ym8yZzFmT1d4cDFUMExjTjFsZnlJTkJYUkZVS09UT3N0ckdSVUlhLXpQaGNyRFBNbUctMzMxcGcyMmJTczkzWjExWU5FM3RfUy13T2RWWU9XdmRraHJzOXQtTFpZcWMwajM1TENrOXBvR2gyOUxvT3dscENSNFFn?oc=5",
-   "date": "2026-11-30T10:57:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Hakkari’de maden ocağında kaza: 1 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZTVhcktGZ2Nkd1Y0RHRtNHdDMVlMMk16ZkRJY0pTd1ZqbHRxTi1XdVNtdk0yWHFNbURRc2djVllEemZ6c3BLdjlRRVBzWWVfaTVSSEVUQm1PUjlZQnVJV1RyR09MZ1BrVFFPcklieHhXV1JNU1VJOGZsTXJldDA4M3lsY1hVd0FQUmtBdEdyZzZ3aWs?oc=5",
-   "date": "2026-11-30T10:53:10Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Venezuela'da 13 bini aşkın müzisyen Guinness rekoru kırdı; dünyanın en büyük bandosu Caracas'ta buluştu",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNb3VQeGhILVRsRDNQNldTTXRCak4xdExTZGRlbmJELXZMTHlIVndtVnRpOXIxYU9yUFJPSGszd0o0dFJpS1dOOVZoYUtwUkhIcm1oQnc3REZ4eUl1TWhId0RCS2hlQ0Myam9jcTZhaldNSGhnX2pIcUNXeXpzUHNQUmhzQ3FwemFkYllCR0ZuVnpNZnNYTTJ2YmVzR0VWY1FCY0xQNVJVdV91a0RmcjBhLTRuQVhHSU9paVNLdG8wZTRhZlV0eGo0bW0zVQ?oc=5",
-   "date": "2026-11-30T10:16:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "İstanbul’da boşanma aşamasındaki eşini bıçaklayarak öldürdü!",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQM1dhYms5QlhmVzlzRlRRQVBzSHRPblhaVFI2Uy1JWC1KZjB2OHpjRklqYnA1UnRudkRUUWRabnhwbzBHSjdacGp1a0hQV3NPMXJsXzB5QUxwRHZ1eG9hRnNETGJobFplNFRwS0lWbG1VMFJKQmp6R0twR0kzcGV2QlBjalB0VDQ2OG13bG1zdWlyVW8?oc=5",
-   "date": "2026-11-30T10:01:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Daha 17’de Teoman evlatlık olduğunu öğrendi",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFB6SW42TnF4bTdEbWxJVmtaLU43aWE1WkZBLXZOOGlEcENndzJ3czlreU1EWnJuejFvdllhdU13R01PekRSZk54MTNzSjFjWHd3QU01V0F3ZmdNQkRDVjE0dFM0VWNVNENua1lpN1p0UUhtMzBGNjBVV25raDRmZw?oc=5",
-   "date": "2026-11-30T09:17:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Hindistan'da kamyon ile yolcu otobüsü çarpıştı: 26 ölü, 12 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPR0dUb2I2VnZYem44dm5pMk1hNE1rdlJEQ3pCdjdwa0VZSHkyaHMwcE9wdFhWRnc2LVBWNUZHOUFkVEsxMVhndXRhRDdJaXJOOUtuV0RfNG5sVDRUUnY5SnoyN3lLRTZZNDNMeWw4d1lHWUpHamlfNHJ5ekZmd2pfWDloTkM2TzhBSTFCWDBkT3ozcC1HSzlWR24zMG9oa3d1?oc=5",
-   "date": "2026-11-30T09:00:34Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Otomobil demir bariyerlere çarptı: 2 ölü, 3 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbjJNYm55ZlZhdVVQb2JFcm5nc3h4c0xUa01aTlc2RXhwVU1NTjlKWEhMWDJNTTBWOW4yTmVNbTdmUUZxR25SdWUtNnkzeklsR3pjalhzVzBGLXBhSkRHTHJ6NTBQNkt1N0RWOWRHTnNiSlJqX2xINEhXTExDQnlxSnhfcHotR2ZuQWlqN2c2bkVCZ0lONGZrcXVUTmRodVNLSGFVcXh0cFBaMjg?oc=5",
-   "date": "2026-11-30T08:31:00Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Üsküdar'da korna çaldın tartışmasında sürücüye saldırı kamerada",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNRDhvYXVLMEhlWVYwTVdLckdpdDBMQXdPMEdoTXg1bWpkX2kwcHpsSVdoOFE5M25YOWpJR29VU3prYmY1ckQwTmx5UlFxeVBxMkVBVVcxb3BYVExMN2dlS1ZLc0hSZTRQQWFscXBJNHV1aXVhTW5fazVkbEZ1bktuWE0yQXdZd2NEeW9xdEk1Z0t5X2pRYzNPNA?oc=5",
-   "date": "2026-11-30T08:13:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Radyo 7 Kaan Özdemir neden öldü, ne kazası geçirdi? 49 yaşındaki radyocudan acı haber",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPMXg5MzJGY1NZdW40OFBoejAyS29TZE1uOVBPbElwNzdLUFFzZW9LWEhGNWgxYU1fRGJpQ0JzZ2xSQkFhOUc3dERLYkRnUHRHRW90NnVTNTNNYXRJSjlQdGNTYTZGaHFqdTB4WDg1V2VwUTB1Wm8zNHl5U2Q2QkgybDh6Wjc3cVBnRllva0Fob1ZmZklxWlNtRzR4NVFLd3ctNEYtRkxYTE9GS2FWZEl3ZE0tZXI?oc=5",
-   "date": "2026-11-30T08:00:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Ankara'da EGO otobüsü, park halindeki TIR'a çarptı; 9 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPRGZwVTZuNFdydTdjT0FIZldjX2NSekNOQTZTcmdjS08zZmV0RUdWZ2kxcnpnaWJlX2ZPdUFHN2hRTVdOY0oyNlJhXzJFVW5IZDNLMjF1N3Z2MlJZMk5FQW5fc2NEdTF5OXRyNnRxOU15VmRpdGhYalNyZGVRTzkzLW1ZSlZ1cW12aElId3NWT0ZCWU1TbnZDUzRR?oc=5",
-   "date": "2026-11-30T07:42:13Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 2,
-   "also": [
-    "Karar"
-   ]
-  },
-  {
-   "title": "Bodrum'da kaybolan 78 yaşındaki kadın 6 saat sonra bulundu",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQdWRRS1NLVWhoRy14WDlmWjdIUHV3ei1OcTJrN1hDMnBHaTF2anFpVnlpNGJ4c1Uyb2ZITmU1c05GUnFVSzFWV2tyUGV6Rk1WbzR0ck5YNlF3ZzBsNDRqUWJfLVctdi1ObklfcW15MkM2SlljQXZsZHBoTnd5ZUlWbkdrQmI2TGdkTnVyeW44N2VGQQ?oc=5",
-   "date": "2026-11-30T07:37:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Sürücünün motosikletiyle çalılıkların arasına düştüğü kaza kamerada",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRUxyRUlVdFNyZGJyVVZmanJWNzAzMjBYcmdxMGJOVUNIX1dYNG5odFJfWS1hQVhpRTJPQkVqcXVjWWRHelVIUVVndlVEU19GbGZtaUVVUWp0MEZZaWlTd2hsUklaUEdFUjNjTUljcUN4TUhfa3pIWlUzSG5sdkhJVVlpUW8tX3AxeFpZZDg5N0N3aTlCWkNYRGQ1Rzk5TlZLRGhILXdWN2syQQ?oc=5",
-   "date": "2026-11-30T07:34:25Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "EGO otobüsü park halindeki tıra çarpı: 9 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQSUlZM1VRdVdQSTA1bHF2Nl80dGlIMEZIVzB5VW9TTy1hTENDYVQ4UTFoU3NYdUl3aDVoMG9QLVh6YmxsTVNudEtiVkJQVHZ6cEFLQjBOV19FS0QzelIxRUMtMjJWcDczMUptWUxvYzQxYTFZM0EwZ05KcnN5dzM1WVlQSEZaWWZ3M2VPV2xreVJfR1FDUWhUOHRELUQ?oc=5",
-   "date": "2026-11-30T07:28:51Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "İzmir'de ambulansın camını kırıp sürücüsünü darbetti; şüpheli gözaltına alındı",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUmJUam9lUUxqQWFrNThOb29iZmROU1pOYmlvT0tmSzVYWTFyY1ZORU95TkxNT2dGTmJPaHE2ZGJ4eE5hZmVDOU1LYkVWY19ZYlBvQTNsVTV5Y25pRFRlcTRRTXBPRE5pOEFVYm81SS1UUkpsT0tzRnZzaWlrM0ZCVHJCSEZfZ0NNZWM1UVFsNGhVcEtyY3pQTEFTWEdOdHJUanlVSUxhbWUyWTQ?oc=5",
-   "date": "2026-11-30T07:17:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Tarlaya savrulan motosikletteki 2 kişi öldü",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPUEZXb1ZtN1FZc3hCaXZEa1RqZjlCQlljN0FCdzYyRXlUYnJHZ3FWOExGSWVxUDJLMlhmVUVqNUFBdkcxNERGNjFhZEFfbzk5Tm9nZ0tLN01UcnVsUzZCSjFCQWNXNG5LeG1jQ0FVVjZHM0ljSWdLSnQ3YThrLUlZbk1vMWtuV3d4RFZMelYxbnE2V3ptcXFlaFdXNzVvOVk4dVRuVmdtNm9Fdzg?oc=5",
-   "date": "2026-11-30T07:05:47Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Malatya'da otomobil takla attı;1'i bebek 5 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUndxSEhMTlBjbnJHX0haVlNmWkdTS1U3bkI5VERfWE90YWdtNDdOR2pKSUx4eHhEeGZwUlZhVW5tZHFIVG9mOGVqSVhqN1Jfb3VzNzN0M1R0WndBRVlYTXRJOE0zZ0tfdXZzaXFSMUs2Y19TUFRWZnQ2QUdoWFA1U3ZyUG9tMklIWTFmX2xfVlZaOGhlS2haendtOU9GUy1v?oc=5",
-   "date": "2026-11-30T06:28:33Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Ekrem İmamoğlu: Borcunu ödeyen, metroyu yapan 20 aydır içeride; yüz binlerce insanın birikimini eriten vurgunun siyasi ve yargı ayağıysa hâlâ karanlıkta",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPLXpxS3A3WG01WDdMWEFYYzVvSXA2VUU5UEFNMzEtUTFBTjUzc2dxZ3ZSMWpLY3E0eUtUQ1poNFd4azBIOUlXVi1TQUJYMldDNDdCS2JSU3pSNlZtaXNhelhEQlpxZ3VhNG5SaW5oNFQ3VVkzanZuMnNhTW94Z1FOZndadmV4SHVGWWQtUTVTT2VoNFhuN1ZKMGlGSVFteC1md0hxTmczU2wzNG1uc0hlSnFKc3ctOVVuMEd5eERJX3ZEQTBRZU9sUXB3Z3NZOEVaM0pwVG1hYnVMQ2swbG5fVVgwakhuenljVEhCemlpamNuakp5RFR4N2o4bmhOUjIwSlZlZmNHN0RZQQ?oc=5",
-   "date": "2026-11-30T06:17:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "D-100’de 10 araçlı zincirleme kaza: Motosiklet sürücüsü yaralandı!",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQcWMtam44S2NuUkNCVTNfU01lYXJTemxlZUlZQ29KTm0xN3FQZER1N1h5R2NYd3VxSDhTZkpYSXQ5dGkwRURjZ3hvRk8tRVpyOXpjbFlmQ3lueVVOMmhCSmRJWERteEprWHBNY3dZeEhVclZBRy1vZDR1bWo5OVM3STJ6VHZoMF94LUNiWEFkNlZESHRZOXpVZDNR?oc=5",
-   "date": "2026-11-30T05:51:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Küçükçekmece E-5’te yoldaki yağlanma zincirleme kazaya neden oldu: 10 araç birbirine girdi, 1 kişi yaralandı",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQZmFRUGJCcTZPX3hIQ0JELVdVdXZqVHNNSF82andkTThRZzdEbHNuSnVhYW1OcDVtYnVLb2hST1Zlc3RMSXJTbDFoUE1yalJSWng5NmN6dGdWX3FRSExvNWxtZGhLaHpfMjNiUVlNb3k2ZnVvWF9VbkhhVGxpU1h3R3JzVWVsQ09fY2s0NDVndGdnXzBlbllPa0lEdnZsTTRRMFE4ZVRLM1RVVzhnZmk0UkNtMlFpckh6Q1BpV2V5TG9HWTBZaWxSUW84WWp5akY5LTBLLTlETDdPMFhFLTBGR1ZOUlJVaVBNVUtLYkVB?oc=5",
-   "date": "2026-11-30T01:56:27Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Malatya’da tünel içerisinde kaza: 1 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNbmFkQUQ2MGUxNFdPUEZvRXFqendfT2tWTFBNajAzTU1GTnowa1N6Wmgya0k5WlFWd05ZcUFTejVfRUloeFlCdnRxd3lGRHpaSkxmN1pZVTFmRjNfcVhSalRtSHVrYnVmTzM2N2l1MlM2LU5IVUh5WFJ2c25PTVNBRmFkbDlxZlpxa1RnZ1NpZ0FzWHRKYUE?oc=5",
-   "date": "2026-11-29T21:23:24Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Gaziantep’te otomobil ile tır çarpıştı: 1 ölü, 3 ağır yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZmJJS0JyMDVidVh4TmFkcWFGWWoxZWVqU2VJa1hCZWUwTkpVUHhvUGExVGpoLWQ5Qll6WnRRNTJObDR3M3h5YVdicXdRMFVRcDBYVGZ4Z1dVc21RZC1JSG54enlZci1taG03U3ltQmhvNUZmRWpiR1pNYXdra0lOMzhQb0JDQi01RDNHdTVldmExOWFjQmpBM3pDM0JSQ1BLMDFXc1Rlb3NnU3Y1clk0?oc=5",
-   "date": "2026-11-29T20:10:00Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Mersin'de market çalışanını silahla yaralayan şüpheli polis baskınında intihar etti",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMkJFOWJCQk94VEhwMk1obUNxa1pmTlVEUGxsbFE4MllBYV9GbU8tQjZHSVFRTDZaTWtHeEJUNnc4R1B0VF9vcnJreUM1ZExsenYwT3E0N0JQYkllMTBKSUl2ckU2TVNybG90VzBoNUVKY25ndmpxaW9MM3RpdERIQmRGNlJDc0pnRFB3S2VGbGlJeEZWWXhWaWxCblRlejJmLW9ubUZtU1E0OVpjZVNkaXRQYw?oc=5",
-   "date": "2026-11-29T20:00:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Prof. Dr. Mehmet Özmen neden öldü, cenazesi ne zaman? Emekli akademisyen için fakültede veda töreni",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPVFZPSnNlNGM3QlRNYjBqVGhFY3RoeG5VRmUwQ1ktdDFqLWltOFVWdW15QXJsZER0S3pVTS13cDA2MFFXZkpTRjREM1pRbWNFOHRLMlhQWXJjVzVuWms4OWU0Mk9FM0FZRk93X1RHbzVOMjNvbFBrbHJUVzhxVk9BZktjcDZDWjhXODhEOVJERHRXT1JoZHBuRGtGLURTMVVielJXVzRuZ0w2RjRJV3A1cVV2X3lfM1g0WHc?oc=5",
-   "date": "2026-11-29T19:39:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "TDK Güncel Türkçe Sözlük'teki antilop tanımında hangisi geçer, antilop ne demek? Milyoner'in sözlük sorusu",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNTnBaZVJLZnBxdW5jY0hGYTlHTExibm1FMEx2cWdMQnVxZzdnVTR3RjNNVWd5RC1vRGZ1QzNuZllUZzBOTm1FbXFwRlR0VnV2OThCek5EYjB3QjZZVGdnd1BJOHRFTk1zQXAtQTllUDgyN2x4djJ0Rm9lMHJrTDNLckRweDJUVUVzd3pxVFhYUXFlRWdnMTJSb0pnVXZHZGdxNTZISjBwQ1FYS1ZISTdHMkV0am5KTFh1VlBxaVR5dTJrWHF1dEcyWXZ2YlJTQQ?oc=5",
-   "date": "2026-11-29T19:37:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Cengiz Topel kimdir, nasıl şehit oldu? Kıbrıs'ta esir düşen 29 yaşındaki pilot yüzbaşının hayatı",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQZlltN0NJV1lVMjJDa01qeUF6UTc5djk4WloyQkJmZHJ1ZUcyZkJuOWJqbXVmaE8zSkdkMVFBbldFdDRYektZZ1VlR2tyaWFhUHM5dTNKemJsRVRNRWRKME9Od292Y3hrRTdEMkp4Wk5td29ELU1ZemFLZkM5azRxMldPZEtvM0lveFAtMTZzcnNDVzU2d0VSdkNueWRGdlN6c214dGotZ1hYZkJqNHBDekRva2ZfeW1fUkhNNDR5NzJhZw?oc=5",
-   "date": "2026-11-29T19:12:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Cip dereye devrildi: 4 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOaU8taHdMQjVNTC1xemhNc19YNVN3VmxVLW5LLUlNUUNfZjRDd0FoTG45SUM5UDlqYURuV0VSd1YyYU9VRTZlM3gyMS1CVER4dGtRNjFLZ3hTaEJBd0pSUGZIcm9wUkd4MlRvcXk1VWpzbkxJNTBTNktsdHd5UjJOSGkwRTNtU1E1VFp2OGx2X19UZzg?oc=5",
-   "date": "2026-11-29T18:38:14Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Ehliyetsiz sürücünün kullandığı otomobil Kazak Gölü'ne düştü: 2 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMm1GMkkxcVIxV1pPZ1huTEllVGpWcUVycnpJT0c0blNEQ1lSVG04LWJtQTZJWlhoQlljUkR4VE4xcl9UVko5SFB5Zmp6cW1NVG91QndlZzM3TUZkU2lXejZUSXpTdVVSWTUycE5qS05jN2VWVjlhNXdxd1AtSGowMmhhNVVHREJhN0tjN2R6QUFna3B0UDZoa29JVXZXZHJXMHdaZkhxYkNheGI4RWc?oc=5",
-   "date": "2026-11-29T18:14:33Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Mobile-Video Haber Detay",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNMDFmNGd3Rk9IYTQzSzdZS0VpVEVvNHR1Qm5QWlA1SHJrLUdqWnk3VGJBZnhQUmFLQnducG9BaTgxQWdDbmp3R282cWtjQk5Kd3Y4bVY5RWxwczVOSkRva0FqQUJ1dElXd1JSVWZ1MG4tVzZ5ZTl4cDZEMGdNdUVqWUpoUW9uQkhoOVRNajdRUQ?oc=5",
-   "date": "2026-11-29T18:07:00Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Ankara'da freni boşalan TIR, kırmızı ışıkta bekleyen 4 araca çarptı: 2 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQ3puTjNwUUFndDlNdDVoNnFCZ3dZa0hGdlh0Z1Z1VFZTYkJDTFhLSmhsVnZ6d0EwXzFMUzFqM2syOHhOaDdUWFpJeFhHMk44S3RuM3VHdjJGdm82T1h0czZfeS1DTHl0cDlINnF3R3p5RE55VEpFZEgyVTdHZmNpenZwZ3hCTGRYYXFfUUVWbFczN1FVcXI0YnFGYTlRMFg4cFhveE1QdUVxem4wNnowUEhR?oc=5",
-   "date": "2026-11-29T17:50:57Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Sinem İnce Orhan kimdir, neden öldü, nerede öğretmendi? Tekirdağ'da genç öğretmene veda",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU0VNaHZxWGlXeUJNVG43OFVwQWlUX0pGaWtwY1NUSWhjUUpRVXhaQkhFTlpfdXFRZjBXcVpTZ3ZsTlpORWxGeEljdm5hRFpacmFZenYwQ2RMc2RFY0diTm9HM0g0Sy1MbXBFUGdjWWtkLXNQVW1JdE5RMkpTVi1fTlplS29BY21UTjc3NjRSeVNtZFBfRFhldk5pS1dOOVJ6Ri1OQU1aSk9IUl9iSHNjaVZ0aTE?oc=5",
-   "date": "2026-11-29T17:48:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Samsun’da iki otomobil kafa kafaya çarpıştı: 1 ölü, 6 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPOVYzajY1OXZfNWdFVEJ2OWY0M3JQRkJqdjdQQUl2UC1fdlhCcnROMUZoN2V4ZnNteFZPOU9Eem11TXZpTDhFb1FKMnUzdmtqcVo4aGdJbVhfaXdleE03aFBTTXhzRjhkVXd3ZTNjLU41bUVMdkxtQ25OSnFEaG45djMyQmFfbDBsUEVHUGlGeGw1Y2NVOWRtRVNvc1BaTWRyUmFuYmt1RVJCNUE?oc=5",
-   "date": "2026-11-29T17:28:00Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 2,
-   "also": [
-    "DHA"
-   ]
-  },
-  {
-   "title": "Fuat Güner evli mi, eski eşi kim, kaç çocuğu var? MFÖ üyesi 35 yıllık evliliğini 2011'de bitirmişti",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQVlhxcmxVQWI1OFI4SmZHbmh3bzRrcnpxSlV1WG9sNmNKNXRCRmtyMERwWWRfZGlIYms4YkNFM1cxSkZYYV8xN09sd3pOaG1YMHlFM0c3LVVvSVBUazl5NjFtZWRaME1uNTM0OWhlTXB3bXZmRTZKSmFiYTg3VG1xVU5mdVFIOEpIS29zR1dZM2hBeUdET3U2VWRqanN2WjVEZ1N6MmRQczM3Ym9KdVg0OFZIaER1UG5YcDRkUUVhZ3pTWFBs?oc=5",
-   "date": "2026-11-29T17:27:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Doç. Dr. Ercan Alan kimdir, hangi üniversitede görev yapıyordu? Cenaze programı ve akademik hayatı",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNdHZWeWNleG50MmI2OFhjVUIyY2RqMjZLeW5rTFNtb2VSWVZEMURSVE9taENyanRvemVEMWtHT1oyMkJaNjJlLUhPa01EYU9HMEdjWjY4cEVDbjcwQkR3dGRGQzhiV1VBMHBZUlZRbGQxOWl6Uno1WV9CU2RiZDI1bTB0X1FSMTRneWZudURSaW1MUF9VaUU4OWhqOWxLVmJLYVl4RTFod1M5TVg2Q0VUakxOX05sVWZpQUZXd2pVZS1pMDQ?oc=5",
-   "date": "2026-11-29T17:07:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Ebru Şallı kimdir, kaç yaşında, nereli, eşi kim, boşandı mı? Çocukları, evlilikleri ve özel hayatı",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQVEZxbThIb1h0UWNfYzc5UmpUcDU3ZWNHdk56cFMxSkkzUzdBZTZtQk9tWWI0ZzhscmYyYWxZbV9qYThENi1MSnBoZ0psbzhQQ0NMaEdvRlUwcVhaVHlJeGIzT05nbnZaNjNHbzJQWHI4OXUwbGk5d1psYzNxelM4ZEQzdF9aY1VFcHNMaEprY05kLU1Ibk1KVVRxbEdNYnpsanU0RHlOYTh0dUVjQzY5YV9WQWFuV0tXLUQxLU9vajE?oc=5",
-   "date": "2026-11-29T17:05:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Sinop’ta aracından inen sürücüye otomobil çarptı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdVpOM0R1SWFLOS1nWGducXdPVHZLV1RYVkljWkZOMGpmLVFjVkJsUVo0Tk9FcXFXbnJheVhVNWhyM05MVkRuYW45ZDJJcXpYRFpxZ3d0dXcyMmMyVHZEbVdjblgyVkhaUkFrWWFIZG94MmJmQ0wyUUREZjZoVE1RaXItYXRYazJ4X1g2NXlVLWF1eFdHOEpSU05Kcno?oc=5",
-   "date": "2026-11-29T17:01:02Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Meliha Okur kimdir, kaç yaşında, aslen nereli, eşi kim, hangi kanalda çalışıyor?",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNN0FaOC1md25qTE85SGh2OWs1U0ZkSlJPeEQ3VFoyUTRBdnA2dDRkRnRCXzIxRWQwTThDUGd4N292ZjFxUnA2YTdraU1sUGROMVdhdHZRNmNNazhKbXJia05NZ1JvUHY4NFlsemZ3clYxbGVVMk9ZTkhHRndCby1sUkRTVllFSi02MzFGcU5lQlE4ZFVVdGd0bVoxMDRGLXJOUkNNd01WcGl5Zw?oc=5",
-   "date": "2026-11-29T16:37:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "TFF 3. Lig: Eskişehirspor: 6 - Denizli İdman Yurdu 1959 SK: 0 İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQT0ZmMm5JOHlJY3ROcU5oUmJfdlVxQV9xMFBzMEpMdk16RkR5Y1RrRmtBRjFfMmE3VEJYY2FSTVZ3R2h3VDJnaklIUzJPVHYwSEJNZWpDN0l4Wm1pRmR3eExjV0hoYS1xLTljWlZidkJkTE0ycHd2U01lOWREdi1qc1FRaFd4VDZmeDFFLUQ1OXdSaW5UTDViUmFuRk1XQkVHd2xXb0NRT2ZseDln?oc=5",
-   "date": "2026-11-29T14:45:34Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Kenan Koçak: \"Mağlubiyeti sırf hakemlere bağlamayacağız ve dersimizi çıkaracağız\" İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPQWxfRGY1UFFFNkJ6ZUV2MzMyN1dzX01RSHc1VzBqMTV2aEktY2VDWGhGZlR5SElxa2Y2VnIzN2FjMUFROVhmN1FZN05Jb1B4TUhWWWVOUjM1bUZBbGlIbjFncUZCT3RFMW9mRUx2Wm45ZXFoQ0w3TUxCU2gxa05jOHVObmwybW9mTmRFTUJtNHJWUXluWTNrMTBuOHZReFlxRVI4WjRReUY1WmxVVW53LWdqU0dnM2tCYnJqWE1JS1FLX3UyYkdfdmRn?oc=5",
-   "date": "2026-11-29T13:57:45Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Bingöl’de otomobil şarampole uçtu: 2 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOM3lBZGVwd0p2bnlEREYtVTZkX3ZINlliMndvQml6Y3c1ZkdPNld2S3dHUFpnaHZ0TGFZdkthYjFiZjYxS3J4UGpzUGxlaVV5MEpTY2NqWWNrNVVHMnVDMnE3eVpPcDZfUWRlVVYwa2pvTW5sMGpvUjAtMnVHVTEzRWZQNGwzSDRpdmdhQ3MzRXFycEZHMUE?oc=5",
-   "date": "2026-11-29T13:55:26Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Kamyonet karşı şeride geçip yan yattı: 1 ölü İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMnhIdEUtN0dacGJfNG5SUlFUZUlsalIxUTMwMVlNTXpDWWNLTlBObEk0RWU3VHFWVWpFMXdJOGl3SWVHUUtFWmdQeHRneEU4eDBQY2tUVXhYZl9LS2EyZHVHaVpYcDFPLUpHWVJzVU0ya2o4cXJtanRBVlVreU5EY0lWaHF1aXBsMXdhNEdSNnU4bFJqSFZNZw?oc=5",
-   "date": "2026-11-29T13:01:41Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Kayseri'de SUV tipi araç ile otomobil çarpıştı: 3 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN2hOZmhXb0JTUEhqTG15enpBeDM4ZjBEN0Nta09vN3RBa3ktSUs1M1ZqcnlqSVNpcWk4Y3gwcUh2TExQeG1sR19lR0hwRkN0RDBiN21adFRaRU0tdDFuc1diWkp5Wk1BZFdnSjZJcmU4U0hacERyeERScTB3Q0ttR1VvRWZQdFZ6R3RwLThuaTJSc185elhoeDFpNjBPSEpVTFJhaDlNN2c1cXNrWVE?oc=5",
-   "date": "2026-11-29T12:30:50Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Samsun’da yemin töreninden dönen ailenin otomobili kaza yaptı: 4 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONXk0QzhHU3Ixbk95QlgteDdHOVBkMzZKZzhDM2FfNzFnZGdOTWhfNTAzeFJGd0FWYWMyTDItWmFQNjNNSnlQbk1wRHNjOVJxRFQ0a0djUWlBdFNRMmNUM1NHbWx1ZDdxNmVISkpndXVnQWJ4bmozUGl6eFQwM1VhaHRENjJRb2JDdHlPS3ZnaTZtY0Utcmc2M0FTM0doZ1djRUpxZVRFMGVoV0dvRnhWQk1kc2NuRzlHTGtR?oc=5",
-   "date": "2026-11-29T12:13:34Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Erbakan'dan Cumhurbaşkanı Erdoğan'a: \"Beraber ıslandıklarınız kuru ekmeğe muhtaç, etrafınızda toplananlar milyarlara hükmediyor\"",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOd1QtYWZJdVE3MzBKSGh0blpEUk9LMWwxbmRMc2VnVm9MeTQwbUVLRjZDWEpMQlFpdzFQdFpUWUVSeVdYaG10ZTlrNVJ3cG1URHpnTzJPa0RDamozYXVqaHdHQWxXc0V6YWU1YjVlN3Y1bGJpeTZzeVlqRnd3TUJWVWN1VTFmbE14NVF3QkQyVTI3ZkxIbnd5U3didElHZkVLLXp2MXdrUVh3V3h4ektYS19jbVV5dnViYTBLWEhyYmVQZ0RmR3htOGt5ekVranM0aGRNZHVQTlZRdVE2T3pFZWZaQTA2QWo5X1NrX19FQjZZdEk?oc=5",
-   "date": "2026-11-29T11:41:17Z",
-   "source": "ANKA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Büyükçekmece'de servis midibüsü devrildi: 5 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcFhsem95eGhzWkQtbmtoSjNMU2FqcHpWcDBJam0wRmt5YTlFLWFMTk5xTklHMTEzMnl6VkNKNktzUnhJeElIN1plUzJCR083VnZ2a19tYTVYM1lkRHg5VGtOZWNVZnpxR1M0UmRIQnZvRHA4QVNMOTUtZVU5UzNFam5QaWs4VXROSkt4Ul9VTQ?oc=5",
-   "date": "2026-11-29T11:18:00Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Otomobil dereye uçtu: 2 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSkFnY2JDd1pwN0stYW43SE9iRnlmaUVMYm1qRFdjR2FUdlJ3NUZwemZSMnpVeWRsMEtJN2l6TE1xYUNvTmxkNy1KZlFBOE9LX0JCZmRheWItRW1NQ0FIX1diT3A3VVFfc29GeHgwNVRYVXY1RzI3RnBRYzBfYmQ0cUhTSjlQeUJBWXk4WVoyZzB0Zw?oc=5",
-   "date": "2026-11-29T10:16:46Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Otomobil kamyonete çarptı; 1 ölü, baba-oğul ağır yaralı",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWUgyeWVEeHJYYVRsTUhVSC1Obkh1bE1fUlo0WDFTVUFEXzVOd2l6enBnNlZUcGZnZ3BfN1BPYXdaRVJobUpvMDVfMzN5Qjc2aGJEbVhLQUlTbVJ4aVdnY255cFhRQjBkZTJ0YjlpSG9qYk1DYnZVSmNjMVR0WHhrSW1KWHV6cWxjSzBjOW1KLWw0ZGlhS2U2N010YUdaa2ZjaGcwc0tPaWNLWlZNcXc?oc=5",
-   "date": "2026-11-29T10:11:16Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Dr. Edgar Poffet kimdir, aslen nereli, ne iş yapıyordu, çocukları kimler? İlaç sanayicisinin mirası yargıya taşındı",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOT2ZBQmZLc3ZHYmlIT1M0UlpFOUc1X1VCbTkxeWxnU0xsZHlDYU1wMFZZY2daQS1tU19mRmxRTnZqSW4wTGVzY0w0SFoxTkZzY0hBSlRGMno5TkZ3ellsUTJielhnXzFqdmJ3ZzRrbFVDenlzUnlueGxYbE9sYzNLcEJuRGQxNjVqWk1fMkFrVkMyMkNNeGtEYUh6VUhTeGN4Zllna2M5cHdETjNEYVZjOU5odGxGYUdDa0xPRGRVMW13NmYteF9WeDBqNDR5QUtPRDltUXdKUWI?oc=5",
-   "date": "2026-11-29T09:34:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "LADER 14. Geleneksel Kariyer ve Meslek Tanıtımı Buluşması İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQTHluQnNVWlRzQko3NzEyV1cxM2ZxdU9TS2hCQXl0Q1RGOW9QV3hDaE45UzBnbzRKejU0aG4yQWNRQ3NHUmdsdlpsYVpTd3lsOHZTWjh3aTNuZDJHelQ3TF95OFlUYUZmUGxaZlRtM01Ld1VJbW8zZkVuMG9ORXBKTHVTLWtfVlBBandzRi1zT3hyUm1pcDJ5U2hwQ2xtdHplRzVMYVEyV1k4UQ?oc=5",
-   "date": "2026-11-29T09:31:51Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "İstanbul’da beton mikserinin devrilip kaydığı kaza kamerada: Çok korkunç devrildi",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUWZZNjI1RWJyMEs1R0UwaHdXSEtEMFplVUY5Zmk2azFpWV9laXo3enBRajJlSy1pazJnVlY4QUlGVkFNWk9iTE5KV3NBZm5nNmVsOG11TkgzVTVBa0xuUFJPZTMydXcwVW81QTdvNjdad3l1R2tpVkdkYlB5TDRGa21pVUhHQU16RlRwSzF6emEzdW43WFBuOG5xTXM3bnFyTnVmS2xqT1g5RzRoVUhR?oc=5",
-   "date": "2026-11-29T09:02:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Hüseyin Dede Göç kimdir, kaç yaşında, aslen nereli, ne iş yapıyor? Hüseyin Dede Göç'ün ailesi ve davası",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQNE9qUHRKWlNaSDg4N3VLQjNoeUVPb1N0MWNtTUhRX0k3UG5NVnVFbkw5Q0FhT290ZjFHcHlNZThVMm1ocFdVNEdnSjZxSUs4RE5YUjUtTmRxems5eWY1azRKNm05cHlmT215dENSNU01VmRxR1h5WXNHZUtDTUVsYXRuVmwzNkliNVZsM0s5OFJhOWFhd1dGNlEzUFhqQWZkbGxvVDdMaGN1bGtVeDZGMTNtRHBHMjFIZTd5WGNLaGtnU0pkN1YtSQ?oc=5",
-   "date": "2026-11-29T08:45:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Gülşen Orhan kimdir, eşi kimdir? Cumhurbaşkanı Başdanışmanı'nın aile hayatı",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPYTBKdnhpVmhZZTVuQV9VQll3YWZUNkJjaks0akZsN0VSSk9mQnpFTUdGQUwyTWp1MXVuR1lsMEFaNWpJZE5vN1o4SjBjVDdxVzVnandlcG1YTkRNT2VRdzJnVGl5WTlZWTY3VEF5NnVyMk13NWNwT3I1YjlMZEFldTB5SkJEbzZIRi01ZGszTmlBYm5pNW9xWGJLTktSNGVVTjlxMDNB?oc=5",
-   "date": "2026-11-29T08:34:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Şanlıurfa’da tır yayalara çarptı: 1 ölü, 1 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZC1hX0FyUjlWMUk1VEpnMVJIeGY0eE14cGYtZ3FHalo5Y01uR2lSaGM1aXYxSEg1TzB5US02d0owVkdyc3hVMEhpVUk4ZHp2TWpKRUlFLWpRZzNHcVJjM0htVUdxT0l4N1ZjWHh4SFdETVZpZWQwLWVmTHlkdHV0MmgtWDJ6RVpnYTVzUVZDeG9ROVlfMTAybFFjZWliSG00?oc=5",
-   "date": "2026-11-29T08:25:27Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Adıyaman'da silahlı kavga; 2 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9GeHM2eFFqOEUzU1d2cUdZSDRwcWRma25kZk9yQTNTTTJEMTJIOVh5RFN5SWJsV3hRWFNoM3l4Q1RnRmNxNFphRnNJS0dIOGdSZGRPVkxSbEgtNno5TkJoeFpEdTNsV0dFTzgxRVBXR2RyZlpkTHFFTGNWbw?oc=5",
-   "date": "2026-11-29T08:19:07Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "CHP'li Gürer: \"Türkiye neden hala bu kadar yüksek miktarda canlı hayvan ithal ediyor?\"",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQZVZDZV91WUxjWE1qY2FJVFNreTcxcTdUM0FIaTdxSVc0V0liblFqSDRJcjRlcEV2R3d4TVB6TlhJQ3pwZ1NlSTRuTF9OMDl4M2dvemZXekxSbUpEbmRoeGk2V1RCM01oYlowMWRZUTRyemZSVjRIZ1B3cmR3ZFZfUWxUQWFTRzhzdTJuMnc1Z0VDRTRWUzB2Q2NNdzRFaDB3X0lCQjVZYmFjOVpxV3FiMlVTMW4zaWRhMGhN?oc=5",
-   "date": "2026-11-29T07:22:37Z",
-   "source": "ANKA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Manavgat’ta iki otomobil çarpıştı, kaza anı güvenlik kamerasında İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQSmpSSDRxSmkyaVl6dWJhRW9SM0FnMExKV24tUTdudi1MZW1xbEVVNzZMeWxYOVNsWGkyV1NPTzNaMENwQ0hXWTgxMFlNMU5pUEVJSEMtSXhESTZQZUJhT0R2NFB2RF8zZWhmZnlOUWZQUnVuVGVHVzB2Wlk0ZUFNZTluTzVCT241V1Z0c091ZDY5ZUxXcUwzYktVLWNuRFR4MTZaNlB6U0tDWWljZURxdGpuaw?oc=5",
-   "date": "2026-11-29T07:08:23Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "İlk doğum gününü 95 yaşında kutladı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPbUs3ZW4xZVlmRjhRU0cxQUhwZ1d0VWtTTTlTUGRBMzBzQ1gxVENRMUE1VHVmb3gzdmpFcHZkR0VkenlhTEVHaDU5Nm02X29LSkVhU1hCMTh2MGVIYkF5VVAyMWVEdFR3b21DcGExNXZEU3Zlb2NwbWx3SkhZUG5iUXBmVmNxWUNrcTNwNXowTQ?oc=5",
-   "date": "2026-11-29T07:08:12Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Antalya’da ticari araç 100 metre yükseklikten sahile uçtu: 2 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVhtY0JXV1RvVXg2dmpnLU8yRi1zNU5BR245bnlwOS1ucmd5MUtaTjl1SHVmZG93RnFoU3hTYWFxZ2xNaXBuaERPX0U5cnYySjlTR01xZzV5UF9DRGFJRnJZMTlEejE5UGxHaU1Mc1JJWERrZjQ3ajlzSXpjazJnMF9xM2J5Y2QyTWZWTnA3NklMd2NTdDZWTXJVYVRjcVBPQ3NxZHZIcFcwZmVDRGZPczg5WDlQYnM?oc=5",
-   "date": "2026-11-29T06:47:00Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Belçika'da hızlı trenin bir kişiye çarpması sonucu Fransa seferleri durduruldu",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPZ3VPa004R1F6cnV5cmlKNjRWSzE4eng5dDZ2eDdjOFFlV3loaHFyazRyX0Qyd2RYSHpjX0U5ZWkyQm1DMFhtTXZXaGJ2aUNwcmJDbDU3UTU3QXpNVGhfTjFfemNqYmZ0a0RaT1FnVDVJRy15cGlPdTF5akVYdVk5ZHBrUXM1QkRPQThJdEcySGo5V3ZORWREdzN3MEdBM3B1Q2V5U3pNc0VoYURvSjNB?oc=5",
-   "date": "2026-11-29T04:52:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Mine Alpay Gün: Hayat biraz spor, biraz kavgadır bazen",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFAteFVyVDBLdlgyR1FkX2EydWFDOVk5MFdEeDBGVkozeHNmSENLdGQ1OGNGb2hZdHdMLUNET1BUMFRtYnBvVFdCU3B4QV9ScEJNVExmaC1EM2dFVG0zMnMwNEItQkg1ODNFUkZRNGozR1c5YnhKSWkw?oc=5",
-   "date": "2026-11-29T01:30:41Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Çankırı'da 2 katlı evde yangın: 1 ölü",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOU3B1WWVDWG44MFVJdlZVNFppMVB0YzJMNzl1OXdvUXNTOV80U2h3RTZYS2tZT0NVWUJMQTR4c1NWVHEtQkNoSDFLMXVlNTZqLTlrNDZTTVlDTnJJZW5JOENlLVd4dnJOUUg0VUJGYm1WVE9EcElEbzhJRXN5T2RQb0tWZTBkS1JfUUNrbXh2bTl6a1U?oc=5",
-   "date": "2026-11-29T00:47:54Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Kayseri’de rezidansta silahlı kavga: 1 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZDJwUmZaaFhib2tZZndmLThNUjZFZm05a1NSLVpEQjV5UmRtSjRiQ29ocjZVaTNZdlBRSTA5NTBqd0t1SmxYZ1dkclA0WG56TnNENVJ0Y0FhSlF4OWRWX2xZTUpkQndPY3lfY2NsZjlMa0JPTmdWVTI1M0FidnM4bmcxUG04TmFL?oc=5",
-   "date": "2026-11-28T23:07:04Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Kazara kendini vuran çocuk hayatını kaybetti İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOS0V3YzlwbFFOcTZLWFQ1ZGozMHlObk0xMFU1ZDd5Q25IVHJlNmQyOXJIb1ptQnFJeTdJdjlWU1V2aDlyUnpwdnVZOWtWYkNoLUowT0V0WlVkaXcxQzNNRlphZkFHNTlYaEhnbTFFY3FkbG9MR3NjQTFDQ2hMOWR5TzFvTnNPZjNlcUtLQTdxWU05aW0xTndWRG5LbGg?oc=5",
-   "date": "2026-11-28T21:17:21Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Kavşakta çarpışan 2 otomobil şarampole uçtu: 4 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdU81MVFSUzJkdDdhblNxMy0xTHREMlZLS3d1NzhYREQ5c3ZpQmVONXpaYXpYX1BfSHNOOFh2Y2UwRzNRamV2V0JuMHBzX1lLeTZRYXV4bEVKYjVZWVBkUW5vdXVYY1dHdm5EUVVzZmROU3BoZTc4Mk1TbV8wZ2JrVUx3ZXZ6OE12UXNxUHhGaHJOQkNoMC0xMGZxb9IBnwFBVV95cUxNWVppSjlXUzVYbk9KREc5WS1vM3lsUUVSbDdjVkJQa0libFAtZUJqU2Foa1UxNmsyWWJRSDBCc2ZaRlB0OVJPTFVhd1dzYVk0RWwtYnQ0emw0bjdJazF1eFdXX1VieVA2SXVpSHFSa0JaaHZJM1czWkVmTE9ZQWZ2U3lmQmlmblVRM3AzX042VGljZ3JNRGhrOFdtelEzTWs?oc=5",
-   "date": "2026-11-28T20:54:57Z",
-   "source": "DHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Ata çarpan olay yeri inceleme aracı zincirleme kazaya karıştı: 2 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOREFqaXR2QlNvREZpcTJmQ1JhZDlPQnZxZXdDLXdxTi1NZzZkTFBRUmdXNzlDLThvdWlJVnRBYlY3TU1mVlJDNXNkaFdMZnZXcnVNdlYtUzlWSmE1Tm1UVS1tSE9HZ1N4ODltU09PdG02aU9qVTFYNk5WcVgtTW5vSjFrNTVwZ01lSmt3VnNKMG1td1VjOTd0cGFGcy0xRjJZSHhxT0d5Vllza1Q0bHpnVlVjTzRvWE1fQXR0YUdn?oc=5",
-   "date": "2026-11-28T20:24:05Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Fedai Karagöz cinayeti nedir, eşi kimdir? Şüphelilerin ifadelerinde boşanma anlaşmazlığı",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxORFdnMkpEV3Y5emxqYmZfeF84cHVoWE4xMlZTSUcwd05mQllVZldSQUxlVGptQWFXWTVuVGlXbGdJNTl1cFNsU0UzQkRqclRKUkZUWmt1dFQzeDZUZVR1Yk5JVEhNV1NJVFZwX3JpVXRwbU9UbWtsRmJYR3BDa0tRMktYZmQ2ZHJsVjE2bngtb2ppV3Atb25OUk1ET3MyMVlpQ2pLZXFEekVhQnhnRVo4Y2RCaldKSjB0?oc=5",
-   "date": "2026-11-28T20:11:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Astsubay Mehmet Bulanmaz kimdir, kaç yaşındaydı, nereli, nerede görev yapıyordu? Nişana giderken hayatını kaybetti",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxORENrRXItWGN3WmVZZVhCSnMyOWNUWHVycEhHZzFKdGVzYUVFWU1DUDl2VmtTSHdOWGxVUkMyNUUwbXBTRzRJSmdqcHlJa00xQ1NPWXRMb09ONVVHelpob1RHanZuNTFwd3oxVFlnQlpsRU83NURTQWI2YWxBM1dENElfVWVPMWVjUzBtaEdBckNoN3NGRVYxSXcyTS1ITDFVV3lOOEJEeWJsb0NxYktQLUJnTHhPU25SVHNzam4tUFBUTV85MDBHNXhiMEQ4eVlaeWNHcjN0X0w?oc=5",
-   "date": "2026-11-28T19:18:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Isparta’da patpat ile otomobil çarpıştı: 4 yaralı İhlas Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQa1RwNXluVEJlbzRvWDhDVDFMeE9yd1RrcjNtS1FhdlBuN2tWWUctZlFka2NRY3h4cEZHUGgtWm14NDdzZWlqcEllUGdrNjBJT0t2WW9LU0RLU0N6NjJfbjByc25pck9GZXMyaXNOZkZkM2JyUHduVVI1NXdTQjRtUDh6WmdkdTNKYWduZnFGOU5LNjhWMW5DaG9qTHB4cXc?oc=5",
-   "date": "2026-11-28T17:42:36Z",
-   "source": "İHA",
-   "tier": 1,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Bronson Reed neden öldü, gerçek adı ne? WWE güreşçisi son kez Suudi Arabistan'da ringe çıktı",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVUd1cVRXbE5PVUxVZ3NlajgwalRmX2IxOVpCTUFWdndUYWZzNVlvTUJMUWZCMHBHbXdqU01XbFdBeHBWX0RMX1RfUG9lRFRpV3FhMF9hOHluMWpXU2N3LXA1b2Q1dmNiNlMxM3ZjbHhsRkpDdU1HQ2dCaXZqUUotQjVxY2R1eHFuSlVESWZVNFNtRU83b3J2LUN0Z01VdFpIZUY3T2dRcXFqeXhkRGQ3eFpyeVg5VXQ4U005Mw?oc=5",
-   "date": "2026-11-28T17:39:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Batın İsmet Kaya kimdir ve neden öldü? Eski Eyüpsporlu futbolcunun kariyeri ve ölüm nedeni",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSWtoa3pTdVliaFVzc1BhS2ROZ2pRa0x4LWY2M1Z6S0pmWWNraVlMWmtPRW9nZmpzdnNrTVQ5ZmxFWGNWbTYzc3kxcnBDMU80VWY2Yl9rbjlFYm1oVVAyeHZuNEhVQWJ3MTNoVVNmN2M5VVVVMHNDWDFqNncta2k1NUEtNGMzOW9wcTNmZGVpbkl5RWI1Y2lhWVZPVkR4YnNndzVRZWNsZnFMY2FudnhzMDZiTjVyTmkwVGFhVg?oc=5",
-   "date": "2026-11-28T17:23:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Varol Ziya Dereli kimdir, kaç yaşında, nereli ve neden öldü? Varol Ziya Dereli'nin hayatı, şirketleri ve cenaze töreni",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNlVxSWttOS1DSzZaODk4elFIXzlocTFQbXBjMk1ZOHNFTUNDNzhjaHhVdnBCMHNKOERqeXg1Y0NpT2k4LWlaaktaNVZ0dkhWT09HQW1CY0lad0dSNWZwclZhaWhuelJ4ZGRGbGJGcHVhNmNmNVRtR0dMLWJmb3llRnFsLTlSZDlfYnA1OEFoQmFnUHpNdlMybndkanZXWkJaam5aeFFlMzhrS0RlYldHUm5GMWc0dTNQeVNMREozNXVGS3UtOWd4X2ZVRDZDcFpxVEJ1OWNEaVpVa2Uy?oc=5",
-   "date": "2026-11-28T17:22:00Z",
-   "source": "Milli Gazete",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "İçişleri Bakanı Mustafa Çiftçi duyurdu: 55 ilde 12-36 mesai sistemine geçildi",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNRlBHTG81UmlNNXd3aVc4LTVseGdKUG4wYWNzT25ZeTRPd3NQQXFDN055dUhnVHZvelBTSTRlUWFENjFOdTJYNjlDeUZDUnpwVlBmNUkxMzFjcXRsb3kxcktDQzh3MW91OG8ybUJyMTI4eEQ5bVRYWWRHeVk1SFUwSU5NNEZKYW1nSVFXNjBCdndPeW1iRWJGczRVZHBRRWpSZmFBMHl4SGR3enRhcFRyQ09KUEc?oc=5",
-   "date": "2026-11-28T16:48:19Z",
-   "source": "Karar",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Samsun'da eğitim uçağı pistten çıktı",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOVUx6c01kc1NFYURMUEY4RkpFTWJQZy15dnM1ZW5aX3BjZGd2N0Q5a3QzWWFDZkN1VzdibFZ2SDJiWkFkNUlSTExiX1pYQXBtNFdxekVCcGpESkY2eV9LTGlPRWFJdWt1eFNoTVYxcU1rVzB1aXF3X3hvNHVSR0JDTDlQYTc1LUdNbDNucHVlemVjN1pya1U1UWU4VE4?oc=5",
-   "date": "2026-11-28T13:13:00Z",
-   "source": "Karar",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "İnegöl’de feci kaza: Traktörle çarpışan motosiklet sürücüsü ağır yaralandı",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQOEhkQ2RNQm5FaTBLaW1LV0hpR3NvUVdwa0xON1BtZlVFOXVRNGxRRW9oblJ4YVo2YUFKazhpbk1mcHRPSlBfeUhycGxMSVhJdW5ZRGlHWVhrQkF2a2ZWWE5qTUNtX3E1N2pEeVIxSGZsYjVpYlI0eWhiZTVycEF2dnloX3VvbG80aFd6Z3FPYXpoS2M5UDFmdnR5a1pRN2NDSUQyLWNNWVd5aFBYMWR1VlpHTnVSamhyaWc?oc=5",
-   "date": "2026-11-28T12:34:04Z",
-   "source": "Karar",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Uşak’ta otomobil bahçe duvarına çarptı: 3 ölü, 2 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSm9ZZGNhM3RPY2R2VVVMWEJnX1VQR1VQSVFXazQzVjVaUy1Ja3dTWW1NaElJOEFFTlFqb3g2Z0c3SEt5UWIxODVSZjN2LWV5RDV1Wnkxemx4dVpZcWRGQm9GNEM5dy1LTzFObnpIeEJaQUt1VDFsa0JRbDd3SXNzZW9pNVY3ZHFLbzZmU2ZxeWpXNHRJNER4YUxhVzF4Q1U?oc=5",
-   "date": "2026-11-28T07:12:16Z",
-   "source": "Karar",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Neden en heyecanlı yerinde erken final yaptı? - Yıldıray Oğur",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNY2pNLTE3YlVLeUhhZkYyV2xrNGF0bEtRa09JTHp3N0VrT3JVb0t5WVlUMF9BYmx1VXNhajRfeWRLdjNsWk5sQlY3YzhGUDFJcUIyRnFKT2FvWGVYVmFubTNwSUs1ZW8zOExYLXRSbUhKUlZuT3owNXhwWlJkaC01T08tV1RGOVYtRGRvOXF1Rk5vd181UmVLZGh4cTRiQQ?oc=5",
-   "date": "2026-11-27T21:01:00Z",
-   "source": "Karar",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Maltepe'de tabelasız U dönüşü kazaya neden oldu: O anlar kamerada",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQVTZUd3E5WVhISWFpd1k3Z21TLUQtSEJHc2o3VG9tZ0JvZFYyLURNWFp4WlBNbHAzVkt1bkVoU2pHT3J6VUV0TklEWFJVa2lQZVpMalVBWEh5WnROOGhKSGYxQ2F3TmVYdENtVVFqS0hIUkh2R1ZzNEZtTUpoMXlxbkhERXhzcEREVDItUkl0UVdOVG5KNGhsUFBVWE1RRk5WR0lJb0RIcERHaTBpRWc?oc=5",
-   "date": "2026-11-27T12:52:41Z",
-   "source": "Karar",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Erzurum'da buzlanma nedeniyle zincirleme trafik kazası: 2 yaralı",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQc2RqTHBobXZ5OEV0Y2FHR2xqdWc0QWdVQkZ2a2lhUmU5UTVrbFhEMkpPemJyUEp1NTQ3YnY4a0pqMVhvSnJKSnc5RU9LRFlZRXctaFd3VG9iX3ktZFBCdHFqZkdUZTl1VXlVdmFLMHRwaHNiM2E4ZzNUR1luODZ2dWFuUDJpbHNyRWdzUlRValhFeGlTcTNJZHZfSnhtbml6ME9aMnVhNGxILXRi?oc=5",
-   "date": "2026-11-27T11:26:15Z",
-   "source": "Karar",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Yeni Parti Genel Başkan Yardımcısı Özcan’dan fon zirvesine tepki: 45 milyarı iade eden 95 kişi kim?",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd3JUcTFPTWtKZHgzZlYzQjJuV2VIcXhDaEx6cjBjOUE1THI5WVgyeWtPQk40ME1MQ0RLbkFCNUxUY2tuYnoxUTlxYzdCWTNsd3NfRFNDVnBfZ0xsUUZMLW9TRU56TUhlSlJvUVJPcVJJamNiMlhOeUJrUGdyMjgzNUZmeHBQLWF4QUZlWElVenEwV1A0RjFlVVNpNFdzM0JVWkItcVRXaGRuM0Rlb1RzYlJB?oc=5",
-   "date": "2026-11-27T10:03:00Z",
-   "source": "Karar",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Cumhurbaşkanlığı 2027 bütçesi | AKP'li Komisyon Başkanı Muş'tan muhalefetin \"Diyanet Başkanı nerede?\" eleştirisine destek: Daha önemli işleri olamaz, bütçeleri nasıl kullandıkları sorulacak",
-   "link": "https://news.google.com/rss/articles/CBMiwwJBVV95cUxOSjkxWmJKdFFKM3ZYRDgtQTdLZHQyNkNwdDhnRmotbllORG80dVl4YTVDejVEcTg1MXQzYXY3dlZLcGNWeXVUYjJpaXU0VXRRV0lVWks4NlFnZnN0SzdhWGhYd3hycGQ4d3duMUZfMXlUaDVvWUxXNXZmWEZSUHF5TldXZUlUTjBIcFI0TlZSTkFoOXJtTk82Tk1BbldCUW14LXlkVXVPSGtCN011UHp4WXBYRE43QWxuRHllbjREUGJuSXB5ODl2bDRsdDBpaDFUb01qSGtlbElZa3RESG9XVEp1ZWRLSnJDZWRtU3NIOVRsMFpkV3BBWkZmcEpyZ0RlR1hkN3AxcmRoR09HcTgzRnVqYUVFN3V1Vl9qX0ZmOVM0NG0zeEFrSVotdXBSaXlIZ0tuejB1akxIbHBiR2R4WEdxYw?oc=5",
-   "date": "2026-11-27T09:33:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Hazar Ergüçlü'den Yılmaz Erdoğan iddialarına tepki: Bunları konuşmaktan bile çok utanıyorum!",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPTVZCNDVSanl5REtjVkprQkRzUGZIbEhvYkstR3I1SzdvRzVIdG1PYWdHRTllNGNrejExWUs3N2F1WlR0Rko5T1N4NTdkaHFIckZIaG9pTkNQQW1nVWl5R2ZBVjJWc0tLUThOM1k0M0RsNlYzekw5RUR0RmlYWDNFQWdBOVZtOElBUno0NWF4Nmo1U2VGaDZ5Q3ZJZHlkYjE0YmwwMjdMRGg0Z0NaQUxHNnExRnBLc25fR09UZA?oc=5",
-   "date": "2026-11-27T08:43:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Büyükşehir, Yenişehir Meydanı'nı yeniledi",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPX1dia0RYNjRRampuZUdvem01a2QwRXYtOXdtUS1ERF9EQzAzREpBbmRwWnI3dk5BZ3dZRXVqeWZkbXJIZnVBQUxWV21sM3lPNThVVmpCSGNKeXgtcVRxUW1tNHlTZ1J5d0IweGdZV0lfaEd5eGZocGFGbHdYbkFCVnN0RkZNcnVxWV9mOU1n?oc=5",
-   "date": "2026-11-27T07:02:01Z",
-   "source": "Karar",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Bakan Kurum \"COP31'de hiç kimseden fırça yemedik\" dedi, Kadıgil Ganalı bakanı hatırlattı: Bütün salon konuşmasını alkışladı, hakkınızda ‘Le fiasco’ manşetleri atılıyor",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOQkVMUVU5Tmx3QURYb0NMNXJ3cF9XTktwa1lLT0l0czJPR3ZJUHFPNjlyXzFRVjZkcWF6NERJYUJ4R3FncGRIeGRsOUU5V183aWRUc3lvQ1Nrak5zaGJjTUNYZUZGbDlTY3lEdEl0Q045TkVENmZLX2pvNVQ4MXRUN0tXTjNPT2EzY0JuVUpPUE14NlRPT0xSb2k5aXJMc0RQS05PcWpSQ2NYVE1LWGYwWVM2Vi1jRVR5V1NNQmd1WXFxVndaRXVlVXdpQ0xqTVlDS05YMkdKRmctYXlHbElGRzF1Q1hPUmpSc1BIcEtraFhRV2haUmwxbS0zTmgtbUNRbzRvZnpBMXRaYzA2UHdZQWNvRUh0SjRCaHc?oc=5",
-   "date": "2026-11-27T07:00:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "İstanbul'da beton mikserinin yaya geçidinde çarptığı kadın yaşamını yitirdi",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUjVCbEN0NktScFBkNkFmX1hicnI4SFV5aFozQlFDeWhPNDdzQ19WS2NFd3RJVjdYdmJibVY5Z0R0a24zMVdWaERsbklZUlZlN21HbUdlWU84cmROMVk4VVpzMDhJSTJqWng1NU9wbEktaFRqOEg1eHpCcS16UmIwRjU1SzljWk9udFhfblhLY0c4MmhVc2lMd1JnQmJpdnJWYVliVWRvUnY?oc=5",
-   "date": "2026-11-26T15:13:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "İstanbul'da kaldırımda dehşet: Kontrolden çıkan otomobil yayaların arasına daldı, 2 kişi hayatını kaybetti!",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQLW1ZUF8xM0trbDRxakZWYXhBNmhOYlg4d09WZ0lIekgwazkwb1ZyMUZSS01WeHZVeHFDSk1mdXRuRU8zYTdVZllwQ0paQUplUEExTDBHQzhYUDc3VTBKd1NUekVETjFLekRpUEMxWjVRTXRfVktyU0NyR19ydWp4LVZUeHo4X2dYSmM5ZW13SXE2OU53LTd5Q0VERnRHSjIyc05EV2FQTHRzb2x6Nl9lMGZueTdic2g0eGhGUlVTSmtyTXFaRktpSDBxcUs2TG9QaC1J?oc=5",
-   "date": "2026-11-26T11:29:00Z",
-   "source": "T24",
-   "tier": 2,
-   "confirmations": 1,
-   "also": []
-  },
-  {
-   "title": "Şef Eren Kaşıkçı’nın otopsi raporu ortaya çıktı: Ölüm nedeni kalp damar hastalığı",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZmJZbVZJYzBXdURTMDI2RHI5Yk9uNTJ5LThYaEU1UG56QkRLSVo1UXF0M0o1ckF3em44REJhUU9KUUw1Mm01dzRwTzJNQ0RKRW5FMERCM1NNb2stR3Nia1g1SElTRGprb3FFQjNpM28zSFJsOXFWeGlfM2s2SjFIMkNmTVppa0JTSDBIVHRBUXh3bHNuU0p5aV9udjFvcFN2VklmRWdjRExXRXJkYUdVSGpRNktwdw?oc=5",
-   "date": "2026-11-26T11:02:40Z",
-   "source": "Karar",
-   "tier": 2,
    "confirmations": 1,
    "also": []
   }
