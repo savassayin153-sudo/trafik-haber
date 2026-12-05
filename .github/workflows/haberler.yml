@@ -2,7 +2,7 @@ name: Haberleri güncelle
 
 on:
   schedule:
-    - cron: "*/30 * * * *"
+    - cron: "7,37 * * * *"   # yaklaşık 30 dakikada bir
   workflow_dispatch:
 
 permissions:
@@ -10,7 +10,7 @@ permissions:
 
 concurrency:
   group: haberler
-  cancel-in-progress: true
+  cancel-in-progress: false
 
 jobs:
   guncelle:
@@ -18,195 +18,154 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Haberleri çek
+
+      - name: Haberleri tara
         run: |
-          mkdir -p scripts
-          cat > sources.json << 'EOF'
-          {
-            "_not": "Kaynak eklemek için bu listeye bir satır ekle. tier 1 = ajans/resmi, 2 = köklü ulusal medya, 3 = düşük güven (varsayılan kapalı). feeds boş olabilir; o zaman Google Haberler site: araması kullanılır.",
-            "sources": [
-              {"name": "AA",            "domain": "aa.com.tr",           "tier": 1, "feeds": ["https://www.aa.com.tr/tr/rss/default?cat=guncel"]},
-              {"name": "İHA",           "domain": "iha.com.tr",          "tier": 1, "feeds": []},
-              {"name": "DHA",           "domain": "dha.com.tr",          "tier": 1, "feeds": []},
-              {"name": "ANKA",          "domain": "ankahaber.net",       "tier": 1, "feeds": []},
-              {"name": "TRT Haber",     "domain": "trthaber.com",        "tier": 1, "feeds": ["https://www.trthaber.com/sondakika_articles.rss", "https://www.trthaber.com/sondakika.rss"]},
-              {"name": "NTV",           "domain": "ntv.com.tr",          "tier": 2, "feeds": ["https://www.ntv.com.tr/gundem.rss"]},
-              {"name": "CNN Türk",      "domain": "cnnturk.com",         "tier": 2, "feeds": ["https://www.cnnturk.com/feed/rss/all/news"]},
-              {"name": "Habertürk",     "domain": "haberturk.com",       "tier": 2, "feeds": ["https://www.haberturk.com/rss"]},
-              {"name": "Hürriyet",      "domain": "hurriyet.com.tr",     "tier": 2, "feeds": ["https://www.hurriyet.com.tr/rss/gundem"]},
-              {"name": "Milliyet",      "domain": "milliyet.com.tr",     "tier": 2, "feeds": ["https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml"]},
-              {"name": "Sabah",         "domain": "sabah.com.tr",        "tier": 2, "feeds": ["https://www.sabah.com.tr/rss/gundem.xml"]},
-              {"name": "Sözcü",         "domain": "sozcu.com.tr",        "tier": 2, "feeds": ["https://www.sozcu.com.tr/feeds-rss-category-gundem"]},
-              {"name": "Cumhuriyet",    "domain": "cumhuriyet.com.tr",   "tier": 2, "feeds": ["https://www.cumhuriyet.com.tr/rss/son_dakika.xml"]},
-              {"name": "Yeni Şafak",    "domain": "yenisafak.com",       "tier": 2, "feeds": ["https://www.yenisafak.com/rss?xml=gundem"]},
-              {"name": "T24",           "domain": "t24.com.tr",          "tier": 2, "feeds": ["https://t24.com.tr/rss"]},
-              {"name": "Euronews TR",   "domain": "tr.euronews.com",     "tier": 2, "feeds": ["https://tr.euronews.com/rss"]},
-              {"name": "Karar",         "domain": "karar.com",           "tier": 2, "feeds": []},
-              {"name": "Milli Gazete",  "domain": "milligazete.com.tr",  "tier": 2, "feeds": []},
-              {"name": "Anadolu Gazetesi", "domain": "anadolugazetesi.com", "tier": 2, "feeds": []},
-              {"name": "Haber7",        "domain": "haber7.com",          "tier": 3, "enabled": false, "feeds": []},
-              {"name": "Son Dakika",    "domain": "sondakika.com",       "tier": 3, "enabled": false, "feeds": []},
-              {"name": "Memurhaber365", "domain": "memurhaber365.com",   "tier": 3, "enabled": false, "feeds": []}
-            ]
-          }
-          EOF
-          cat > scripts/haberler.py << 'EOF'
-          #!/usr/bin/env python3
-          """Trafik kazası haberlerini çok kaynaktan toplar -> haberler.json
-          Yalnızca standart kütüphane kullanır. Biçim: {"items":[{title,link,date,source,tier,confirmations}], "summary":[...]}
-          Sayfa (trafik_nabzi_coklu_kaynak.html) yalnızca title/link/date/source alanlarını okur; fazladan alanlar zararsızdır."""
-          import json, os, re, sys, time, urllib.parse, urllib.request
+          python - <<'PY'
+          import json, os, re, sys, time
+          import urllib.parse, urllib.request
           import xml.etree.ElementTree as ET
-          from concurrent.futures import ThreadPoolExecutor
           from datetime import datetime, timedelta, timezone
           from email.utils import parsedate_to_datetime
 
-          ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-          BASE = datetime(2026, 12, 1, tzinfo=timezone.utc)   # yalnızca bu tarihten sonraki haberler
-          DAYS = min(30, max(1, (datetime.now(timezone.utc) - BASE).days + 1))
-          UA = "Mozilla/5.0 (compatible; trafik-haber-bot/2.0; +https://github.com)"
-          KEY = re.compile(r"(kaza|kazas|çarp|carp|devril|takla|çarpış|carpis|zincirleme|savrul|şarampol|sarampol|ölü|olu\b|yaralı|yarali|hayatını kaybetti|can verdi|otomobil|tır\b|kamyon|minibüs|otobüs|motosiklet)", re.I)
-          Q = '(kaza OR "trafik kazası" OR zincirleme) (ölü OR yaralı OR "hayatını kaybetti")'
+          SOURCES = [
+              ("AA", "aa.com.tr"), ("İHA", "iha.com.tr"), ("DHA", "dha.com.tr"),
+              ("ANKA", "ankahaber.net"), ("TRT Haber", "trthaber.com"),
+              ("NTV", "ntv.com.tr"), ("CNN Türk", "cnnturk.com"),
+              ("Habertürk", "haberturk.com"), ("Hürriyet", "hurriyet.com.tr"),
+              ("Milliyet", "milliyet.com.tr"), ("Sabah", "sabah.com.tr"),
+              ("Sözcü", "sozcu.com.tr"), ("Cumhuriyet", "cumhuriyet.com.tr"),
+              ("Yeni Şafak", "yenisafak.com"), ("T24", "t24.com.tr"),
+              ("Euronews Türkçe", "tr.euronews.com"), ("Karar", "karar.com"),
+          ]
+          QUERIES = [
+              '("trafik kazası" OR kazada OR zincirleme) (ölü OR yaralı OR öldü OR "hayatını kaybetti")',
+              '(otomobil OR tır OR kamyon OR motosiklet OR otobüs) (çarpıştı OR devrildi OR takla OR şarampole)',
+          ]
+          DAYS = 7          # Google Haberler aramasının kapsadığı gün
+          KEEP_DAYS = 30    # haberler.json içinde saklama süresi
+          PER_SOURCE = 60
+          TOTAL = 500       # panel en fazla 500 haber işliyor
+          OUT = "haberler.json"
 
+          WORDS = re.compile(r"kaza|trafik|carp|devril|takla|sarampol|zincirleme")
 
-          def get(url, timeout=20):
-              req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/xml, text/xml, */*"})
-              with urllib.request.urlopen(req, timeout=timeout) as r:
-                  return r.read()
+          def fold(s):
+              s = s.replace("İ", "i").replace("I", "ı").lower()
+              return s.translate(str.maketrans("çğıöşü", "cgiosu"))
 
-
-          def txt(el, *tags):
-              for t in tags:
-                  for e in el.iter():
-                      if e.tag.split("}")[-1] == t:
-                          v = (e.get("href") if t == "link" and e.get("href") else (e.text or "")).strip()
-                          if v:
-                              return v
-              return ""
-
-
-          def parse(raw):
-              raw = raw.lstrip(b"\xef\xbb\xbf")
-              root = ET.fromstring(raw)
-              out = []
-              for it in root.iter():
-                  if it.tag.split("}")[-1] in ("item", "entry"):
-                      d = txt(it, "pubDate", "published", "updated", "date")
-                      try:
-                          dt = parsedate_to_datetime(d)
-                      except Exception:
-                          try:
-                              dt = datetime.fromisoformat(d.replace("Z", "+00:00"))
-                          except Exception:
-                              continue
-                      if dt.tzinfo is None:
-                          dt = dt.replace(tzinfo=timezone.utc)
-                      out.append({"title": txt(it, "title"), "link": txt(it, "link"), "dt": dt.astimezone(timezone.utc)})
-              return [o for o in out if o["title"]]
-
-
-          def google(domain):
-              q = f"{Q} site:{domain} when:{DAYS}d"
-              return "https://news.google.com/rss/search?q=" + urllib.parse.quote(q) + "&hl=tr&gl=TR&ceid=TR:tr"
-
-
-          def fetch_source(s):
-              res = {"name": s["name"], "tier": s["tier"], "method": "-", "fetched": 0, "matched": 0, "error": "", "items": []}
-              cut = max(BASE, datetime.now(timezone.utc) - timedelta(days=DAYS))
-              errs = []
-              for f in s.get("feeds", []):                      # 1) doğrudan RSS
+          def parse_date(s):
+              try:
                   try:
-                      its = parse(get(f))
-                      res["fetched"] = len(its)
-                      its = [i for i in its if i["dt"] >= cut and KEY.search(i["title"])]
-                      if its:
-                          res["method"], res["items"] = "rss", its
-                          break
-                      errs.append(f"rss boş/eşleşme yok")
-                  except Exception as e:
-                      errs.append(f"rss: {str(e)[:40]}")
-              if not res["items"]:                              # 2) yedek: Google Haberler site: araması
+                      d = parsedate_to_datetime(s)
+                  except (TypeError, ValueError):
+                      d = datetime.fromisoformat(s.replace("Z", "+00:00"))
+                  return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
+              except Exception:
+                  return None
+
+          def fetch(url):
+              for attempt in range(3):
                   try:
-                      its = parse(get(google(s["domain"])))
-                      res["fetched"] = max(res["fetched"], len(its))
-                      clean = []
-                      for i in its:
-                          t = i["title"]
-                          if " - " in t:                        # "Başlık - Kaynak" son ekini ayıkla, alan adını doğrula
-                              t = t.rsplit(" - ", 1)[0]
-                          if i["dt"] >= cut:
-                              clean.append({**i, "title": t})
-                      res["method"], res["items"] = "google", clean
+                      req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (trafik-haber)"})
+                      with urllib.request.urlopen(req, timeout=25) as r:
+                          return ET.fromstring(r.read())
                   except Exception as e:
-                      errs.append(f"google: {str(e)[:40]}")
-              res["matched"] = len(res["items"])
-              res["error"] = " | ".join(errs) if not res["items"] else ""
-              return res
+                      error = e
+                      time.sleep(3 * (attempt + 1))
+              raise error
 
+          now = datetime.now(timezone.utc)
+          limit = now - timedelta(days=KEEP_DAYS)
+          found, report, ok = [], [], 0
 
-          def norm(t):
-              t = t.lower().replace("İ", "i").replace("I", "ı")
-              t = re.sub(r"[^a-z0-9çğıöşü ]+", " ", t)
-              return [w for w in t.split() if len(w) > 2]
+          for name, domain in SOURCES:
+              count, errors = 0, []
+              for q in QUERIES:
+                  query = f"{q} site:{domain} when:{DAYS}d"
+                  url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
+                      {"q": query, "hl": "tr", "gl": "TR", "ceid": "TR:tr"})
+                  try:
+                      root = fetch(url)
+                      ok += 1
+                  except Exception as e:
+                      errors.append(str(e)[:80])
+                      continue
+                  for it in root.iter("item"):
+                      title = (it.findtext("title") or "").strip()
+                      src = (it.findtext("source") or "").strip()
+                      if src and title.endswith(" - " + src):
+                          title = title[: -len(src) - 3].strip()
+                      link = (it.findtext("link") or "").strip()
+                      date = parse_date(it.findtext("pubDate") or "")
+                      if not title or not link or not date or not WORDS.search(fold(title)):
+                          continue
+                      found.append({"title": f"{title} - {name}", "link": link,
+                                    "date": date.isoformat(), "source": name})
+                      count += 1
+                  time.sleep(1)
+              report.append((name, count, "; ".join(errors)))
 
+          if ok == 0:
+              sys.exit("Hiçbir istek başarılı olmadı; mevcut haberler.json korunuyor.")
 
-          def main():
-              cfg = json.load(open(os.path.join(ROOT, "sources.json"), encoding="utf-8"))["sources"]
-              active = [s for s in cfg if s.get("enabled", True)]
-              with ThreadPoolExecutor(8) as ex:
-                  results = list(ex.map(fetch_source, active))
+          old = []
+          if os.path.exists(OUT):
+              try:
+                  with open(OUT, encoding="utf-8") as f:
+                      old = json.load(f).get("items", [])
+              except Exception as e:
+                  print("Eski dosya okunamadı:", e)
 
-              # birleştir + tekrarları ele + "kaç bağımsız kaynak yazdı" say
-              groups = []   # her grup: {tokens, best, sources:set}
-              for r in results:
-                  for i in r["items"]:
-                      tk = set(norm(i["title"]))
-                      rec = {"title": i["title"], "link": i["link"], "date": i["dt"].strftime("%Y-%m-%dT%H:%M:%SZ"),
-                             "source": r["name"], "tier": r["tier"]}
-                      for g in groups:
-                          inter = len(tk & g["tokens"]); uni = len(tk | g["tokens"]) or 1
-                          if inter / uni >= 0.6:
-                              g["sources"].add(r["name"])
-                              if rec["tier"] < g["best"]["tier"]:
-                                  g["best"] = rec
-                              break
-                      else:
-                          groups.append({"tokens": tk, "best": rec, "sources": {r["name"]}})
-              items = []
-              for g in groups:
-                  b = dict(g["best"]); b["confirmations"] = len(g["sources"]); b["also"] = sorted(g["sources"] - {b["source"]})
-                  items.append(b)
-              items.sort(key=lambda x: (x["date"]), reverse=True)
+          names = {n for n, _ in SOURCES}
+          seen, groups = set(), {n: [] for n in names}
+          dated = [(parse_date(i.get("date", "")), i) for i in found + old]
+          dated = [x for x in dated if x[0] and x[0] >= limit and x[1].get("source") in names]
+          for date, item in sorted(dated, key=lambda x: x[0], reverse=True):
+              key = fold(item["title"].rsplit(" - ", 1)[0])
+              if key in seen or len(groups[item["source"]]) >= PER_SOURCE:
+                  continue
+              seen.add(key)
+              groups[item["source"]].append((date, item))
 
-              summary = [{k: r[k] for k in ("name", "tier", "method", "fetched", "matched", "error")} for r in results]
-              out = {"updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"), "count": len(items),
-                     "summary": summary, "items": items}
-              json.dump(out, open(os.path.join(ROOT, "haberler.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+          # Her kaynaktan sırayla al: çok haber yapan site diğerlerini dışarıda bırakmasın
+          picked = []
+          for rank in range(PER_SOURCE):
+              row = [g[rank] for g in groups.values() if len(g) > rank]
+              picked += sorted(row, key=lambda x: x[0], reverse=True)
+          picked = sorted(picked[:TOTAL], key=lambda x: x[0], reverse=True)
+          items = [i for _, i in picked]
 
-              lines = ["## Kaynak özeti", "", f"Toplam {len(items)} benzersiz haber, {sum(1 for s in summary if s['matched'])}/{len(summary)} kaynak çalıştı.", "",
-                       "| Kaynak | Güven | Yöntem | Çekilen | Eşleşen | Not |", "|---|---|---|---|---|---|"]
-              for s in summary:
-                  warn = " ⚠️ 0 HABER" if s["matched"] == 0 else ""
-                  lines.append(f"| {s['name']} | {s['tier']} | {s['method']} | {s['fetched']} | {s['matched']}{warn} | {s['error']} |")
-              md = "\n".join(lines)
-              print(md)
-              if os.environ.get("GITHUB_STEP_SUMMARY"):
-                  open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8").write(md + "\n")
-              if not items:
-                  print("HATA: hiç haber gelmedi, haberler.json güncellenmedi sayılır", file=sys.stderr)
-                  sys.exit(1)
+          if items != old:
+              with open(OUT, "w", encoding="utf-8") as f:
+                  json.dump({"updated": now.isoformat(), "count": len(items), "items": items},
+                            f, ensure_ascii=False, indent=1)
 
+          lines = ["| Kaynak | Bulunan | Dosyada | Hata |", "|---|---|---|---|"]
+          for name, count, err in report:
+              kept = sum(1 for i in items if i["source"] == name)
+              lines.append(f"| {name} | {count} | {kept} | {err.replace('|', '/')} |")
+          text = "\n".join(lines)
+          print(text)
+          print("Toplam:", len(items))
+          if os.environ.get("GITHUB_STEP_SUMMARY"):
+              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
+                  f.write(text + f"\n\nToplam: {len(items)}\n")
+          PY
 
-          if __name__ == "__main__":
-              main()
-          EOF
-          python scripts/haberler.py
       - name: Değişiklik varsa kaydet
         run: |
-          git config user.name "haber-bot"
-          git config user.email "haber-bot@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add haberler.json
-          git diff --cached --quiet || (git commit -m "haberler.json güncellendi" && git push)
+          if git diff --cached --quiet; then
+            echo "Yeni haber yok."
+          else
+            git commit -m "Haberler güncellendi"
+            git pull --rebase
+            git push
+          fi
