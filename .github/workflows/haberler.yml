@@ -1,68 +1,48 @@
-name: Haberleri güncelle
+name: Haberleri Tum Kaynaklardan Topla
+
 on:
-  schedule:
-    - cron: '*/30 * * * *'
   workflow_dispatch:
+  schedule:
+    - cron: "*/15 * * * *"
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/haberleri-guncelle.yml"
+      - "haber_topla.py"
+
 permissions:
   contents: write
+
+concurrency:
+  group: haber-toplama
+  cancel-in-progress: true
+
 jobs:
-  update:
+  haberleri-topla:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Depoyu indir
+        uses: actions/checkout@v4
+
+      - name: Python kur
+        uses: actions/setup-python@v5
         with:
-          node-version: 20
-      - name: Haberleri çek
+          python-version: "3.12"
+
+      - name: RSS kaynaklarini tara
+        run: python haber_topla.py
+        env:
+          PYTHONUNBUFFERED: "1"
+
+      - name: haberler.json dosyasini kaydet
         run: |
-          cat > cek.mjs <<'EOF'
-          const SITES = [['Sabah','sabah.com.tr'],['TRT Haber','trthaber.com'],['SonDakika.com','sondakika.com'],['Haberler.com','haberler.com'],['Hürriyet','hurriyet.com.tr'],['Sözcü','sozcu.com.tr'],['KGM','kgm.gov.tr'],['İBB','ibb.istanbul'],['Milliyet','milliyet.com.tr'],['Habertürk','haberturk.com'],['NTV','ntv.com.tr'],['CNN Türk','cnnturk.com'],['Anadolu Ajansı','aa.com.tr'],['İHA','iha.com.tr'],['DHA','dha.com.tr'],['Haber7','haber7.com'],['Mynet','mynet.com'],['Yeni Şafak','yenisafak.com'],['Takvim','takvim.com.tr'],['Cumhuriyet','cumhuriyet.com.tr']];
-          // Sitelerin kendi RSS adresleri (en iyi çabayla; açılmayanlar atlanır ve günlükte görünür)
-          const FEEDS = [['TRT Haber','https://www.trthaber.com/sondakika.rss'],['Anadolu Ajansı','https://www.aa.com.tr/tr/rss/default?cat=guncel'],['Hürriyet','https://www.hurriyet.com.tr/rss/gundem'],['Sabah','https://www.sabah.com.tr/rss/gundem.xml'],['Habertürk','https://www.haberturk.com/rss'],['NTV','https://www.ntv.com.tr/gundem.rss'],['CNN Türk','https://www.cnnturk.com/feed/rss/all/news'],['Milliyet','https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml'],['Mynet','https://www.mynet.com/haber/rss/sondakika'],['Yeni Şafak','https://www.yenisafak.com/rss?xml=gundem'],['Takvim','https://www.takvim.com.tr/rss/guncel.xml'],['Cumhuriyet','https://www.cumhuriyet.com.tr/rss/son_dakika.xml'],['Sözcü','https://www.sozcu.com.tr/feeds-rss-category-gundem'],['Haber7','https://www.haber7.com/rss/guncel']];
-          const BASE = '(kaza OR kazada OR "trafik kazası" OR zincirleme) (ölü OR yaralı OR öldü OR "hayatını kaybetti")';
-          const DAYS = 10, GAP = +(process.env.GAP || 1200);
-          const UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'};
-          const KAZA = /kaza|çarp|devril|takla|şarampol|yaralan|hayatını kaybet|öldü|can verdi/;
-          const dec = t => t.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').trim();
-          const pick = (b, t) => { const m = new RegExp('<' + t + '[^>]*>([\\s\\S]*?)</' + t + '>', 'i').exec(b); return m ? dec(m[1]) : ''; };
-          const sleep = ms => new Promise(r => setTimeout(r, ms));
-          const parse = (xml, fix) => (xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/g) || []).map(b => fix({title: pick(b, 'title'), link: pick(b, 'link') || (/href="([^"]+)"/.exec(b) || [])[1] || '', date: pick(b, 'pubDate') || pick(b, 'dc:date') || pick(b, 'published') || pick(b, 'updated'), source: pick(b, 'source')}));
-          async function get(url, fix) {
-            for (let k = 0; k < 3; k++) {
-              try {
-                const r = await fetch(url, {headers: UA, signal: AbortSignal.timeout(20000)});
-                if (r.ok) return parse(await r.text(), fix);
-                console.log('HTTP', r.status, url.slice(0, 70));
-                if (r.status === 404 || r.status === 403) return null;
-              } catch (e) { console.log('hata', String(e).slice(0, 60), url.slice(0, 70)); }
-              await sleep(2500 * (k + 1));
-            }
-            return null;
-          }
-          const all = [], okG = {}, okF = {};
-          const google = q => 'https://news.google.com/rss/search?q=' + encodeURIComponent(q + ' when:' + DAYS + 'd') + '&hl=tr&gl=TR&ceid=TR:tr';
-          for (const [name, d] of SITES) { const it = await get(google(BASE + ' site:' + d), x => x); if (it) { okG[name] = it.length; all.push(...it); } await sleep(GAP); }
-          for (const q of ['trafik kazası ölü yaralı', 'karayolu kaza hayatını kaybetti', 'zincirleme kaza yaralı', 'otomobil devrildi yaralandı']) { const it = await get(google(q), x => x); if (it) { okG['genel'] = (okG['genel'] || 0) + it.length; all.push(...it); } await sleep(GAP); }
-          const since = Date.now() - DAYS * 864e5;
-          for (const [name, url] of FEEDS) {
-            const it = await get(url, x => Object.assign(x, {title: x.title + ' - ' + name, source: name, _t: x.title}));
-            if (it) { const k = it.filter(x => KAZA.test(x._t.toLocaleLowerCase('tr')) && new Date(x.date) > since); okF[name] = k.length + '/' + it.length; all.push(...k.map(({_t, ...r}) => r)); }
-            await sleep(GAP);
-          }
-          console.log('Google (site başına haber):', JSON.stringify(okG));
-          console.log('Site RSS (kaza/toplam):', JSON.stringify(okF), '| açılamayan RSS:', FEEDS.map(f => f[0]).filter(n => !(n in okF)).join(', ') || '-');
-          if (!Object.keys(okG).length && !Object.keys(okF).length) { console.log('Hiçbir kaynak başarılı olmadı'); process.exit(1); }
-          const seen = new Set();
-          const items = all.filter(i => i.title && !seen.has(i.title) && seen.add(i.title)).sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 900);
-          const srcCount = {}; items.forEach(i => { const s = i.source || '?'; srcCount[s] = (srcCount[s] || 0) + 1; });
-          const fs = await import('node:fs');
-          fs.writeFileSync('haberler.json', JSON.stringify({updated: new Date().toISOString(), count: items.length, sources: srcCount, items}));
-          console.log('Tamam:', items.length, 'haber,', Object.keys(srcCount).length, 'farklı kaynak');
-          EOF
-          node cek.mjs
-      - name: Kaydet
-        run: |
-          git config user.name "haber-bot"
-          git config user.email "haber-bot@users.noreply.github.com"
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add haberler.json
-          git diff --cached --quiet || (git commit -m "haberler güncellendi" && git push)
+          if git diff --cached --quiet; then
+            echo "Yeni haber yok; commit gerekmiyor."
+          else
+            git commit -m "Haber akisini guncelle"
+            git push
+          fi
