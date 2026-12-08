@@ -1,171 +1,68 @@
 name: Haberleri güncelle
-
 on:
   schedule:
-    - cron: "7,37 * * * *"   # yaklaşık 30 dakikada bir
+    - cron: '*/30 * * * *'
   workflow_dispatch:
-
 permissions:
   contents: write
-
-concurrency:
-  group: haberler
-  cancel-in-progress: false
-
 jobs:
-  guncelle:
+  update:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
-
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-node@v4
         with:
-          python-version: "3.12"
-
-      - name: Haberleri tara
+          node-version: 20
+      - name: Haberleri çek
         run: |
-          python - <<'PY'
-          import json, os, re, sys, time
-          import urllib.parse, urllib.request
-          import xml.etree.ElementTree as ET
-          from datetime import datetime, timedelta, timezone
-          from email.utils import parsedate_to_datetime
-
-          SOURCES = [
-              ("AA", "aa.com.tr"), ("İHA", "iha.com.tr"), ("DHA", "dha.com.tr"),
-              ("ANKA", "ankahaber.net"), ("TRT Haber", "trthaber.com"),
-              ("NTV", "ntv.com.tr"), ("CNN Türk", "cnnturk.com"),
-              ("Habertürk", "haberturk.com"), ("Hürriyet", "hurriyet.com.tr"),
-              ("Milliyet", "milliyet.com.tr"), ("Sabah", "sabah.com.tr"),
-              ("Sözcü", "sozcu.com.tr"), ("Cumhuriyet", "cumhuriyet.com.tr"),
-              ("Yeni Şafak", "yenisafak.com"), ("T24", "t24.com.tr"),
-              ("Euronews Türkçe", "tr.euronews.com"), ("Karar", "karar.com"),
-          ]
-          QUERIES = [
-              '("trafik kazası" OR kazada OR zincirleme) (ölü OR yaralı OR öldü OR "hayatını kaybetti")',
-              '(otomobil OR tır OR kamyon OR motosiklet OR otobüs) (çarpıştı OR devrildi OR takla OR şarampole)',
-          ]
-          DAYS = 7          # Google Haberler aramasının kapsadığı gün
-          KEEP_DAYS = 30    # haberler.json içinde saklama süresi
-          PER_SOURCE = 60
-          TOTAL = 500       # panel en fazla 500 haber işliyor
-          OUT = "haberler.json"
-
-          WORDS = re.compile(r"kaza|trafik|carp|devril|takla|sarampol|zincirleme")
-
-          def fold(s):
-              s = s.replace("İ", "i").replace("I", "ı").lower()
-              return s.translate(str.maketrans("çğıöşü", "cgiosu"))
-
-          def parse_date(s):
-              try:
-                  try:
-                      d = parsedate_to_datetime(s)
-                  except (TypeError, ValueError):
-                      d = datetime.fromisoformat(s.replace("Z", "+00:00"))
-                  return d if d.tzinfo else d.replace(tzinfo=timezone.utc)
-              except Exception:
-                  return None
-
-          def fetch(url):
-              for attempt in range(3):
-                  try:
-                      req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (trafik-haber)"})
-                      with urllib.request.urlopen(req, timeout=25) as r:
-                          return ET.fromstring(r.read())
-                  except Exception as e:
-                      error = e
-                      time.sleep(3 * (attempt + 1))
-              raise error
-
-          now = datetime.now(timezone.utc)
-          limit = now - timedelta(days=KEEP_DAYS)
-          found, report, ok = [], [], 0
-
-          for name, domain in SOURCES:
-              count, errors = 0, []
-              for q in QUERIES:
-                  query = f"{q} site:{domain} when:{DAYS}d"
-                  url = "https://news.google.com/rss/search?" + urllib.parse.urlencode(
-                      {"q": query, "hl": "tr", "gl": "TR", "ceid": "TR:tr"})
-                  try:
-                      root = fetch(url)
-                      ok += 1
-                  except Exception as e:
-                      errors.append(str(e)[:80])
-                      continue
-                  for it in root.iter("item"):
-                      title = (it.findtext("title") or "").strip()
-                      src = (it.findtext("source") or "").strip()
-                      if src and title.endswith(" - " + src):
-                          title = title[: -len(src) - 3].strip()
-                      link = (it.findtext("link") or "").strip()
-                      date = parse_date(it.findtext("pubDate") or "")
-                      if not title or not link or not date or not WORDS.search(fold(title)):
-                          continue
-                      found.append({"title": f"{title} - {name}", "link": link,
-                                    "date": date.isoformat(), "source": name})
-                      count += 1
-                  time.sleep(1)
-              report.append((name, count, "; ".join(errors)))
-
-          if ok == 0:
-              sys.exit("Hiçbir istek başarılı olmadı; mevcut haberler.json korunuyor.")
-
-          old = []
-          if os.path.exists(OUT):
-              try:
-                  with open(OUT, encoding="utf-8") as f:
-                      old = json.load(f).get("items", [])
-              except Exception as e:
-                  print("Eski dosya okunamadı:", e)
-
-          names = {n for n, _ in SOURCES}
-          seen, groups = set(), {n: [] for n in names}
-          dated = [(parse_date(i.get("date", "")), i) for i in found + old]
-          dated = [x for x in dated if x[0] and x[0] >= limit and x[1].get("source") in names]
-          for date, item in sorted(dated, key=lambda x: x[0], reverse=True):
-              key = fold(item["title"].rsplit(" - ", 1)[0])
-              if key in seen or len(groups[item["source"]]) >= PER_SOURCE:
-                  continue
-              seen.add(key)
-              groups[item["source"]].append((date, item))
-
-          # Her kaynaktan sırayla al: çok haber yapan site diğerlerini dışarıda bırakmasın
-          picked = []
-          for rank in range(PER_SOURCE):
-              row = [g[rank] for g in groups.values() if len(g) > rank]
-              picked += sorted(row, key=lambda x: x[0], reverse=True)
-          picked = sorted(picked[:TOTAL], key=lambda x: x[0], reverse=True)
-          items = [i for _, i in picked]
-
-          if items != old:
-              with open(OUT, "w", encoding="utf-8") as f:
-                  json.dump({"updated": now.isoformat(), "count": len(items), "items": items},
-                            f, ensure_ascii=False, indent=1)
-
-          lines = ["| Kaynak | Bulunan | Dosyada | Hata |", "|---|---|---|---|"]
-          for name, count, err in report:
-              kept = sum(1 for i in items if i["source"] == name)
-              lines.append(f"| {name} | {count} | {kept} | {err.replace('|', '/')} |")
-          text = "\n".join(lines)
-          print(text)
-          print("Toplam:", len(items))
-          if os.environ.get("GITHUB_STEP_SUMMARY"):
-              with open(os.environ["GITHUB_STEP_SUMMARY"], "a", encoding="utf-8") as f:
-                  f.write(text + f"\n\nToplam: {len(items)}\n")
-          PY
-
-      - name: Değişiklik varsa kaydet
+          cat > cek.mjs <<'EOF'
+          const SITES = [['Sabah','sabah.com.tr'],['TRT Haber','trthaber.com'],['SonDakika.com','sondakika.com'],['Haberler.com','haberler.com'],['Hürriyet','hurriyet.com.tr'],['Sözcü','sozcu.com.tr'],['KGM','kgm.gov.tr'],['İBB','ibb.istanbul'],['Milliyet','milliyet.com.tr'],['Habertürk','haberturk.com'],['NTV','ntv.com.tr'],['CNN Türk','cnnturk.com'],['Anadolu Ajansı','aa.com.tr'],['İHA','iha.com.tr'],['DHA','dha.com.tr'],['Haber7','haber7.com'],['Mynet','mynet.com'],['Yeni Şafak','yenisafak.com'],['Takvim','takvim.com.tr'],['Cumhuriyet','cumhuriyet.com.tr']];
+          // Sitelerin kendi RSS adresleri (en iyi çabayla; açılmayanlar atlanır ve günlükte görünür)
+          const FEEDS = [['TRT Haber','https://www.trthaber.com/sondakika.rss'],['Anadolu Ajansı','https://www.aa.com.tr/tr/rss/default?cat=guncel'],['Hürriyet','https://www.hurriyet.com.tr/rss/gundem'],['Sabah','https://www.sabah.com.tr/rss/gundem.xml'],['Habertürk','https://www.haberturk.com/rss'],['NTV','https://www.ntv.com.tr/gundem.rss'],['CNN Türk','https://www.cnnturk.com/feed/rss/all/news'],['Milliyet','https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml'],['Mynet','https://www.mynet.com/haber/rss/sondakika'],['Yeni Şafak','https://www.yenisafak.com/rss?xml=gundem'],['Takvim','https://www.takvim.com.tr/rss/guncel.xml'],['Cumhuriyet','https://www.cumhuriyet.com.tr/rss/son_dakika.xml'],['Sözcü','https://www.sozcu.com.tr/feeds-rss-category-gundem'],['Haber7','https://www.haber7.com/rss/guncel']];
+          const BASE = '(kaza OR kazada OR "trafik kazası" OR zincirleme) (ölü OR yaralı OR öldü OR "hayatını kaybetti")';
+          const DAYS = 10, GAP = +(process.env.GAP || 1200);
+          const UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120 Safari/537.36'};
+          const KAZA = /kaza|çarp|devril|takla|şarampol|yaralan|hayatını kaybet|öldü|can verdi/;
+          const dec = t => t.replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&amp;/g, '&').trim();
+          const pick = (b, t) => { const m = new RegExp('<' + t + '[^>]*>([\\s\\S]*?)</' + t + '>', 'i').exec(b); return m ? dec(m[1]) : ''; };
+          const sleep = ms => new Promise(r => setTimeout(r, ms));
+          const parse = (xml, fix) => (xml.match(/<(item|entry)[\s>][\s\S]*?<\/\1>/g) || []).map(b => fix({title: pick(b, 'title'), link: pick(b, 'link') || (/href="([^"]+)"/.exec(b) || [])[1] || '', date: pick(b, 'pubDate') || pick(b, 'dc:date') || pick(b, 'published') || pick(b, 'updated'), source: pick(b, 'source')}));
+          async function get(url, fix) {
+            for (let k = 0; k < 3; k++) {
+              try {
+                const r = await fetch(url, {headers: UA, signal: AbortSignal.timeout(20000)});
+                if (r.ok) return parse(await r.text(), fix);
+                console.log('HTTP', r.status, url.slice(0, 70));
+                if (r.status === 404 || r.status === 403) return null;
+              } catch (e) { console.log('hata', String(e).slice(0, 60), url.slice(0, 70)); }
+              await sleep(2500 * (k + 1));
+            }
+            return null;
+          }
+          const all = [], okG = {}, okF = {};
+          const google = q => 'https://news.google.com/rss/search?q=' + encodeURIComponent(q + ' when:' + DAYS + 'd') + '&hl=tr&gl=TR&ceid=TR:tr';
+          for (const [name, d] of SITES) { const it = await get(google(BASE + ' site:' + d), x => x); if (it) { okG[name] = it.length; all.push(...it); } await sleep(GAP); }
+          for (const q of ['trafik kazası ölü yaralı', 'karayolu kaza hayatını kaybetti', 'zincirleme kaza yaralı', 'otomobil devrildi yaralandı']) { const it = await get(google(q), x => x); if (it) { okG['genel'] = (okG['genel'] || 0) + it.length; all.push(...it); } await sleep(GAP); }
+          const since = Date.now() - DAYS * 864e5;
+          for (const [name, url] of FEEDS) {
+            const it = await get(url, x => Object.assign(x, {title: x.title + ' - ' + name, source: name, _t: x.title}));
+            if (it) { const k = it.filter(x => KAZA.test(x._t.toLocaleLowerCase('tr')) && new Date(x.date) > since); okF[name] = k.length + '/' + it.length; all.push(...k.map(({_t, ...r}) => r)); }
+            await sleep(GAP);
+          }
+          console.log('Google (site başına haber):', JSON.stringify(okG));
+          console.log('Site RSS (kaza/toplam):', JSON.stringify(okF), '| açılamayan RSS:', FEEDS.map(f => f[0]).filter(n => !(n in okF)).join(', ') || '-');
+          if (!Object.keys(okG).length && !Object.keys(okF).length) { console.log('Hiçbir kaynak başarılı olmadı'); process.exit(1); }
+          const seen = new Set();
+          const items = all.filter(i => i.title && !seen.has(i.title) && seen.add(i.title)).sort((a, b) => new Date(b.date) - new Date(a.date)).slice(0, 900);
+          const srcCount = {}; items.forEach(i => { const s = i.source || '?'; srcCount[s] = (srcCount[s] || 0) + 1; });
+          const fs = await import('node:fs');
+          fs.writeFileSync('haberler.json', JSON.stringify({updated: new Date().toISOString(), count: items.length, sources: srcCount, items}));
+          console.log('Tamam:', items.length, 'haber,', Object.keys(srcCount).length, 'farklı kaynak');
+          EOF
+          node cek.mjs
+      - name: Kaydet
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "haber-bot"
+          git config user.email "haber-bot@users.noreply.github.com"
           git add haberler.json
-          if git diff --cached --quiet; then
-            echo "Yeni haber yok."
-          else
-            git commit -m "Haberler güncellendi"
-            git pull --rebase
-            git push
-          fi
+          git diff --cached --quiet || (git commit -m "haberler güncellendi" && git push)
