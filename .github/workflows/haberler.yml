@@ -15,7 +15,7 @@ concurrency:
 jobs:
   topla:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
 
@@ -34,21 +34,59 @@ jobs:
 
           DAYS = 10
           OUT = 'haberler.json'
-          MAX_ITEMS = 1500
-          UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'}
+          MAX_ITEMS = 2000
+          UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
+                'Accept': 'application/rss+xml, application/xml, text/xml, */*'}
 
           ILLER = ['Adana','Adıyaman','Afyonkarahisar','Ağrı','Amasya','Ankara','Antalya','Artvin','Aydın','Balıkesir','Bilecik','Bingöl','Bitlis','Bolu','Burdur','Bursa','Çanakkale','Çankırı','Çorum','Denizli','Diyarbakır','Edirne','Elazığ','Erzincan','Erzurum','Eskişehir','Gaziantep','Giresun','Gümüşhane','Hakkari','Hatay','Isparta','Mersin','İstanbul','İzmir','Kars','Kastamonu','Kayseri','Kırklareli','Kırşehir','Kocaeli','Konya','Kütahya','Malatya','Manisa','Kahramanmaraş','Mardin','Muğla','Muş','Nevşehir','Niğde','Ordu','Rize','Sakarya','Samsun','Siirt','Sinop','Sivas','Tekirdağ','Tokat','Trabzon','Tunceli','Şanlıurfa','Uşak','Van','Yozgat','Zonguldak','Aksaray','Bayburt','Karaman','Kırıkkale','Batman','Şırnak','Bartın','Ardahan','Iğdır','Yalova','Karabük','Kilis','Osmaniye','Düzce']
-          SITES = ['aa.com.tr','iha.com.tr','dha.com.tr','trthaber.com','ntv.com.tr','cnnturk.com','haberturk.com','hurriyet.com.tr','milliyet.com.tr','sabah.com.tr','sozcu.com.tr','cumhuriyet.com.tr','yenisafak.com','t24.com.tr','tr.euronews.com','karar.com']
-          BASE = '(kaza OR kazada OR "trafik kazası" OR zincirleme) (ölü OR yaralı OR öldü OR "hayatını kaybetti")'
 
+          # 1) Sitelerin kendi RSS akışları (çalışmayan olursa uyarı verir, diğerleri devam eder)
+          FEEDS = [
+           ('AA', 'https://www.aa.com.tr/tr/rss/default?cat=guncel'),
+           ('TRT Haber', 'https://www.trthaber.com/sondakika.rss'),
+           ('NTV', 'https://www.ntv.com.tr/son-dakika.rss'),
+           ('CNN Türk', 'https://www.cnnturk.com/feed/rss/all/news'),
+           ('Habertürk', 'https://www.haberturk.com/rss'),
+           ('Hürriyet', 'https://www.hurriyet.com.tr/rss/gundem'),
+           ('Milliyet', 'https://www.milliyet.com.tr/rss/rssnew/gundemrss.xml'),
+           ('Sabah', 'https://www.sabah.com.tr/rss/gundem.xml'),
+           ('Sözcü', 'https://www.sozcu.com.tr/feeds-rss-category-gundem'),
+           ('Cumhuriyet', 'https://www.cumhuriyet.com.tr/rss/son_dakika.xml'),
+           ('Yeni Şafak', 'https://www.yenisafak.com/rss?xml=gundem'),
+           ('T24', 'https://t24.com.tr/rss'),
+           ('Euronews TR', 'https://tr.euronews.com/rss'),
+           ('Karar', 'https://www.karar.com/rss'),
+           ('Mynet', 'https://www.mynet.com/haber/rss/sondakika'),
+           ('Ensonhaber', 'https://www.ensonhaber.com/rss/ensonhaber.xml'),
+           ('Haber7', 'https://www.haber7.com/rss/sondakika'),
+           ('Haberler.com', 'https://www.haberler.com/rss/'),
+           ('Posta', 'https://www.posta.com.tr/rss/gundem'),
+           ('İnternet Haber', 'https://www.internethaber.com/rss'),
+           ('BirGün', 'https://www.birgun.net/rss/home'),
+           ('Halk TV', 'https://halktv.com.tr/service/rss.php'),
+           ('Oda TV', 'https://www.odatv4.com/rss.php'),
+           ('Gazete Duvar', 'https://www.gazeteduvar.com.tr/export/rss'),
+           ('Evrensel', 'https://www.evrensel.net/rss/haber.xml'),
+           ('BBC Türkçe', 'https://feeds.bbci.co.uk/turkce/rss.xml'),
+           ('DW Türkçe', 'https://rss.dw.com/rdf/rss-tur-all'),
+          ]
+
+          # 2) Google Haberler'de site: sorgusuyla taranacak siteler
+          SITES = ['aa.com.tr','iha.com.tr','dha.com.tr','ankahaber.net','trthaber.com','ntv.com.tr','cnnturk.com','haberturk.com','hurriyet.com.tr','milliyet.com.tr','sabah.com.tr','sozcu.com.tr','cumhuriyet.com.tr','yenisafak.com','t24.com.tr','tr.euronews.com','karar.com','haber7.com','mynet.com','ensonhaber.com','internethaber.com','haberler.com','takvim.com.tr','star.com.tr','aksam.com.tr','posta.com.tr','yeniakit.com.tr','turkiyegazetesi.com.tr','yenicaggazetesi.com.tr','birgun.net','evrensel.net','halktv.com.tr','tele1.com.tr','ahaber.com.tr','atv.com.tr','haberglobal.com.tr','tgrthaber.com.tr','bbc.com','dw.com','indyturk.com','gazeteduvar.com.tr','diken.com.tr','odatv4.com','sondakika.com','haberturk.com','gazetevatan.com','yeniasir.com.tr','memurlar.net','trthaber.com','bursahakimiyet.com.tr','kocaelibarisgazetesi.com','yenimesaj.com.tr']
+          SITES = list(dict.fromkeys(SITES))
+
+          BASE = '(kaza OR kazada OR "trafik kazası" OR zincirleme) (ölü OR yaralı OR öldü OR "hayatını kaybetti")'
           queries = []
           for i in range(0, len(SITES), 3):
               queries.append(BASE + ' (' + ' OR '.join('site:' + s for s in SITES[i:i+3]) + ')')
           queries += ['trafik kazası ölü yaralı', 'karayolu kaza hayatını kaybetti', 'zincirleme kaza yaralı',
                       'otomobil devrildi yaralandı', 'tır otomobil çarpıştı ölü', 'motosiklet kaza hayatını kaybetti',
                       'otobüs kazası yaralı', 'minibüs devrildi yaralı', 'şarampole devrildi yaralı',
-                      'otomobil ağaca çarptı', 'yayaya otomobil çarptı yaralı', 'kamyonet devrildi yaralandı']
+                      'otomobil ağaca çarptı', 'yayaya otomobil çarptı yaralı', 'kamyonet devrildi yaralandı',
+                      'hemzemin geçit kaza', 'servis midibüsü kaza yaralı', 'ters yönde giren araç kaza']
           queries += ['"%s" trafik kazası ölü yaralı' % il for il in ILLER]
+
+          KAZA = re.compile(r'kaza|çarp|carp|devril|takla|şarampol|sarampol|zincirleme|ters yön|hayatını kaybetti|yaralan|yaralı', re.I)
 
           def get(url, tries=3):
               last = None
@@ -61,63 +99,104 @@ jobs:
                       time.sleep(1.5 * (k + 1))
               raise last
 
-          def parse(data):
+          def lname(e):
+              return e.tag.rsplit('}', 1)[-1].lower()
+
+          def parse(data, default_source=''):
               out = []
-              for it in ET.fromstring(data).iter('item'):
-                  title = (it.findtext('title') or '').strip()
+              root = ET.fromstring(data)
+              for it in root.iter():
+                  if lname(it) not in ('item', 'entry'):
+                      continue
+                  f = {}
+                  for c in it:
+                      n = lname(c)
+                      if n == 'link' and c.get('href'):
+                          f.setdefault('link', c.get('href'))
+                      elif n in ('title', 'link', 'pubdate', 'published', 'updated', 'date', 'source'):
+                          f.setdefault(n, (c.text or '').strip())
+                  title = f.get('title', '')
                   if not title:
                       continue
+                  raw = f.get('pubdate') or f.get('published') or f.get('updated') or f.get('date') or ''
+                  d = None
                   try:
-                      d = email.utils.parsedate_to_datetime(it.findtext('pubDate') or '')
-                      if d.tzinfo is None:
-                          d = d.replace(tzinfo=dt.timezone.utc)
+                      d = email.utils.parsedate_to_datetime(raw)
                   except Exception:
+                      try:
+                          d = dt.datetime.fromisoformat(raw.replace('Z', '+00:00'))
+                      except Exception:
+                          d = None
+                  if d is None:
                       continue
-                  out.append({'title': title, 'link': (it.findtext('link') or '').strip(),
-                              'date': d.astimezone(dt.timezone.utc).isoformat(),
-                              'source': (it.findtext('source') or '').strip()})
+                  if d.tzinfo is None:
+                      d = d.replace(tzinfo=dt.timezone.utc)
+                  out.append({'title': title, 'link': f.get('link', ''), 'date': d.astimezone(dt.timezone.utc).isoformat(),
+                              'source': f.get('source') or default_source})
               return out
 
           now = dt.datetime.now(dt.timezone.utc)
           cutoff = now - dt.timedelta(days=DAYS)
-          norm = lambda s: re.sub(r'[^0-9a-zçğıöşü]+', '', s.lower())
+          def norm(s):
+              s = re.sub(r'\s+-\s+[^-]{2,40}$', '', s)       # Google'daki " - Kaynak" son ekini at
+              return re.sub(r'[^0-9a-zçğıöşü]+', '', s.lower())
           items = {}
 
           def add(it):
               try:
                   if dt.datetime.fromisoformat(it['date']) < cutoff:
-                      return
+                      return False
               except Exception:
-                  return
-              items.setdefault(norm(it['title']), it)
+                  return False
+              k = norm(it['title'])
+              if k in items:
+                  return False
+              items[k] = it
+              return True
 
           try:
               for it in json.load(open(OUT, encoding='utf-8')).get('items', []):
-                  add(it)          # eski kayıtlar korunur: bir tarama bozulsa bile veri silinmez
+                  add(it)               # eski kayıtlar korunur: bir tarama bozulsa bile veri silinmez
           except Exception:
               pass
           kept = len(items)
 
-          ok = fail = 0
+          # --- doğrudan RSS akışları ---
+          fok = ffail = 0
+          for name, url in FEEDS:
+              try:
+                  got = parse(get(url, tries=2), name)
+                  n = sum(1 for it in got if KAZA.search(it['title']) and add(it))
+                  fok += 1
+                  print('  ✓ %-14s %3d haber, %2d kaza haberi eklendi' % (name, len(got), n))
+              except Exception as e:
+                  ffail += 1
+                  print('::warning::RSS çalışmadı: %s - %s' % (name, str(e)[:70]))
+              time.sleep(0.4)
+
+          # --- Google Haberler ---
+          gok = gfail = 0
           for q in queries:
               url = 'https://news.google.com/rss/search?q=' + urllib.parse.quote(q + ' when:%dd' % DAYS) + '&hl=tr&gl=TR&ceid=TR:tr'
               try:
                   for it in parse(get(url)):
                       add(it)
-                  ok += 1
+                  gok += 1
               except Exception as e:
-                  fail += 1
+                  gfail += 1
                   print('::warning::Sorgu başarısız:', q[:45], '-', str(e)[:80])
               time.sleep(0.6)
 
-          print('Sorgu: %d başarılı, %d başarısız. Eski kayıt: %d, toplam: %d' % (ok, fail, kept, len(items)))
-          if ok == 0:
-              print('::error::Hiçbir sorgu çalışmadı (Google Haberler erişilemiyor olabilir).')
+          print('RSS akışı: %d çalıştı, %d çalışmadı | Google sorgusu: %d çalıştı, %d çalışmadı' % (fok, ffail, gok, gfail))
+          print('Eski kayıt: %d, toplam: %d' % (kept, len(items)))
+          if fok == 0 and gok == 0:
+              print('::error::Hiçbir kaynağa ulaşılamadı.')
               sys.exit(1)
 
           lst = sorted(items.values(), key=lambda x: x['date'], reverse=True)[:MAX_ITEMS]
           with open(OUT, 'w', encoding='utf-8') as f:
               json.dump({'updated': now.isoformat(), 'count': len(lst), 'items': lst}, f, ensure_ascii=False)
+
           PY
 
       - name: Değişiklik varsa depoya yaz
