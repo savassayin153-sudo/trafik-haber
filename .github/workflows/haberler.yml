@@ -1,48 +1,135 @@
-name: Haberleri Tum Kaynaklardan Topla
+name: Haberleri Tüm Kaynaklardan Topla
 
 on:
-  workflow_dispatch:
   schedule:
-    - cron: "*/15 * * * *"
-  push:
-    branches: [main]
-    paths:
-      - ".github/workflows/haberleri-guncelle.yml"
-      - "haber_topla.py"
+    - cron: '17 */2 * * *'   # iki saatte bir
+  workflow_dispatch:          # elle çalıştır düğmesi
 
 permissions:
-  contents: write
+  contents: write             # haberler.json'u depoya yazabilmek için şart
 
 concurrency:
-  group: haber-toplama
-  cancel-in-progress: true
+  group: haberler
+  cancel-in-progress: false
 
 jobs:
-  haberleri-topla:
+  topla:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
-      - name: Depoyu indir
-        uses: actions/checkout@v4
+      - uses: actions/checkout@v4
 
-      - name: Python kur
-        uses: actions/setup-python@v5
+      - uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
+          python-version: '3.12'
 
-      - name: RSS kaynaklarini tara
-        run: python haber_topla.py
-        env:
-          PYTHONUNBUFFERED: "1"
+      - name: Haberleri topla
+        run: |
+          python - <<'PY'
+          import json, sys, time, re
+          import datetime as dt
+          import email.utils
+          import urllib.request, urllib.parse
+          import xml.etree.ElementTree as ET
 
-      - name: haberler.json dosyasini kaydet
+          DAYS = 10
+          OUT = 'haberler.json'
+          MAX_ITEMS = 1500
+          UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36'}
+
+          ILLER = ['Adana','Adıyaman','Afyonkarahisar','Ağrı','Amasya','Ankara','Antalya','Artvin','Aydın','Balıkesir','Bilecik','Bingöl','Bitlis','Bolu','Burdur','Bursa','Çanakkale','Çankırı','Çorum','Denizli','Diyarbakır','Edirne','Elazığ','Erzincan','Erzurum','Eskişehir','Gaziantep','Giresun','Gümüşhane','Hakkari','Hatay','Isparta','Mersin','İstanbul','İzmir','Kars','Kastamonu','Kayseri','Kırklareli','Kırşehir','Kocaeli','Konya','Kütahya','Malatya','Manisa','Kahramanmaraş','Mardin','Muğla','Muş','Nevşehir','Niğde','Ordu','Rize','Sakarya','Samsun','Siirt','Sinop','Sivas','Tekirdağ','Tokat','Trabzon','Tunceli','Şanlıurfa','Uşak','Van','Yozgat','Zonguldak','Aksaray','Bayburt','Karaman','Kırıkkale','Batman','Şırnak','Bartın','Ardahan','Iğdır','Yalova','Karabük','Kilis','Osmaniye','Düzce']
+          SITES = ['aa.com.tr','iha.com.tr','dha.com.tr','trthaber.com','ntv.com.tr','cnnturk.com','haberturk.com','hurriyet.com.tr','milliyet.com.tr','sabah.com.tr','sozcu.com.tr','cumhuriyet.com.tr','yenisafak.com','t24.com.tr','tr.euronews.com','karar.com']
+          BASE = '(kaza OR kazada OR "trafik kazası" OR zincirleme) (ölü OR yaralı OR öldü OR "hayatını kaybetti")'
+
+          queries = []
+          for i in range(0, len(SITES), 3):
+              queries.append(BASE + ' (' + ' OR '.join('site:' + s for s in SITES[i:i+3]) + ')')
+          queries += ['trafik kazası ölü yaralı', 'karayolu kaza hayatını kaybetti', 'zincirleme kaza yaralı',
+                      'otomobil devrildi yaralandı', 'tır otomobil çarpıştı ölü', 'motosiklet kaza hayatını kaybetti',
+                      'otobüs kazası yaralı', 'minibüs devrildi yaralı', 'şarampole devrildi yaralı',
+                      'otomobil ağaca çarptı', 'yayaya otomobil çarptı yaralı', 'kamyonet devrildi yaralandı']
+          queries += ['"%s" trafik kazası ölü yaralı' % il for il in ILLER]
+
+          def get(url, tries=3):
+              last = None
+              for k in range(tries):
+                  try:
+                      with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
+                          return r.read()
+                  except Exception as e:
+                      last = e
+                      time.sleep(1.5 * (k + 1))
+              raise last
+
+          def parse(data):
+              out = []
+              for it in ET.fromstring(data).iter('item'):
+                  title = (it.findtext('title') or '').strip()
+                  if not title:
+                      continue
+                  try:
+                      d = email.utils.parsedate_to_datetime(it.findtext('pubDate') or '')
+                      if d.tzinfo is None:
+                          d = d.replace(tzinfo=dt.timezone.utc)
+                  except Exception:
+                      continue
+                  out.append({'title': title, 'link': (it.findtext('link') or '').strip(),
+                              'date': d.astimezone(dt.timezone.utc).isoformat(),
+                              'source': (it.findtext('source') or '').strip()})
+              return out
+
+          now = dt.datetime.now(dt.timezone.utc)
+          cutoff = now - dt.timedelta(days=DAYS)
+          norm = lambda s: re.sub(r'[^0-9a-zçğıöşü]+', '', s.lower())
+          items = {}
+
+          def add(it):
+              try:
+                  if dt.datetime.fromisoformat(it['date']) < cutoff:
+                      return
+              except Exception:
+                  return
+              items.setdefault(norm(it['title']), it)
+
+          try:
+              for it in json.load(open(OUT, encoding='utf-8')).get('items', []):
+                  add(it)          # eski kayıtlar korunur: bir tarama bozulsa bile veri silinmez
+          except Exception:
+              pass
+          kept = len(items)
+
+          ok = fail = 0
+          for q in queries:
+              url = 'https://news.google.com/rss/search?q=' + urllib.parse.quote(q + ' when:%dd' % DAYS) + '&hl=tr&gl=TR&ceid=TR:tr'
+              try:
+                  for it in parse(get(url)):
+                      add(it)
+                  ok += 1
+              except Exception as e:
+                  fail += 1
+                  print('::warning::Sorgu başarısız:', q[:45], '-', str(e)[:80])
+              time.sleep(0.6)
+
+          print('Sorgu: %d başarılı, %d başarısız. Eski kayıt: %d, toplam: %d' % (ok, fail, kept, len(items)))
+          if ok == 0:
+              print('::error::Hiçbir sorgu çalışmadı (Google Haberler erişilemiyor olabilir).')
+              sys.exit(1)
+
+          lst = sorted(items.values(), key=lambda x: x['date'], reverse=True)[:MAX_ITEMS]
+          with open(OUT, 'w', encoding='utf-8') as f:
+              json.dump({'updated': now.isoformat(), 'count': len(lst), 'items': lst}, f, ensure_ascii=False)
+          PY
+
+      - name: Değişiklik varsa depoya yaz
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add haberler.json
           if git diff --cached --quiet; then
-            echo "Yeni haber yok; commit gerekmiyor."
+            echo "Değişiklik yok, commit atlandı."
           else
-            git commit -m "Haber akisini guncelle"
+            git commit -m "Haberler güncellendi"
+            git pull --rebase --autostash
             git push
           fi
+          
