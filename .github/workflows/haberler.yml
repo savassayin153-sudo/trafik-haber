@@ -2,8 +2,11 @@ name: Haberleri Tüm Kaynaklardan Topla
 
 on:
   schedule:
-    - cron: '17 */2 * * *'   # iki saatte bir
+    - cron: '7,37 * * * *'   # yarım saatte bir (GitHub geciktirebilir)
   workflow_dispatch:          # elle çalıştır düğmesi
+  push:                       # bu dosya güncellenince hemen çalışır
+    branches: [main]
+    paths: ['.github/workflows/haberler.yml']
 
 permissions:
   contents: write             # haberler.json'u depoya yazabilmek için şart
@@ -26,7 +29,7 @@ jobs:
       - name: Haberleri topla
         run: |
           python - <<'PY'
-          import json, sys, time, re
+          import json, os, sys, time, re
           import datetime as dt
           import email.utils
           import urllib.request, urllib.parse
@@ -144,21 +147,28 @@ jobs:
 
           def add(it):
               try:
-                  if dt.datetime.fromisoformat(it['date']) < cutoff:
+                  try:
+                      d = dt.datetime.fromisoformat(it['date'].replace('Z', '+00:00'))
+                  except ValueError:
+                      d = email.utils.parsedate_to_datetime(it['date'])
+                  if d < cutoff:
                       return False
               except Exception:
                   return False
               k = norm(it['title'])
               if k in items:
                   return False
-              items[k] = it
+              items[k] = dict(it, date=d.astimezone(dt.timezone.utc).isoformat())
               return True
 
+          # Eski kayıtlar korunur. Dosyanın sonuna fazladan metin yapışmışsa baştaki JSON kurtarılır.
           try:
-              for it in json.load(open(OUT, encoding='utf-8')).get('items', []):
-                  add(it)               # eski kayıtlar korunur: bir tarama bozulsa bile veri silinmez
-          except Exception:
-              pass
+              with open(OUT, encoding='utf-8-sig') as f:
+                  old, _ = json.JSONDecoder().raw_decode(f.read().lstrip())
+              for it in old.get('items', []):
+                  add(it)
+          except Exception as e:
+              print('::warning::Eski haberler.json okunamadı:', str(e)[:80])
           kept = len(items)
 
           # --- doğrudan RSS akışları ---
@@ -194,8 +204,9 @@ jobs:
               sys.exit(1)
 
           lst = sorted(items.values(), key=lambda x: x['date'], reverse=True)[:MAX_ITEMS]
-          with open(OUT, 'w', encoding='utf-8') as f:
+          with open(OUT + '.tmp', 'w', encoding='utf-8') as f:
               json.dump({'updated': now.isoformat(), 'count': len(lst), 'items': lst}, f, ensure_ascii=False)
+          os.replace(OUT + '.tmp', OUT)
 
           PY
 
@@ -211,4 +222,5 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
+
           
