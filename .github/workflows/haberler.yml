@@ -38,6 +38,8 @@ jobs:
           DAYS = 10
           OUT = 'haberler.json'
           MAX_ITEMS = 2000
+          START = time.time()
+          BUDGET = 12 * 60          # Google taraması en fazla 12 dk sürer; dosya her durumda yazılır
           UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
                 'Accept': 'application/rss+xml, application/xml, text/xml, */*'}
 
@@ -80,26 +82,28 @@ jobs:
 
           BASE = '(kaza OR kazada OR "trafik kazası" OR zincirleme) (ölü OR yaralı OR öldü OR "hayatını kaybetti")'
           queries = []
-          for i in range(0, len(SITES), 3):
-              queries.append(BASE + ' (' + ' OR '.join('site:' + s for s in SITES[i:i+3]) + ')')
+          # En değerli (genel) sorgular başa, il sorguları sona: süre dolarsa en önemlileri yapılmış olur
           queries += ['trafik kazası ölü yaralı', 'karayolu kaza hayatını kaybetti', 'zincirleme kaza yaralı',
                       'otomobil devrildi yaralandı', 'tır otomobil çarpıştı ölü', 'motosiklet kaza hayatını kaybetti',
                       'otobüs kazası yaralı', 'minibüs devrildi yaralı', 'şarampole devrildi yaralı',
                       'otomobil ağaca çarptı', 'yayaya otomobil çarptı yaralı', 'kamyonet devrildi yaralandı',
                       'hemzemin geçit kaza', 'servis midibüsü kaza yaralı', 'ters yönde giren araç kaza']
+          for i in range(0, len(SITES), 3):
+              queries.append(BASE + ' (' + ' OR '.join('site:' + s for s in SITES[i:i+3]) + ')')
           queries += ['"%s" trafik kazası ölü yaralı' % il for il in ILLER]
 
           KAZA = re.compile(r'kaza|çarp|carp|devril|takla|şarampol|sarampol|zincirleme|ters yön|hayatını kaybetti|yaralan|yaralı', re.I)
 
-          def get(url, tries=3):
+          def get(url, tries=3, timeout=25):
               last = None
               for k in range(tries):
                   try:
-                      with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=25) as r:
+                      with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=timeout) as r:
                           return r.read()
                   except Exception as e:
                       last = e
-                      time.sleep(1.5 * (k + 1))
+                      if k < tries - 1:
+                          time.sleep(1.5 * (k + 1))
               raise last
 
           def lname(e):
@@ -151,6 +155,8 @@ jobs:
                       d = dt.datetime.fromisoformat(it['date'].replace('Z', '+00:00'))
                   except ValueError:
                       d = email.utils.parsedate_to_datetime(it['date'])
+                  if d.tzinfo is None:
+                      d = d.replace(tzinfo=dt.timezone.utc)
                   if d < cutoff:
                       return False
               except Exception:
@@ -160,6 +166,12 @@ jobs:
                   return False
               items[k] = dict(it, date=d.astimezone(dt.timezone.utc).isoformat())
               return True
+
+          def save():
+              lst = sorted(items.values(), key=lambda x: x['date'], reverse=True)[:MAX_ITEMS]
+              with open(OUT + '.tmp', 'w', encoding='utf-8') as f:
+                  json.dump({'updated': dt.datetime.now(dt.timezone.utc).isoformat(), 'count': len(lst), 'items': lst}, f, ensure_ascii=False)
+              os.replace(OUT + '.tmp', OUT)
 
           # Eski kayıtlar korunur. Dosyanın sonuna fazladan metin yapışmışsa baştaki JSON kurtarılır.
           try:
@@ -175,7 +187,7 @@ jobs:
           fok = ffail = 0
           for name, url in FEEDS:
               try:
-                  got = parse(get(url, tries=2), name)
+                  got = parse(get(url, tries=2, timeout=15), name)
                   n = sum(1 for it in got if KAZA.search(it['title']) and add(it))
                   fok += 1
                   print('  ✓ %-14s %3d haber, %2d kaza haberi eklendi' % (name, len(got), n))
@@ -184,16 +196,30 @@ jobs:
                   print('::warning::RSS çalışmadı: %s - %s' % (name, str(e)[:70]))
               time.sleep(0.4)
 
-          # --- Google Haberler ---
+          # RSS bitince hemen yaz: Google yavaş/engelli olsa bile güncel haberler dosyaya girer
+          if fok:
+              save()
+              print('RSS sonrası kaydedildi: %d haber' % len(items))
+
+          # --- Google Haberler (tek deneme, kısa zaman aşımı, süre bütçesi) ---
           gok = gfail = 0
+          streak = 0
           for q in queries:
+              if time.time() - START > BUDGET:
+                  print('::warning::Süre bütçesi doldu, kalan Google sorguları atlandı.')
+                  break
+              if streak >= 8:
+                  print('::warning::Art arda 8 Google sorgusu başarısız, Google taraması bırakıldı.')
+                  break
               url = 'https://news.google.com/rss/search?q=' + urllib.parse.quote(q + ' when:%dd' % DAYS) + '&hl=tr&gl=TR&ceid=TR:tr'
               try:
-                  for it in parse(get(url)):
+                  for it in parse(get(url, tries=1, timeout=12)):
                       add(it)
                   gok += 1
+                  streak = 0
               except Exception as e:
                   gfail += 1
+                  streak += 1
                   print('::warning::Sorgu başarısız:', q[:45], '-', str(e)[:80])
               time.sleep(0.6)
 
@@ -202,15 +228,12 @@ jobs:
           if fok == 0 and gok == 0:
               print('::error::Hiçbir kaynağa ulaşılamadı.')
               sys.exit(1)
-
-          lst = sorted(items.values(), key=lambda x: x['date'], reverse=True)[:MAX_ITEMS]
-          with open(OUT + '.tmp', 'w', encoding='utf-8') as f:
-              json.dump({'updated': now.isoformat(), 'count': len(lst), 'items': lst}, f, ensure_ascii=False)
-          os.replace(OUT + '.tmp', OUT)
+          save()
 
           PY
 
       - name: Değişiklik varsa depoya yaz
+        if: always()
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -222,5 +245,4 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
-
           
