@@ -2,7 +2,7 @@ name: Haberleri Tüm Kaynaklardan Topla
 
 on:
   schedule:
-    - cron: '7,37 * * * *'   # yarım saatte bir (GitHub geciktirebilir)
+    - cron: '*/5 * * * *'    # 5 dakikada bir (GitHub'ın izin verdiği en kısa aralık, yine de geciktirebilir)
   workflow_dispatch:          # elle çalıştır düğmesi
   push:                       # bu dosya güncellenince hemen çalışır
     branches: [main]
@@ -18,7 +18,7 @@ concurrency:
 jobs:
   topla:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 8
     steps:
       - uses: actions/checkout@v4
 
@@ -39,7 +39,7 @@ jobs:
           OUT = 'haberler.json'
           MAX_ITEMS = 2000
           START = time.time()
-          BUDGET = 12 * 60          # Google taraması en fazla 12 dk sürer; dosya her durumda yazılır
+          BUDGET = 3 * 60           # Google taraması en fazla 3 dk sürer (5 dk'lık döngüye sığsın); dosya her durumda yazılır
           UA = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36',
                 'Accept': 'application/rss+xml, application/xml, text/xml, */*'}
 
@@ -90,7 +90,10 @@ jobs:
                       'hemzemin geçit kaza', 'servis midibüsü kaza yaralı', 'ters yönde giren araç kaza']
           for i in range(0, len(SITES), 3):
               queries.append(BASE + ' (' + ' OR '.join('site:' + s for s in SITES[i:i+3]) + ')')
-          queries += ['"%s" trafik kazası ölü yaralı' % il for il in ILLER]
+          # İller her çalışmada farklı yerden başlar: süre kısa olsa da birkaç çalışmada hepsi taranır
+          start_il = (int(time.time() // 300) * 12) % len(ILLER)
+          iller_donen = ILLER[start_il:] + ILLER[:start_il]
+          queries += ['"%s" trafik kazası ölü yaralı' % il for il in iller_donen]
 
           KAZA = re.compile(r'kaza|çarp|carp|devril|takla|şarampol|sarampol|zincirleme|ters yön|hayatını kaybetti|yaralan|yaralı', re.I)
 
@@ -167,8 +170,17 @@ jobs:
               items[k] = dict(it, date=d.astimezone(dt.timezone.utc).isoformat())
               return True
 
+          def sirali():
+              return sorted(items.values(), key=lambda x: x['date'], reverse=True)[:MAX_ITEMS]
+
+          baseline = None
+
           def save():
-              lst = sorted(items.values(), key=lambda x: x['date'], reverse=True)[:MAX_ITEMS]
+              lst = sirali()
+              # Yeni haber yoksa dosyayı yeniden yazma: depoda gereksiz commit birikmez
+              if baseline is not None and json.dumps(lst, sort_keys=True) == baseline and os.path.exists(OUT):
+                  print('Yeni haber yok, dosya değiştirilmedi.')
+                  return
               with open(OUT + '.tmp', 'w', encoding='utf-8') as f:
                   json.dump({'updated': dt.datetime.now(dt.timezone.utc).isoformat(), 'count': len(lst), 'items': lst}, f, ensure_ascii=False)
               os.replace(OUT + '.tmp', OUT)
@@ -179,6 +191,7 @@ jobs:
                   old, _ = json.JSONDecoder().raw_decode(f.read().lstrip())
               for it in old.get('items', []):
                   add(it)
+              baseline = json.dumps(sirali(), sort_keys=True)
           except Exception as e:
               print('::warning::Eski haberler.json okunamadı:', str(e)[:80])
           kept = len(items)
@@ -199,7 +212,7 @@ jobs:
           # RSS bitince hemen yaz: Google yavaş/engelli olsa bile güncel haberler dosyaya girer
           if fok:
               save()
-              print('RSS sonrası kaydedildi: %d haber' % len(items))
+              print('RSS sonrası toplam: %d haber' % len(items))
 
           # --- Google Haberler (tek deneme, kısa zaman aşımı, süre bütçesi) ---
           gok = gfail = 0
@@ -245,4 +258,3 @@ jobs:
             git pull --rebase --autostash
             git push
           fi
-          
