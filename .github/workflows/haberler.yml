@@ -185,6 +185,99 @@ jobs:
                   json.dump({'updated': dt.datetime.now(dt.timezone.utc).isoformat(), 'count': len(lst), 'items': lst}, f, ensure_ascii=False)
               os.replace(OUT + '.tmp', OUT)
 
+
+          # --- Sayfadaki gerçek yayın tarihini doğrula: RSS tarihi güncel görünen ama aslında eski (ör. 2015) haberleri ayıklar ---
+          VF = 'dogrulama.json'
+          try:
+              with open(VF, encoding='utf-8') as f:
+                  vcache = json.load(f)
+          except Exception:
+              vcache = {}
+          vbudget = [25]                    # bir çalışmada en fazla 25 sayfa kontrolü
+          VERIFY_UNTIL = START + 90         # doğrulama toplam en fazla 90 sn sürer
+          DATE_PATS = [
+              r'article:published_time"\s*content="([^"]+)"',
+              r'content="([^"]+)"\s+(?:property|name)="article:published_time"',
+              r'"datePublished"\s*:\s*"([^"]+)"',
+              r'itemprop="datePublished"[^>]*content="([^"]+)"',
+              r'content="([^"]+)"[^>]*itemprop="datePublished"',
+          ]
+
+          def parse_iso(x):
+              x = (x or '').strip()
+              try:
+                  d = dt.datetime.fromisoformat(x.replace('Z', '+00:00'))
+              except Exception:
+                  try:
+                      d = email.utils.parsedate_to_datetime(x)
+                  except Exception:
+                      return None
+              if d.tzinfo is None:
+                  d = d.replace(tzinfo=dt.timezone.utc)
+              return d
+
+          def sayfa_tarihi(url):
+              """(ulasildi, tarih) döner. Sayfa açılamazsa (False, None); tarih bulunamazsa (True, None)."""
+              try:
+                  html = get(url, tries=1, timeout=7)[:400000].decode('utf-8', 'ignore')
+              except Exception:
+                  return False, None
+              for p in DATE_PATS:
+                  m = re.search(p, html, re.I)
+                  if m:
+                      d = parse_iso(m.group(1))
+                      if d:
+                          return True, d
+              m = re.search(r'(?:GİRİŞ|Giriş|Yayınlanma|Yayın Tarihi)\s*:?\s*(\d{2})\.(\d{2})\.(20\d{2})', html)
+              if m:
+                  try:
+                      return True, dt.datetime(int(m.group(3)), int(m.group(2)), int(m.group(1)), tzinfo=dt.timezone.utc)
+                  except ValueError:
+                      pass
+              return True, None
+
+          def eski_mi(link):
+              """True: sayfadaki yayın tarihi kesme tarihinden eski. Doğrulanamazsa False döner (haber elenmez)."""
+              if not link or 'news.google.' in link:
+                  return False
+              if link in vcache:
+                  return vcache[link]
+              if vbudget[0] <= 0 or time.time() > VERIFY_UNTIL:
+                  return False
+              vbudget[0] -= 1
+              ok, d = sayfa_tarihi(link)
+              if not ok:
+                  return False
+              vcache[link] = bool(d and d < cutoff)
+              return vcache[link]
+
+          def add_dogrulu(it):
+              if norm(it['title']) in items:
+                  return False
+              d = parse_iso(it.get('date'))
+              if d is None or d < cutoff:
+                  return False
+              if eski_mi(it.get('link', '')):
+                  print('  eski haber atlandı:', it['title'][:70])
+                  return False
+              return add(it)
+
+          def mevcutlari_dogrula():
+              silinen = [k for k, it in sorted(items.items(), key=lambda kv: kv[1]['date'], reverse=True) if eski_mi(it.get('link', ''))]
+              for k in silinen:
+                  del items[k]
+              return len(silinen)
+
+          def vsave():
+              txt = json.dumps(dict(list(vcache.items())[-4000:]), ensure_ascii=False)
+              try:
+                  if open(VF, encoding='utf-8').read() == txt:
+                      return
+              except Exception:
+                  pass
+              with open(VF, 'w', encoding='utf-8') as f:
+                  f.write(txt)
+
           # Eski kayıtlar korunur. Dosyanın sonuna fazladan metin yapışmışsa baştaki JSON kurtarılır.
           try:
               with open(OUT, encoding='utf-8-sig') as f:
@@ -201,13 +294,18 @@ jobs:
           for name, url in FEEDS:
               try:
                   got = parse(get(url, tries=2, timeout=15), name)
-                  n = sum(1 for it in got if KAZA.search(it['title']) and add(it))
+                  n = sum(1 for it in got if KAZA.search(it['title']) and add_dogrulu(it))
                   fok += 1
                   print('  ✓ %-14s %3d haber, %2d kaza haberi eklendi' % (name, len(got), n))
               except Exception as e:
                   ffail += 1
                   print('::warning::RSS çalışmadı: %s - %s' % (name, str(e)[:70]))
               time.sleep(0.4)
+
+          silinen = mevcutlari_dogrula()
+          if silinen:
+              print('Sayfa tarihi eski çıkan %d kayıt silindi.' % silinen)
+          vsave()
 
           # RSS bitince hemen yaz: Google yavaş/engelli olsa bile güncel haberler dosyaya girer
           if fok:
@@ -241,6 +339,7 @@ jobs:
           if fok == 0 and gok == 0:
               print('::error::Hiçbir kaynağa ulaşılamadı.')
               sys.exit(1)
+          vsave()
           save()
 
           PY
@@ -251,6 +350,7 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add haberler.json
+          [ -f dogrulama.json ] && git add dogrulama.json || true
           if git diff --cached --quiet; then
             echo "Değişiklik yok, commit atlandı."
           else
