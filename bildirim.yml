@@ -1,0 +1,68 @@
+name: Kaza bildirimi (uygulama kapalıyken)
+
+on:
+  workflow_run:
+    workflows: ['Haberleri Tüm Kaynaklardan Topla']
+    types: [completed]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: bildirim
+  cancel-in-progress: false
+
+jobs:
+  gonder:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      # Daha önce bildirilenlerin listesi (tekrar bildirim gitmesin)
+      - uses: actions/cache@v4
+        with:
+          path: durum.json
+          key: bildirim-${{ github.run_id }}
+          restore-keys: bildirim-
+      - name: Yeni kazaları ntfy ile gönder
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+        run: |
+          python3 - <<'PY'
+          import json, os, re, datetime as dt, urllib.request
+          topic = os.environ.get('NTFY_TOPIC', '').strip()
+          if not topic: raise SystemExit('NTFY_TOPIC gizli anahtarı tanımlı değil')
+
+          def norm(s):
+              return s.replace('İ', 'i').replace('I', 'ı').lower().translate(str.maketrans('çğıöşü', 'cgiosu'))
+
+          KAZA = re.compile(r'\bkaza|carpis|devril|takla|sarampol|zincirleme|otomobil.*carpt')
+          SONUC = re.compile(r'yaral|\bolu\b|\boldu\b|hayatini kayb|can verdi')
+          items = json.load(open('haberler.json', encoding='utf-8'))['items']
+          now = dt.datetime.now(dt.timezone.utc)
+          ilk = not os.path.exists('durum.json')
+          eski = [] if ilk else json.load(open('durum.json'))
+          gorulen, yeni = set(eski), []
+          for x in sorted(items, key=lambda x: x.get('date', ''), reverse=True):
+              baslik = re.sub(r'^Haberi Yapay Zeka ile Özetinden Okuyun - ', '', x.get('title', '')).rsplit(' - ', 1)[0]
+              n = norm(baslik)
+              if not (KAZA.search(n) and SONUC.search(n)) or re.search(r'maden|is kazasi|ucak|helikopter|sudan|gazze|rusya|hindistan|pakistan|cin.de', n): continue
+              try: t = dt.datetime.fromisoformat(x['date'])
+              except Exception: continue
+              if now - t > dt.timedelta(hours=12): continue
+              key = ' '.join(re.findall(r'[a-z0-9]+', n))[:80]
+              if key in gorulen: continue
+              gorulen.add(key); yeni.append((key, baslik, x.get('link', '')))
+
+          if yeni and not ilk:
+              metin = '\n'.join('• ' + b[:150] for _, b, _ in yeni[:5])
+              if len(yeni) > 5: metin += f'\n+{len(yeni) - 5} haber daha'
+              msg = {'topic': topic, 'title': f'{len(yeni)} yeni kaza haberi', 'message': metin, 'priority': 4, 'tags': ['warning']}
+              if yeni[0][2].startswith('http'): msg['click'] = yeni[0][2]
+              urllib.request.urlopen(urllib.request.Request('https://ntfy.sh/', data=json.dumps(msg).encode(), headers={'Content-Type': 'application/json'}), timeout=20)
+          print('ilk çalışma, sessiz kayıt' if ilk else f'{len(yeni)} yeni')
+          json.dump((eski + [k for k, _, _ in yeni])[-3000:], open('durum.json', 'w'))
+          PY
